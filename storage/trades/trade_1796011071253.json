@@ -1,0 +1,18 @@
+{
+  "symbol": "HAL.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 10,
+  "entry_price": 4814.0,
+  "exit_price": 5064.71,
+  "status": "OPEN",
+  "realized_pnl": 2331.9156531000044,
+  "realized_pnl_percent": 4.844029192147911,
+  "max_profit_percent": 7.339011217282929,
+  "max_drawdown_percent": 3.529287543492937,
+  "regime": "BULL",
+  "confidence": 60.84,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 175.18 deducted",
+  "id": "trade_1796011071253",
+  "timestamp": 1796011071.2531736
+}

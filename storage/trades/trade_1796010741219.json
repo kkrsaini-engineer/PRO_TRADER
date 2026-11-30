@@ -1,0 +1,18 @@
+{
+  "symbol": "ADANIENSOL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 68,
+  "entry_price": 1469.9000244140625,
+  "exit_price": 1388.8,
+  "status": "CLOSED",
+  "realized_pnl": -5844.893315360251,
+  "realized_pnl_percent": -5.847629909077906,
+  "max_profit_percent": 3.7145366813435063,
+  "max_drawdown_percent": 9.476838323317489,
+  "regime": "SIDEWAYS",
+  "confidence": 48.07,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.09 deducted",
+  "id": "trade_1796010741219",
+  "timestamp": 1796010741.2195804
+}

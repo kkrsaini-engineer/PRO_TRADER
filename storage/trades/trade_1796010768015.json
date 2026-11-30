@@ -1,0 +1,18 @@
+{
+  "symbol": "LODHA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 42,
+  "entry_price": 1180.0,
+  "exit_price": 1271.68,
+  "status": "OPEN",
+  "realized_pnl": 3668.7243081600013,
+  "realized_pnl_percent": 7.4025914208232475,
+  "max_profit_percent": 10.05931789592161,
+  "max_drawdown_percent": 0.46610169491525427,
+  "regime": "BULL",
+  "confidence": 73.51,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 181.84 deducted",
+  "id": "trade_1796010768015",
+  "timestamp": 1796010768.015848
+}

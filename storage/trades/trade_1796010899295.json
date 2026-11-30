@@ -1,0 +1,18 @@
+{
+  "symbol": "RATNAVEER.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 134,
+  "entry_price": 373.0,
+  "exit_price": 438.42,
+  "status": "CLOSED",
+  "realized_pnl": 12883.012207560001,
+  "realized_pnl_percent": 17.157210193829787,
+  "max_profit_percent": 20.067025765017593,
+  "max_drawdown_percent": 4.423592493297587,
+  "regime": "BULL",
+  "confidence": 67.35,
+  "reasons": "Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 190.76 deducted",
+  "id": "trade_1796010899295",
+  "timestamp": 1796010899.2955155
+}

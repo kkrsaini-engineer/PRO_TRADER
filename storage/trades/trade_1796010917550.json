@@ -1,0 +1,18 @@
+{
+  "symbol": "ICICIBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 31,
+  "entry_price": 1585.0,
+  "exit_price": 1585.0,
+  "status": "CLOSED",
+  "realized_pnl": 1560.616627360004,
+  "realized_pnl_percent": -0.35522088124554313,
+  "max_profit_percent": 4.2271293375394325,
+  "max_drawdown_percent": 0.391167192429025,
+  "regime": "BULL",
+  "confidence": 69.56,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 174.54 deducted",
+  "id": "trade_1796010917550",
+  "timestamp": 1796010917.5508785
+}

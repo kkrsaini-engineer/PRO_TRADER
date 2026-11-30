@@ -1,0 +1,18 @@
+{
+  "symbol": "MANKIND.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 20,
+  "entry_price": 2485.0,
+  "exit_price": 2693.74,
+  "status": "CLOSED",
+  "realized_pnl": 6734.552670200001,
+  "realized_pnl_percent": 8.032220086116693,
+  "max_profit_percent": 9.215291750503019,
+  "max_drawdown_percent": 0.3621730382293763,
+  "regime": "BULL",
+  "confidence": 67.0,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 182.79 deducted",
+  "id": "trade_1796010789394",
+  "timestamp": 1796010789.3943868
+}

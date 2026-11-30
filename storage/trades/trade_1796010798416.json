@@ -1,0 +1,18 @@
+{
+  "symbol": "ZYDUSLIFE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 83,
+  "entry_price": 1194.5,
+  "exit_price": 1153.32,
+  "status": "CLOSED",
+  "realized_pnl": -3748.645008340014,
+  "realized_pnl_percent": -3.7810295262321927,
+  "max_profit_percent": 4.185851820845542,
+  "max_drawdown_percent": 3.5496043879499792,
+  "regime": "SIDEWAYS",
+  "confidence": 44.84,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.71 deducted",
+  "id": "trade_1796010798416",
+  "timestamp": 1796010798.4163072
+}

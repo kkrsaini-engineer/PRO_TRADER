@@ -1,0 +1,18 @@
+{
+  "symbol": "CUPID.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 147,
+  "entry_price": 339.6499938964844,
+  "exit_price": 394.68,
+  "status": "CLOSED",
+  "realized_pnl": 12171.476354444392,
+  "realized_pnl_percent": 15.822334274283634,
+  "max_profit_percent": 20.52112685294445,
+  "max_drawdown_percent": 2.958924767721827,
+  "regime": "BULL",
+  "confidence": 55.09,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved.; Profit protection activated.; costs Rs 189.55 deducted",
+  "id": "trade_1796010804686",
+  "timestamp": 1796010804.686133
+}

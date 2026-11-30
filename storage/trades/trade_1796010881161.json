@@ -1,0 +1,18 @@
+{
+  "symbol": "DLF.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 67,
+  "entry_price": 749.0,
+  "exit_price": 810.34,
+  "status": "CLOSED",
+  "realized_pnl": 6117.102834500005,
+  "realized_pnl_percent": 7.822438524161579,
+  "max_profit_percent": 8.86515679760514,
+  "max_drawdown_percent": 1.9826402651451938,
+  "regime": "BULL",
+  "confidence": 67.74,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 184.25 deducted",
+  "id": "trade_1796010881161",
+  "timestamp": 1796010881.1611412
+}

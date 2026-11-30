@@ -1,0 +1,18 @@
+{
+  "symbol": "GLENMARK.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 4,
+  "entry_price": 2670.0,
+  "exit_price": 2814.32,
+  "status": "OPEN",
+  "realized_pnl": -88.6724159200021,
+  "realized_pnl_percent": 4.924967472659174,
+  "max_profit_percent": 6.629213483146068,
+  "max_drawdown_percent": 2.614234038506554,
+  "regime": "BULL",
+  "confidence": 51.44,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 51.29 deducted",
+  "id": "trade_1796010911428",
+  "timestamp": 1796010911.4285407
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "MRPL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 574,
+  "entry_price": 174.0,
+  "exit_price": 165.59,
+  "status": "CLOSED",
+  "realized_pnl": -5158.240451740003,
+  "realized_pnl_percent": -5.164644611057714,
+  "max_profit_percent": 4.172410636112608,
+  "max_drawdown_percent": 5.873563919944324,
+  "regime": "SIDEWAYS",
+  "confidence": 44.68,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 330.90 deducted",
+  "id": "trade_1796011002999",
+  "timestamp": 1796011002.9991777
+}

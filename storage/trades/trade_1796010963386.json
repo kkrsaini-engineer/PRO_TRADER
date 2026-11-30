@@ -1,0 +1,18 @@
+{
+  "symbol": "WESTLIFE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 75,
+  "entry_price": 659.0499877929688,
+  "exit_price": 625.7,
+  "status": "CLOSED",
+  "realized_pnl": 1473.3172380049928,
+  "realized_pnl_percent": -5.4075527171614635,
+  "max_profit_percent": 9.794399360985379,
+  "max_drawdown_percent": 8.383279117418937,
+  "regime": "BULL",
+  "confidence": 45.75,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 171.64 deducted",
+  "id": "trade_1796010963386",
+  "timestamp": 1796010963.3860343
+}

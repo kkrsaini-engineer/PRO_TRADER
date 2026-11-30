@@ -6,20 +6,34 @@
   "entry_price": 340.8999938964844,
   "buy_probability": 84.18,
   "buy_confidence": 73.45,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 47.26,
   "entry_reasons": [
     "Morning Executor: gap -2.68% (1.02x ATR, WARNING band)",
-    "Company news check unavailable (Unable to fetch news for 'TATACAP.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'TATACAP.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-11-30",
+      "current_price": 339.05,
+      "current_pnl": -542.0482116699186,
+      "current_buy_confidence": 47.26,
+      "current_sell_confidence": 43.2,
+      "current_exit_score": 57.33,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796010543.1310754,
-  "updated_at": 1796010543.1310756
+  "updated_at": 1796010969.8361568
 }

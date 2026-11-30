@@ -1,0 +1,18 @@
+{
+  "symbol": "ORIENTHOT.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 571,
+  "entry_price": 175.0,
+  "exit_price": 175.0,
+  "status": "CLOSED",
+  "realized_pnl": -338.4879000000027,
+  "realized_pnl_percent": -0.33874195646735317,
+  "max_profit_percent": 5.542855398995536,
+  "max_drawdown_percent": 2.7999965122767856,
+  "regime": "BULL",
+  "confidence": 65.5,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 338.49 deducted",
+  "id": "trade_1796010755852",
+  "timestamp": 1796010755.8521087
+}

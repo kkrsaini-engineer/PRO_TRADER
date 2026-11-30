@@ -1,0 +1,18 @@
+{
+  "symbol": "IIFL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 155,
+  "entry_price": 643.9000244140625,
+  "exit_price": 596.21,
+  "status": "CLOSED",
+  "realized_pnl": -7718.676505521169,
+  "realized_pnl_percent": -7.733795783617412,
+  "max_profit_percent": 5.917063851738132,
+  "max_drawdown_percent": 7.889431107624531,
+  "regime": "SIDEWAYS",
+  "confidence": 45.51,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 326.72 deducted",
+  "id": "trade_1796010765116",
+  "timestamp": 1796010765.1163836
+}

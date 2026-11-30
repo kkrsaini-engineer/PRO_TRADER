@@ -1,0 +1,18 @@
+{
+  "symbol": "SATIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 209,
+  "entry_price": 239.3699951171875,
+  "exit_price": 247.46,
+  "status": "CLOSED",
+  "realized_pnl": 6245.769022061835,
+  "realized_pnl_percent": 3.0198638395872894,
+  "max_profit_percent": 14.254085966834943,
+  "max_drawdown_percent": 0.02088612533205379,
+  "regime": "BULL",
+  "confidence": 53.7,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 180.02 deducted",
+  "id": "trade_1796010868927",
+  "timestamp": 1796010868.9276695
+}
