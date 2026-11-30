@@ -1,0 +1,13 @@
+{
+  "id": "paper_SBIN_NS_1796010630220",
+  "symbol": "SBIN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 64,
+  "entry_price": 1126.0999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.83,
+  "reasons": "Morning Executor: gap -0.93% (0.41x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SBIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010630.2221959
+}

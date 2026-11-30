@@ -1,0 +1,13 @@
+{
+  "id": "paper_ASTRAL_NS_1796010521866",
+  "symbol": "ASTRAL.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 78,
+  "entry_price": 1266.199951171875,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 71.91,
+  "reasons": "Morning Executor: gap +0.63% (0.23x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ASTRAL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010521.867901
+}

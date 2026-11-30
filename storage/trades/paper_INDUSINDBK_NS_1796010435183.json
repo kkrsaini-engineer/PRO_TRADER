@@ -1,0 +1,13 @@
+{
+  "id": "paper_INDUSINDBK_NS_1796010435183",
+  "symbol": "INDUSINDBK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 103,
+  "entry_price": 966.9500122070312,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.2,
+  "reasons": "Morning Executor: gap +0.09% (0.03x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'INDUSINDBK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010435.1857545
+}

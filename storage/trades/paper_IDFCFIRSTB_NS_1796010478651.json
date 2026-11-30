@@ -1,0 +1,13 @@
+{
+  "id": "paper_IDFCFIRSTB_NS_1796010478651",
+  "symbol": "IDFCFIRSTB.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1149,
+  "entry_price": 87.01000213623047,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.51,
+  "reasons": "Morning Executor: gap +0.35% (0.13x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'IDFCFIRSTB.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010478.6527784
+}

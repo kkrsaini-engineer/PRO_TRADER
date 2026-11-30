@@ -1,0 +1,13 @@
+{
+  "id": "paper_CHOLAFIN_NS_1796010565113",
+  "symbol": "CHOLAFIN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 55,
+  "entry_price": 1810.199951171875,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.94,
+  "reasons": "Morning Executor: gap -1.77% (0.63x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CHOLAFIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010565.1144266
+}

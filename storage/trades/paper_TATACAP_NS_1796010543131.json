@@ -1,0 +1,13 @@
+{
+  "id": "paper_TATACAP_NS_1796010543131",
+  "symbol": "TATACAP.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 293,
+  "entry_price": 340.8999938964844,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.45,
+  "reasons": "Morning Executor: gap -2.68% (1.02x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'TATACAP.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010543.1323392
+}

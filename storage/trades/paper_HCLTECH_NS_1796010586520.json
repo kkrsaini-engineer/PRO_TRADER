@@ -1,0 +1,13 @@
+{
+  "id": "paper_HCLTECH_NS_1796010586520",
+  "symbol": "HCLTECH.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 69,
+  "entry_price": 1429.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.29,
+  "reasons": "Morning Executor: gap -2.70% (0.98x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HCLTECH.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010586.522048
+}

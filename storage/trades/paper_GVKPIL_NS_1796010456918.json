@@ -1,0 +1,13 @@
+{
+  "id": "paper_GVKPIL_NS_1796010456918",
+  "symbol": "GVKPIL.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 48543,
+  "entry_price": 2.059999942779541,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 74.47,
+  "reasons": "Morning Executor: gap +3.52% (1.17x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'GVKPIL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796010456.9268055
+}
