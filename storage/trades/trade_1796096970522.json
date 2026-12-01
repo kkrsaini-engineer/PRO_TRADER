@@ -1,0 +1,18 @@
+{
+  "symbol": "MAZDOCK.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 54,
+  "entry_price": 1834.9000244140625,
+  "exit_price": 1940.04,
+  "status": "CLOSED",
+  "realized_pnl": -6006.9931713095775,
+  "realized_pnl_percent": -6.062489116758996,
+  "max_profit_percent": 2.387053694770735,
+  "max_drawdown_percent": 6.812360255971775,
+  "regime": "BEAR",
+  "confidence": 49.16,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.43 deducted",
+  "id": "trade_1796096970522",
+  "timestamp": 1796096970.5226564
+}

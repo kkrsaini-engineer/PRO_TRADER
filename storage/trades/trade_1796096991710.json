@@ -1,0 +1,18 @@
+{
+  "symbol": "PHOENIXLTD.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 44,
+  "entry_price": 2240.89990234375,
+  "exit_price": 2564.7,
+  "status": "CLOSED",
+  "realized_pnl": 13891.068354532408,
+  "realized_pnl_percent": 14.08836238675586,
+  "max_profit_percent": 5.8280201413573085,
+  "max_drawdown_percent": 0.0,
+  "regime": "BULL",
+  "confidence": 59.92,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Final profit target reached.; Excellent risk/reward profile.; High market volatility.; Final target achieved.; costs Rs 356.14 deducted",
+  "id": "trade_1796096991710",
+  "timestamp": 1796096991.7103608
+}

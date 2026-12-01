@@ -1,0 +1,18 @@
+{
+  "symbol": "CEMPRO.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 37,
+  "entry_price": 1318.0,
+  "exit_price": 1318.0,
+  "status": "CLOSED",
+  "realized_pnl": 4277.917396000003,
+  "realized_pnl_percent": -0.3554662018619501,
+  "max_profit_percent": 10.561453047941956,
+  "max_drawdown_percent": 2.731411229135053,
+  "regime": "BULL",
+  "confidence": 58.28,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 173.35 deducted",
+  "id": "trade_1796097013395",
+  "timestamp": 1796097013.3951657
+}

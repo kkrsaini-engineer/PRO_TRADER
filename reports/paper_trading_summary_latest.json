@@ -1,69 +1,65 @@
 {
-  "date": "2026-11-30",
-  "opening_balance": 673864.6664680261,
-  "total_capital_in_positions": 7840306.370000001,
-  "remaining_balance": 1943876.8670541495,
-  "portfolio_value": 9784183.23705415,
-  "realized_pnl": -205475.48833756812,
-  "portfolio_return_percent": -2.1581676294584944,
+  "date": "2026-12-01",
+  "opening_balance": 1943876.8670541495,
+  "total_capital_in_positions": 6740110.18,
+  "remaining_balance": 3044067.848216828,
+  "portfolio_value": 9784178.028216828,
+  "realized_pnl": -201988.64402646583,
+  "portfolio_return_percent": -2.1582197178317233,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "ADANIENSOL.NS",
-      "pnl": -5844.893315360251
+      "symbol": "ORIENTELEC.NS",
+      "pnl": -6981.166992378505
     },
     {
-      "symbol": "ORIENTHOT.NS",
-      "pnl": -338.4879000000027
+      "symbol": "HARDWYN.NS",
+      "pnl": -2536.3091046138347
     },
     {
-      "symbol": "IIFL.NS",
-      "pnl": -7718.676505521169
+      "symbol": "MAZDOCK.NS",
+      "pnl": -6006.9931713095775
     },
     {
-      "symbol": "MANKIND.NS",
-      "pnl": 6734.552670200001
+      "symbol": "SHREEJISPG.NS",
+      "pnl": 6903.6513452300005
     },
     {
-      "symbol": "ZYDUSLIFE.NS",
-      "pnl": -3748.645008340014
+      "symbol": "PHOENIXLTD.NS",
+      "pnl": 13891.068354532408
     },
     {
-      "symbol": "CUPID.NS",
-      "pnl": 12171.476354444392
+      "symbol": "CEMPRO.NS",
+      "pnl": 4277.917396000003
     },
     {
-      "symbol": "SATIN.NS",
-      "pnl": 6245.769022061835
+      "symbol": "ABDL.NS",
+      "pnl": 10736.70907284799
     },
     {
-      "symbol": "DLF.NS",
-      "pnl": 6117.102834500005
+      "symbol": "UYFINCORP.NS",
+      "pnl": -5477.890512109103
     },
     {
-      "symbol": "RATNAVEER.NS",
-      "pnl": 12883.012207560001
+      "symbol": "BSE.NS",
+      "pnl": 7872.7170094799985
     },
     {
-      "symbol": "ICICIBANK.NS",
-      "pnl": 1560.616627360004
+      "symbol": "HAL.NS",
+      "pnl": 6629.601323000006
     },
     {
-      "symbol": "WESTLIFE.NS",
-      "pnl": 1473.3172380049928
+      "symbol": "MCX.NS",
+      "pnl": 9813.646477240005
     },
     {
-      "symbol": "BHARTIARTL.NS",
-      "pnl": 1612.6745157600053
+      "symbol": "KARURVYSYA.NS",
+      "pnl": -6965.290459538183
     },
     {
-      "symbol": "MRPL.NS",
-      "pnl": -5158.240451740003
-    },
-    {
-      "symbol": "GHCLTEXTIL.NS",
-      "pnl": 13994.623974225191
+      "symbol": "AFCONS.NS",
+      "pnl": -11245.911320120005
     }
   ],
-  "open_positions_now": 95
+  "open_positions_now": 82
 }

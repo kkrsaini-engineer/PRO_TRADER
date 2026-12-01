@@ -1,0 +1,18 @@
+{
+  "symbol": "UYFINCORP.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1655,
+  "entry_price": 30.200000762939453,
+  "exit_price": 27.75,
+  "status": "CLOSED",
+  "realized_pnl": -5477.890512109103,
+  "realized_pnl_percent": -8.454771944923088,
+  "max_profit_percent": 5.794701840364018,
+  "max_drawdown_percent": 8.940399651422574,
+  "regime": "BULL",
+  "confidence": 53.81,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 171.03 deducted",
+  "id": "trade_1796097025195",
+  "timestamp": 1796097025.1950989
+}

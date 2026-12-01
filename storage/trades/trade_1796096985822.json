@@ -1,0 +1,18 @@
+{
+  "symbol": "SHREEJISPG.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 57,
+  "entry_price": 864.0,
+  "exit_price": 942.27,
+  "status": "CLOSED",
+  "realized_pnl": 6903.6513452300005,
+  "realized_pnl_percent": 8.68993944279971,
+  "max_profit_percent": 9.363428751627605,
+  "max_drawdown_percent": 0.740743566442419,
+  "regime": "BULL",
+  "confidence": 51.3,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 181.77 deducted",
+  "id": "trade_1796096985822",
+  "timestamp": 1796096985.8223112
+}

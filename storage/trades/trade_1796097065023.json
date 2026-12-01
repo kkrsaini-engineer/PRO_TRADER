@@ -1,0 +1,18 @@
+{
+  "symbol": "BSE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 13,
+  "entry_price": 3665.0,
+  "exit_price": 4071.64,
+  "status": "CLOSED",
+  "realized_pnl": 7872.7170094799985,
+  "realized_pnl_percent": 10.721914772840803,
+  "max_profit_percent": 11.320597608287859,
+  "max_drawdown_percent": 0.36289355601978174,
+  "regime": "BULL",
+  "confidence": 69.41,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; Profit protection activated.; costs Rs 177.86 deducted",
+  "id": "trade_1796097065023",
+  "timestamp": 1796097065.0231147
+}

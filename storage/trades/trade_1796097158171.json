@@ -1,0 +1,18 @@
+{
+  "symbol": "AFCONS.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 454,
+  "entry_price": 220.0,
+  "exit_price": 244.02,
+  "status": "CLOSED",
+  "realized_pnl": -11245.911320120005,
+  "realized_pnl_percent": -11.259422627272732,
+  "max_profit_percent": 3.1363608620383525,
+  "max_drawdown_percent": 5.927272727272723,
+  "regime": "SIDEWAYS",
+  "confidence": 54.18,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 340.83 deducted",
+  "id": "trade_1796097158171",
+  "timestamp": 1796097158.171349
+}
