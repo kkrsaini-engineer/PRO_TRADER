@@ -1,0 +1,18 @@
+{
+  "symbol": "UNIONBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 472,
+  "entry_price": 211.6300048828125,
+  "exit_price": 213.14,
+  "status": "CLOSED",
+  "realized_pnl": 373.2479612598697,
+  "realized_pnl_percent": 0.3736613715896696,
+  "max_profit_percent": 3.364359945618349,
+  "max_drawdown_percent": 0.009452763006627446,
+  "regime": "BULL",
+  "confidence": 74.01,
+  "reasons": "Healthy risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 339.47 deducted",
+  "id": "trade_1796183880792",
+  "timestamp": 1796183880.792651
+}

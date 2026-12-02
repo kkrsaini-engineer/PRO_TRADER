@@ -1,0 +1,18 @@
+{
+  "symbol": "TVSMOTOR.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 11,
+  "entry_price": 4276.10009765625,
+  "exit_price": 4311.24,
+  "status": "CLOSED",
+  "realized_pnl": 2724.784616172594,
+  "realized_pnl_percent": 0.4638429561435538,
+  "max_profit_percent": 8.418886176151902,
+  "max_drawdown_percent": 1.6627323035590371,
+  "regime": "BULL",
+  "confidence": 50.26,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 168.36 deducted",
+  "id": "trade_1796183983090",
+  "timestamp": 1796183983.0907114
+}

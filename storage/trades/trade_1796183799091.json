@@ -1,0 +1,18 @@
+{
+  "symbol": "ZENTEC.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 29,
+  "entry_price": 1730.0,
+  "exit_price": 1955.83,
+  "status": "CLOSED",
+  "realized_pnl": 9292.593827430002,
+  "realized_pnl_percent": 12.679115450009967,
+  "max_profit_percent": 15.820809248554916,
+  "max_drawdown_percent": 3.9710954434609826,
+  "regime": "BULL",
+  "confidence": 56.37,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved.; Profit protection activated.; costs Rs 187.96 deducted",
+  "id": "trade_1796183799091",
+  "timestamp": 1796183799.091935
+}

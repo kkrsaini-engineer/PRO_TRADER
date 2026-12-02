@@ -1,0 +1,18 @@
+{
+  "symbol": "GESHIP.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 32,
+  "entry_price": 1521.0,
+  "exit_price": 1618.19,
+  "status": "OPEN",
+  "realized_pnl": 2932.2503708799995,
+  "realized_pnl_percent": 6.024511774490466,
+  "max_profit_percent": 10.453648915187378,
+  "max_drawdown_percent": 0.30900723208415815,
+  "regime": "BULL",
+  "confidence": 61.34,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 177.83 deducted",
+  "id": "trade_1796183933134",
+  "timestamp": 1796183933.1345565
+}

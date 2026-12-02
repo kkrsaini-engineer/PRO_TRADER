@@ -1,0 +1,18 @@
+{
+  "symbol": "WOCKPHARMA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 24,
+  "entry_price": 2079.300048828125,
+  "exit_price": 2402.03,
+  "status": "CLOSED",
+  "realized_pnl": 11581.964771491406,
+  "realized_pnl_percent": 15.142477363805924,
+  "max_profit_percent": 18.54950907105745,
+  "max_drawdown_percent": 1.3610372800248167,
+  "regime": "BULL",
+  "confidence": 57.38,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 188.94 deducted",
+  "id": "trade_1796183854257",
+  "timestamp": 1796183854.257911
+}

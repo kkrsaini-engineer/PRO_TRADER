@@ -1,0 +1,18 @@
+{
+  "symbol": "TFCILTD.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 299,
+  "entry_price": 167.0,
+  "exit_price": 175.46,
+  "status": "OPEN",
+  "realized_pnl": 2348.5333139400027,
+  "realized_pnl_percent": 4.703369142530997,
+  "max_profit_percent": 5.317365269461075,
+  "max_drawdown_percent": 4.862272525261976,
+  "regime": "BULL",
+  "confidence": 55.0,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 181.01 deducted",
+  "id": "trade_1796183973542",
+  "timestamp": 1796183973.5427604
+}

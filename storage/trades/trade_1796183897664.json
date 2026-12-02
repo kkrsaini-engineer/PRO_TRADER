@@ -1,0 +1,18 @@
+{
+  "symbol": "DIACABS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 264,
+  "entry_price": 377.70001220703125,
+  "exit_price": 342.9,
+  "status": "CLOSED",
+  "realized_pnl": -9510.867045699326,
+  "realized_pnl_percent": -9.53826062282272,
+  "max_profit_percent": 2.6740734073371786,
+  "max_drawdown_percent": 8.432619823707462,
+  "regime": "SIDEWAYS",
+  "confidence": 41.61,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 323.66 deducted",
+  "id": "trade_1796183897664",
+  "timestamp": 1796183897.6640747
+}

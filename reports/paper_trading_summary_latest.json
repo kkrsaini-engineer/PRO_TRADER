@@ -1,65 +1,41 @@
 {
-  "date": "2026-12-01",
-  "opening_balance": 1943876.8670541495,
-  "total_capital_in_positions": 6740110.18,
-  "remaining_balance": 3044067.848216828,
-  "portfolio_value": 9784178.028216828,
-  "realized_pnl": -201988.64402646583,
-  "portfolio_return_percent": -2.1582197178317233,
+  "date": "2026-12-02",
+  "opening_balance": 718852.8910406195,
+  "total_capital_in_positions": 8403118.639999999,
+  "remaining_balance": 1373919.6773866583,
+  "portfolio_value": 9777038.317386657,
+  "realized_pnl": -197656.97485663687,
+  "portfolio_return_percent": -2.22961682613343,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "ORIENTELEC.NS",
-      "pnl": -6981.166992378505
+      "symbol": "ZENTEC.NS",
+      "pnl": 9292.593827430002
     },
     {
-      "symbol": "HARDWYN.NS",
-      "pnl": -2536.3091046138347
+      "symbol": "WOCKPHARMA.NS",
+      "pnl": 11581.964771491406
     },
     {
-      "symbol": "MAZDOCK.NS",
-      "pnl": -6006.9931713095775
+      "symbol": "UNIONBANK.NS",
+      "pnl": 373.2479612598697
     },
     {
-      "symbol": "SHREEJISPG.NS",
-      "pnl": 6903.6513452300005
+      "symbol": "DIACABS.NS",
+      "pnl": -9510.867045699326
     },
     {
-      "symbol": "PHOENIXLTD.NS",
-      "pnl": 13891.068354532408
+      "symbol": "TVSMOTOR.NS",
+      "pnl": 2724.784616172594
     },
     {
-      "symbol": "CEMPRO.NS",
-      "pnl": 4277.917396000003
+      "symbol": "CUB.NS",
+      "pnl": -7593.023387789008
     },
     {
-      "symbol": "ABDL.NS",
-      "pnl": 10736.70907284799
-    },
-    {
-      "symbol": "UYFINCORP.NS",
-      "pnl": -5477.890512109103
-    },
-    {
-      "symbol": "BSE.NS",
-      "pnl": 7872.7170094799985
-    },
-    {
-      "symbol": "HAL.NS",
-      "pnl": 6629.601323000006
-    },
-    {
-      "symbol": "MCX.NS",
-      "pnl": 9813.646477240005
-    },
-    {
-      "symbol": "KARURVYSYA.NS",
-      "pnl": -6965.290459538183
-    },
-    {
-      "symbol": "AFCONS.NS",
-      "pnl": -11245.911320120005
+      "symbol": "PETRONET.NS",
+      "pnl": 6185.369423777049
     }
   ],
-  "open_positions_now": 82
+  "open_positions_now": 99
 }
