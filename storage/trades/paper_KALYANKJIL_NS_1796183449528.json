@@ -1,0 +1,13 @@
+{
+  "id": "paper_KALYANKJIL_NS_1796183449528",
+  "symbol": "KALYANKJIL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 142,
+  "entry_price": 703.5,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.85,
+  "reasons": "Morning Executor: gap +0.87% (0.21x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'KALYANKJIL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183449.5302765
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_TECHM_NS_1796183549878",
+  "symbol": "TECHM.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 109,
+  "entry_price": 912.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.11,
+  "reasons": "Morning Executor: gap -0.72% (0.24x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TECHM.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183549.8801985
+}

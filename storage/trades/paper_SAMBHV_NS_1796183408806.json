@@ -1,0 +1,13 @@
+{
+  "id": "paper_SAMBHV_NS_1796183408806",
+  "symbol": "SAMBHV.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 566,
+  "entry_price": 176.60000610351562,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.82,
+  "reasons": "Morning Executor: gap -0.25% (0.05x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SAMBHV.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183408.8080096
+}

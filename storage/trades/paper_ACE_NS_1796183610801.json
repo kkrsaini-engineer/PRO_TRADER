@@ -1,0 +1,13 @@
+{
+  "id": "paper_ACE_NS_1796183610801",
+  "symbol": "ACE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 73,
+  "entry_price": 1356.5999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.58,
+  "reasons": "Morning Executor: gap +0.56% (0.17x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ACE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183610.8032837
+}

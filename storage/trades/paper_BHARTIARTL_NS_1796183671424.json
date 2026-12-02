@@ -1,0 +1,13 @@
+{
+  "id": "paper_BHARTIARTL_NS_1796183671424",
+  "symbol": "BHARTIARTL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 47,
+  "entry_price": 2098.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.6,
+  "reasons": "Morning Executor: gap -0.14% (0.06x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BHARTIARTL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183671.4261808
+}

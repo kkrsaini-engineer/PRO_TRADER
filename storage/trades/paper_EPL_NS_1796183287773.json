@@ -1,0 +1,13 @@
+{
+  "id": "paper_EPL_NS_1796183287773",
+  "symbol": "EPL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 425,
+  "entry_price": 234.80999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.17,
+  "reasons": "Morning Executor: gap -0.44% (0.14x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'EPL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183287.7749865
+}

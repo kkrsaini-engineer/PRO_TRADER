@@ -1,0 +1,13 @@
+{
+  "id": "paper_EICHERMOT_NS_1796183489905",
+  "symbol": "EICHERMOT.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 12,
+  "entry_price": 7900.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.96,
+  "reasons": "Morning Executor: gap -3.90% (1.55x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'EICHERMOT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183489.9068944
+}

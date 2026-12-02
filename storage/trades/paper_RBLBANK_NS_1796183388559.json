@@ -1,0 +1,13 @@
+{
+  "id": "paper_RBLBANK_NS_1796183388559",
+  "symbol": "RBLBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 253,
+  "entry_price": 394.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.28,
+  "reasons": "Morning Executor: gap +0.90% (0.30x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'RBLBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183388.5602348
+}

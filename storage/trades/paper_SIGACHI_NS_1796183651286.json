@@ -1,0 +1,13 @@
+{
+  "id": "paper_SIGACHI_NS_1796183651286",
+  "symbol": "SIGACHI.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 3205,
+  "entry_price": 31.200000762939453,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.32,
+  "reasons": "Morning Executor: gap +0.78% (0.17x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SIGACHI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183651.2880712
+}

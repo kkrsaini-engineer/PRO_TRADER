@@ -1,0 +1,13 @@
+{
+  "id": "paper_LT_NS_1796183631113",
+  "symbol": "LT.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 24,
+  "entry_price": 4129.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.93,
+  "reasons": "Morning Executor: gap -0.83% (0.45x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'LT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183631.1144207
+}

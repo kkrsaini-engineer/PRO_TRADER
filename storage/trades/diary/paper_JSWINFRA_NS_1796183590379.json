@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_JSWINFRA_NS_1796183590379",
+  "symbol": "JSWINFRA.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-02",
+  "entry_price": 353.1000061035156,
+  "buy_probability": 78.13,
+  "buy_confidence": 68.32,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.91% (0.29x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'JSWINFRA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796183590.3797872,
+  "updated_at": 1796183590.3797872
+}

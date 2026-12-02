@@ -1,0 +1,13 @@
+{
+  "id": "paper_BELRISE_NS_1796183368499",
+  "symbol": "BELRISE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 408,
+  "entry_price": 245.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.38,
+  "reasons": "Morning Executor: gap +0.26% (0.08x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BELRISE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183368.5007172
+}

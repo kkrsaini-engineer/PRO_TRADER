@@ -1,0 +1,13 @@
+{
+  "id": "paper_VRLLOG_NS_1796183308243",
+  "symbol": "VRLLOG.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 298,
+  "entry_price": 334.5,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.1,
+  "reasons": "Morning Executor: gap -0.21% (0.04x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'VRLLOG.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183308.2448575
+}

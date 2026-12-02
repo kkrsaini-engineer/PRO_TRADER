@@ -1,0 +1,13 @@
+{
+  "id": "paper_SOUTHBANK_NS_1796183328301",
+  "symbol": "SOUTHBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1725,
+  "entry_price": 57.95000076293945,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.44,
+  "reasons": "Morning Executor: gap -1.68% (0.52x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SOUTHBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183328.3030753
+}

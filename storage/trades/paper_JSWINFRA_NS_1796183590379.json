@@ -1,0 +1,13 @@
+{
+  "id": "paper_JSWINFRA_NS_1796183590379",
+  "symbol": "JSWINFRA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 283,
+  "entry_price": 353.1000061035156,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.32,
+  "reasons": "Morning Executor: gap +0.91% (0.29x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'JSWINFRA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183590.4764025
+}

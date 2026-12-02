@@ -1,0 +1,13 @@
+{
+  "id": "paper_PIDILITIND_NS_1796183691453",
+  "symbol": "PIDILITIND.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 26,
+  "entry_price": 1598.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.77,
+  "reasons": "Morning Executor: gap -0.10% (0.04x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PIDILITIND.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183691.454554
+}
