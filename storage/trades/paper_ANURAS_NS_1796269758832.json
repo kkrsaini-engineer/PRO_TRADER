@@ -1,0 +1,13 @@
+{
+  "id": "paper_ANURAS_NS_1796269758832",
+  "symbol": "ANURAS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 73,
+  "entry_price": 1364.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.45,
+  "reasons": "Morning Executor: gap +0.10% (0.04x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ANURAS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269758.834929
+}

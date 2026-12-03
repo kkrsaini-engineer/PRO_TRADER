@@ -1,0 +1,13 @@
+{
+  "id": "paper_PNB_NS_1796269685377",
+  "symbol": "PNB.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 668,
+  "entry_price": 149.58999633789062,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.45,
+  "reasons": "Morning Executor: gap -0.16% (0.06x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PNB.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269685.3794658
+}

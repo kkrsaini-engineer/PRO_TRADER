@@ -1,0 +1,13 @@
+{
+  "id": "paper_UNIONBANK_NS_1796269636927",
+  "symbol": "UNIONBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 469,
+  "entry_price": 213.14999389648438,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.98,
+  "reasons": "Morning Executor: gap +0.47% (0.17x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'UNIONBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269636.964361
+}
