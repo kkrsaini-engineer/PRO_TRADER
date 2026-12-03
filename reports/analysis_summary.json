@@ -167,18 +167,18 @@
     "rejected_by_insufficient_history": 0,
     "rejected_by_other": 0,
     "other_reasons_breakdown": {},
-    "executed": 0
+    "executed": 6
   },
   "execution_summary": {
     "buy_generated": 226,
-    "buy_executed": 0,
-    "buy_rejected": 226,
+    "buy_executed": 6,
+    "buy_rejected": 220,
     "reasons": {
-      "Not Attempted (ranked below daily candidate limit)": 126,
+      "Not Attempted (ranked below daily candidate limit)": 123,
       "Liquidity": 52,
       "Capital / Portfolio Rules": 23,
       "Risk Engine (execution stage)": 21,
-      "Other": 4
+      "Other": 1
     }
   },
   "regime_stats": {

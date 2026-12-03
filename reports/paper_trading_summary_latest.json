@@ -1,21 +1,29 @@
 {
   "date": "2026-12-03",
-  "opening_balance": 1373919.6773866583,
-  "total_capital_in_positions": 8247959.750000002,
-  "remaining_balance": 1508093.8303417582,
-  "portfolio_value": 9756053.58034176,
-  "realized_pnl": -212906.5119015369,
-  "portfolio_return_percent": -2.4394641965823993,
+  "opening_balance": 908970.0622448344,
+  "total_capital_in_positions": 8520428.55,
+  "remaining_balance": 1218651.5246584713,
+  "portfolio_value": 9739080.074658472,
+  "realized_pnl": -234612.13758482388,
+  "portfolio_return_percent": -2.609199253415279,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "INDIGO.NS",
-      "pnl": 1522.7868264600056
+      "symbol": "GESHIP.NS",
+      "pnl": 8425.845400570004
     },
     {
-      "symbol": "LODHA.NS",
-      "pnl": 7304.739033960005
+      "symbol": "AARTIPHARM.NS",
+      "pnl": 12013.784727840002
+    },
+    {
+      "symbol": "IDFCFIRSTB.NS",
+      "pnl": -1336.741681824503
+    },
+    {
+      "symbol": "EPL.NS",
+      "pnl": -1581.398359899844
     }
   ],
-  "open_positions_now": 97
+  "open_positions_now": 99
 }

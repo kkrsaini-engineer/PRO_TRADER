@@ -1,0 +1,18 @@
+{
+  "symbol": "IDFCFIRSTB.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1149,
+  "entry_price": 87.01000213623047,
+  "exit_price": 86.14,
+  "status": "CLOSED",
+  "realized_pnl": -1336.741681824503,
+  "realized_pnl_percent": -1.337082738812093,
+  "max_profit_percent": 2.25261353448068,
+  "max_drawdown_percent": 0.9998875012878596,
+  "regime": "BULL",
+  "confidence": 75.57,
+  "reasons": "Below preferred risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 337.11 deducted",
+  "id": "trade_1796270072860",
+  "timestamp": 1796270072.8603158
+}

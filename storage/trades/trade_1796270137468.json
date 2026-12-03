@@ -1,0 +1,18 @@
+{
+  "symbol": "EPL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 425,
+  "entry_price": 234.80999755859375,
+  "exit_price": 231.88,
+  "status": "CLOSED",
+  "realized_pnl": -1581.398359899844,
+  "realized_pnl_percent": -1.5846588118476033,
+  "max_profit_percent": 1.3159586361458848,
+  "max_drawdown_percent": 1.247816357505226,
+  "regime": "SIDEWAYS",
+  "confidence": 54.47,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 336.15 deducted",
+  "id": "trade_1796270137468",
+  "timestamp": 1796270137.4682477
+}

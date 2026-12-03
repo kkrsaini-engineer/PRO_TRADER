@@ -76,16 +76,29 @@
         "Below preferred risk/reward profile.",
         "Continue holding position."
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "current_price": 196.34,
+      "current_pnl": -4612.352960205077,
+      "current_buy_confidence": 48.47,
+      "current_sell_confidence": 41.16,
+      "current_exit_score": 56.88,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 5,
+  "holding_days": 6,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1795664882.7159693,
-  "updated_at": 1796268112.1324315
+  "updated_at": 1796269890.4916906
 }
