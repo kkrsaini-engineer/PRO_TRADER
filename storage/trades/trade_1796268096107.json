@@ -1,0 +1,18 @@
+{
+  "symbol": "INDIGO.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 5,
+  "entry_price": 5450.0,
+  "exit_price": 5450.0,
+  "status": "CLOSED",
+  "realized_pnl": 1522.7868264600056,
+  "realized_pnl_percent": -0.38125871559632374,
+  "max_profit_percent": 5.779816513761468,
+  "max_drawdown_percent": 0.7522935779816514,
+  "regime": "BULL",
+  "confidence": 53.27,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 103.89 deducted",
+  "id": "trade_1796268096107",
+  "timestamp": 1796268096.1078424
+}

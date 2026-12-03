@@ -1,0 +1,18 @@
+{
+  "symbol": "LODHA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 42,
+  "entry_price": 1180.0,
+  "exit_price": 1270.9,
+  "status": "CLOSED",
+  "realized_pnl": 7304.739033960005,
+  "realized_pnl_percent": 7.336591456416472,
+  "max_profit_percent": 12.584745762711863,
+  "max_drawdown_percent": 0.46610169491525427,
+  "regime": "BULL",
+  "confidence": 77.1,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 181.79 deducted",
+  "id": "trade_1796268160626",
+  "timestamp": 1796268160.6269524
+}

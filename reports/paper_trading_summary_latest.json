@@ -1,41 +1,21 @@
 {
-  "date": "2026-12-02",
-  "opening_balance": 718852.8910406195,
-  "total_capital_in_positions": 8403118.639999999,
-  "remaining_balance": 1373919.6773866583,
-  "portfolio_value": 9777038.317386657,
-  "realized_pnl": -197656.97485663687,
-  "portfolio_return_percent": -2.22961682613343,
+  "date": "2026-12-03",
+  "opening_balance": 1373919.6773866583,
+  "total_capital_in_positions": 8247959.750000002,
+  "remaining_balance": 1508093.8303417582,
+  "portfolio_value": 9756053.58034176,
+  "realized_pnl": -212906.5119015369,
+  "portfolio_return_percent": -2.4394641965823993,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "ZENTEC.NS",
-      "pnl": 9292.593827430002
+      "symbol": "INDIGO.NS",
+      "pnl": 1522.7868264600056
     },
     {
-      "symbol": "WOCKPHARMA.NS",
-      "pnl": 11581.964771491406
-    },
-    {
-      "symbol": "UNIONBANK.NS",
-      "pnl": 373.2479612598697
-    },
-    {
-      "symbol": "DIACABS.NS",
-      "pnl": -9510.867045699326
-    },
-    {
-      "symbol": "TVSMOTOR.NS",
-      "pnl": 2724.784616172594
-    },
-    {
-      "symbol": "CUB.NS",
-      "pnl": -7593.023387789008
-    },
-    {
-      "symbol": "PETRONET.NS",
-      "pnl": 6185.369423777049
+      "symbol": "LODHA.NS",
+      "pnl": 7304.739033960005
     }
   ],
-  "open_positions_now": 99
+  "open_positions_now": 97
 }
