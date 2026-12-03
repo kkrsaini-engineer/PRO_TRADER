@@ -2,8 +2,8 @@
   "total_capital": 10000000.0,
   "available_capital": 1373919.6773866583,
   "used_capital": 8353570.570488155,
-  "total_pnl": -197656.97485663687,
-  "total_pnl_percent": -1.9765697485663685,
+  "total_pnl": -197656.97485663692,
+  "total_pnl_percent": -1.9765697485663691,
   "exposure": 0.8353570570488155,
   "risk_score": 0.0,
   "peak_equity": 10003471.560464654,
@@ -6861,5 +6861,5 @@
     "KALYANKJIL.NS": "Consumer Cyclical",
     "EPL.NS": "Consumer Cyclical"
   },
-  "saved_at": 1796184040.4019408
+  "saved_at": 1796267933.3972807
 }
