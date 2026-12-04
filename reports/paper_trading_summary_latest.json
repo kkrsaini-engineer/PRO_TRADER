@@ -1,29 +1,57 @@
 {
-  "date": "2026-12-03",
-  "opening_balance": 908970.0622448344,
-  "total_capital_in_positions": 8520428.55,
-  "remaining_balance": 1218651.5246584713,
-  "portfolio_value": 9739080.074658472,
-  "realized_pnl": -234612.13758482388,
-  "portfolio_return_percent": -2.609199253415279,
+  "date": "2026-12-04",
+  "opening_balance": 746670.8481447995,
+  "total_capital_in_positions": 8069171.980000002,
+  "remaining_balance": 1614995.9171609506,
+  "portfolio_value": 9684167.897160953,
+  "realized_pnl": -275423.23238703154,
+  "portfolio_return_percent": -3.1583210283904704,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "GESHIP.NS",
-      "pnl": 8425.845400570004
+      "symbol": "INDUSINDBK.NS",
+      "pnl": -5983.424079947842
     },
     {
-      "symbol": "AARTIPHARM.NS",
-      "pnl": 12013.784727840002
+      "symbol": "GABRIEL.NS",
+      "pnl": -5620.991765401872
     },
     {
-      "symbol": "IDFCFIRSTB.NS",
-      "pnl": -1336.741681824503
+      "symbol": "DLF.NS",
+      "pnl": -3116.7455824284616
     },
     {
-      "symbol": "EPL.NS",
-      "pnl": -1581.398359899844
+      "symbol": "SONACOMS.NS",
+      "pnl": 7824.573796590001
+    },
+    {
+      "symbol": "FEDERALBNK.NS",
+      "pnl": -3923.9024883599955
+    },
+    {
+      "symbol": "ADANIPOWER.NS",
+      "pnl": -5384.129963904864
+    },
+    {
+      "symbol": "GLENMARK.NS",
+      "pnl": 1225.187659079998
+    },
+    {
+      "symbol": "DCBBANK.NS",
+      "pnl": -5235.469191427474
+    },
+    {
+      "symbol": "TMCV.NS",
+      "pnl": -7043.231441250009
+    },
+    {
+      "symbol": "SOUTHBANK.NS",
+      "pnl": -6659.621279043395
+    },
+    {
+      "symbol": "KTKBANK.NS",
+      "pnl": -7106.3752423999995
     }
   ],
-  "open_positions_now": 99
+  "open_positions_now": 93
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "ADANIPOWER.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 485,
+  "entry_price": 205.85000610351562,
+  "exit_price": 195.43,
+  "status": "CLOSED",
+  "realized_pnl": -5384.129963904864,
+  "realized_pnl_percent": -5.39290676001569,
+  "max_profit_percent": 2.8418706200012362,
+  "max_drawdown_percent": 5.756621691600349,
+  "regime": "SIDEWAYS",
+  "confidence": 46.26,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.43 deducted",
+  "id": "trade_1796356402298",
+  "timestamp": 1796356402.2988503
+}

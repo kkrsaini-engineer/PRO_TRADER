@@ -1,0 +1,18 @@
+{
+  "symbol": "KTKBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 296,
+  "entry_price": 337.5,
+  "exit_price": 314.6,
+  "status": "CLOSED",
+  "realized_pnl": -7106.3752423999995,
+  "realized_pnl_percent": -7.11348873113113,
+  "max_profit_percent": 1.4814814814814816,
+  "max_drawdown_percent": 7.007407407407401,
+  "regime": "SIDEWAYS",
+  "confidence": 44.62,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 327.98 deducted",
+  "id": "trade_1796356516609",
+  "timestamp": 1796356516.6099274
+}

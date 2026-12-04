@@ -1,0 +1,18 @@
+{
+  "symbol": "GABRIEL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 32,
+  "entry_price": 1552.699951171875,
+  "exit_price": 1424.91,
+  "status": "CLOSED",
+  "realized_pnl": -5620.991765401872,
+  "realized_pnl_percent": -8.572371647139336,
+  "max_profit_percent": 2.7693727172253375,
+  "max_drawdown_percent": 9.261283937269672,
+  "regime": "SIDEWAYS",
+  "confidence": 45.94,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 170.02 deducted",
+  "id": "trade_1796356344069",
+  "timestamp": 1796356344.0695145
+}

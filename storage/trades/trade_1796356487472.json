@@ -1,0 +1,18 @@
+{
+  "symbol": "DCBBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 436,
+  "entry_price": 228.85000610351562,
+  "exit_price": 217.6,
+  "status": "CLOSED",
+  "realized_pnl": -5235.469191427474,
+  "realized_pnl_percent": -5.247086100421878,
+  "max_profit_percent": 5.802924860083873,
+  "max_drawdown_percent": 11.299978116956797,
+  "regime": "SIDEWAYS",
+  "confidence": 44.95,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.47 deducted",
+  "id": "trade_1796356487472",
+  "timestamp": 1796356487.4726255
+}

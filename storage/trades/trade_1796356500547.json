@@ -1,0 +1,18 @@
+{
+  "symbol": "SOUTHBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1725,
+  "entry_price": 57.95000076293945,
+  "exit_price": 54.28,
+  "status": "CLOSED",
+  "realized_pnl": -6659.621279043395,
+  "realized_pnl_percent": -6.662036179481359,
+  "max_profit_percent": 1.7256255165392962,
+  "max_drawdown_percent": 6.5056089872818195,
+  "regime": "BULL",
+  "confidence": 50.66,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 328.87 deducted",
+  "id": "trade_1796356500547",
+  "timestamp": 1796356500.547846
+}

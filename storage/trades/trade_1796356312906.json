@@ -1,0 +1,18 @@
+{
+  "symbol": "INDUSINDBK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 103,
+  "entry_price": 966.9500122070312,
+  "exit_price": 912.05,
+  "status": "CLOSED",
+  "realized_pnl": -5983.424079947842,
+  "realized_pnl_percent": -6.007704140696147,
+  "max_profit_percent": 0.21200556048287553,
+  "max_drawdown_percent": 5.470811473106948,
+  "regime": "SIDEWAYS",
+  "confidence": 48.31,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 328.72 deducted",
+  "id": "trade_1796356312906",
+  "timestamp": 1796356312.9063854
+}

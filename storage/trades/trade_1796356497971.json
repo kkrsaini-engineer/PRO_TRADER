@@ -1,0 +1,18 @@
+{
+  "symbol": "TMCV.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 225,
+  "entry_price": 442.5,
+  "exit_price": 412.65,
+  "status": "CLOSED",
+  "realized_pnl": -7043.231441250009,
+  "realized_pnl_percent": -7.074180983050857,
+  "max_profit_percent": 0.5649717514124294,
+  "max_drawdown_percent": 7.2203417417019775,
+  "regime": "SIDEWAYS",
+  "confidence": 50.83,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 326.98 deducted",
+  "id": "trade_1796356497971",
+  "timestamp": 1796356497.971185
+}
