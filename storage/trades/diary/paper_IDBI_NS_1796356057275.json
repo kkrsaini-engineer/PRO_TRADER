@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_IDBI_NS_1796356057275",
+  "symbol": "IDBI.NS",
+  "direction": "SELL",
+  "entry_date": "2026-12-04",
+  "entry_price": 75.26000213623047,
+  "buy_probability": 83.4,
+  "buy_confidence": 69.24,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -0.07% (0.03x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'IDBI.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796356057.2759283,
+  "updated_at": 1796356057.2759283
+}

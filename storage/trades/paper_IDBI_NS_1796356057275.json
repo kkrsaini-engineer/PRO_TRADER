@@ -1,0 +1,13 @@
+{
+  "id": "paper_IDBI_NS_1796356057275",
+  "symbol": "IDBI.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 1328,
+  "entry_price": 75.26000213623047,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 69.24,
+  "reasons": "Morning Executor: gap -0.07% (0.03x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'IDBI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796356057.282922
+}

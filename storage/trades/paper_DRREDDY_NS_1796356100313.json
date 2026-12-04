@@ -1,0 +1,13 @@
+{
+  "id": "paper_DRREDDY_NS_1796356100313",
+  "symbol": "DRREDDY.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 71,
+  "entry_price": 1405.199951171875,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.8,
+  "reasons": "Morning Executor: gap +0.01% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DRREDDY.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796356100.3977787
+}

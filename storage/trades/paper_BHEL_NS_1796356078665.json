@@ -1,0 +1,13 @@
+{
+  "id": "paper_BHEL_NS_1796356078665",
+  "symbol": "BHEL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 224,
+  "entry_price": 445.3999938964844,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.05,
+  "reasons": "Morning Executor: gap -0.09% (0.03x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BHEL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796356078.8489091
+}

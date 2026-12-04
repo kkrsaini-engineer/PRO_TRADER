@@ -1,0 +1,13 @@
+{
+  "id": "paper_SUNPHARMA_NS_1796356121909",
+  "symbol": "SUNPHARMA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 38,
+  "entry_price": 1909.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.05,
+  "reasons": "Morning Executor: gap +0.45% (0.20x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SUNPHARMA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796356121.9111843
+}
