@@ -1,0 +1,18 @@
+{
+  "symbol": "KOTAKBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 101,
+  "entry_price": 490.5,
+  "exit_price": 530.14,
+  "status": "CLOSED",
+  "realized_pnl": 5777.8129069399965,
+  "realized_pnl_percent": 7.714156425631547,
+  "max_profit_percent": 9.490313515386086,
+  "max_drawdown_percent": 0.19368240714194698,
+  "regime": "BULL",
+  "confidence": 68.87,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 182.01 deducted",
+  "id": "trade_1796615473491",
+  "timestamp": 1796615473.4918208
+}

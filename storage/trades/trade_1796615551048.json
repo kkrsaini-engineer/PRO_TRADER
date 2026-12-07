@@ -1,0 +1,18 @@
+{
+  "symbol": "CHOLAFIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 55,
+  "entry_price": 1810.199951171875,
+  "exit_price": 1717.22,
+  "status": "CLOSED",
+  "realized_pnl": -5443.339925817231,
+  "realized_pnl_percent": -5.467341702720197,
+  "max_profit_percent": 0.4750910334895616,
+  "max_drawdown_percent": 5.30880445133837,
+  "regime": "BULL",
+  "confidence": 50.66,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.44 deducted",
+  "id": "trade_1796615551048",
+  "timestamp": 1796615551.0487552
+}

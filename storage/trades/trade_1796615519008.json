@@ -1,0 +1,18 @@
+{
+  "symbol": "IGIL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 57,
+  "entry_price": 432.0,
+  "exit_price": 502.0,
+  "status": "CLOSED",
+  "realized_pnl": 12055.589092260001,
+  "realized_pnl_percent": 15.791273221247563,
+  "max_profit_percent": 16.52777777777777,
+  "max_drawdown_percent": 3.2407407407407405,
+  "regime": "BULL",
+  "confidence": 69.64,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 101.56 deducted",
+  "id": "trade_1796615519008",
+  "timestamp": 1796615519.0085986
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "RBLBANK.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 126,
+  "entry_price": 394.0,
+  "exit_price": 417.85,
+  "status": "OPEN",
+  "realized_pnl": 2824.294319100003,
+  "realized_pnl_percent": 5.689094994561283,
+  "max_profit_percent": 6.167512690355332,
+  "max_drawdown_percent": 2.461932032241434,
+  "regime": "BULL",
+  "confidence": 58.69,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 180.81 deducted",
+  "id": "trade_1796615593533",
+  "timestamp": 1796615593.5339751
+}

@@ -1,57 +1,45 @@
 {
-  "date": "2026-12-04",
-  "opening_balance": 746670.8481447995,
-  "total_capital_in_positions": 8069171.980000002,
-  "remaining_balance": 1614995.9171609506,
-  "portfolio_value": 9684167.897160953,
-  "realized_pnl": -275423.23238703154,
-  "portfolio_return_percent": -3.1583210283904704,
+  "date": "2026-12-07",
+  "opening_balance": 1115873.4225095138,
+  "total_capital_in_positions": 7714909.300000001,
+  "remaining_balance": 2042283.2936095744,
+  "portfolio_value": 9757192.593609575,
+  "realized_pnl": -211852.74894022214,
+  "portfolio_return_percent": -2.428074063904248,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "INDUSINDBK.NS",
-      "pnl": -5983.424079947842
+      "symbol": "KOTAKBANK.NS",
+      "pnl": 5777.8129069399965
     },
     {
-      "symbol": "GABRIEL.NS",
-      "pnl": -5620.991765401872
+      "symbol": "ABCAPITAL.NS",
+      "pnl": -338.6008800000005
     },
     {
-      "symbol": "DLF.NS",
-      "pnl": -3116.7455824284616
+      "symbol": "PETRONET.NS",
+      "pnl": 1069.4228100000032
     },
     {
-      "symbol": "SONACOMS.NS",
-      "pnl": 7824.573796590001
+      "symbol": "IGIL.NS",
+      "pnl": 12055.589092260001
     },
     {
-      "symbol": "FEDERALBNK.NS",
-      "pnl": -3923.9024883599955
+      "symbol": "OBEROIRLTY.NS",
+      "pnl": -2812.7278025999963
     },
     {
-      "symbol": "ADANIPOWER.NS",
-      "pnl": -5384.129963904864
+      "symbol": "CHOLAFIN.NS",
+      "pnl": -5443.339925817231
     },
     {
-      "symbol": "GLENMARK.NS",
-      "pnl": 1225.187659079998
+      "symbol": "INDIANB.NS",
+      "pnl": -4648.303472180003
     },
     {
-      "symbol": "DCBBANK.NS",
-      "pnl": -5235.469191427474
-    },
-    {
-      "symbol": "TMCV.NS",
-      "pnl": -7043.231441250009
-    },
-    {
-      "symbol": "SOUTHBANK.NS",
-      "pnl": -6659.621279043395
-    },
-    {
-      "symbol": "KTKBANK.NS",
-      "pnl": -7106.3752423999995
+      "symbol": "BAJFINANCE.NS",
+      "pnl": -4864.406491550002
     }
   ],
-  "open_positions_now": 93
+  "open_positions_now": 90
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "GROWW.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 228,
+  "entry_price": 218.5,
+  "exit_price": 233.92,
+  "status": "OPEN",
+  "realized_pnl": 3333.6067413599985,
+  "realized_pnl_percent": 6.691570800433576,
+  "max_profit_percent": 11.157894736842103,
+  "max_drawdown_percent": 1.7162471395881007,
+  "regime": "BULL",
+  "confidence": 70.78,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 182.15 deducted",
+  "id": "trade_1796615659841",
+  "timestamp": 1796615659.841103
+}

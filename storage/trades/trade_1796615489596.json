@@ -1,0 +1,18 @@
+{
+  "symbol": "PETRONET.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 300,
+  "entry_price": 333.0,
+  "exit_price": 337.7,
+  "status": "CLOSED",
+  "realized_pnl": 1069.4228100000032,
+  "realized_pnl_percent": 1.0704933033033066,
+  "max_profit_percent": 3.6036036036036037,
+  "max_drawdown_percent": 0.9609609609609576,
+  "regime": "BULL",
+  "confidence": 72.73,
+  "reasons": "Healthy risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 340.58 deducted",
+  "id": "trade_1796615489596",
+  "timestamp": 1796615489.5965347
+}
