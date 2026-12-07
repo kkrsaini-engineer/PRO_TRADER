@@ -1,0 +1,13 @@
+{
+  "id": "paper_PTC_NS_1796615257864",
+  "symbol": "PTC.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 731,
+  "entry_price": 136.7899932861328,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 66.14,
+  "reasons": "Morning Executor: gap +0.51% (0.25x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PTC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615257.8672256
+}

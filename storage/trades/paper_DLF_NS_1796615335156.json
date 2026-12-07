@@ -1,0 +1,13 @@
+{
+  "id": "paper_DLF_NS_1796615335156",
+  "symbol": "DLF.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 125,
+  "entry_price": 795.0499877929688,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.34,
+  "reasons": "Morning Executor: gap -0.75% (0.35x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DLF.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615335.1584556
+}

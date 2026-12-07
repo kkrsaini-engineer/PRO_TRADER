@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_DLF_NS_1796615335156",
+  "symbol": "DLF.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-07",
+  "entry_price": 795.0499877929688,
+  "buy_probability": 76.02,
+  "buy_confidence": 66.34,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -0.75% (0.35x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'DLF.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796615335.156923,
+  "updated_at": 1796615335.1569233
+}

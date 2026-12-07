@@ -1,0 +1,13 @@
+{
+  "id": "paper_VIKASECO_NS_1796615283662",
+  "symbol": "VIKASECO.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 104166,
+  "entry_price": 0.9599999785423279,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 66.74,
+  "reasons": "Morning Executor: gap -0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'VIKASECO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615283.6643653
+}

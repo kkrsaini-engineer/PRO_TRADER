@@ -1,0 +1,13 @@
+{
+  "id": "paper_IRCTC_NS_1796615309638",
+  "symbol": "IRCTC.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 224,
+  "entry_price": 446.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 65.67,
+  "reasons": "Morning Executor: gap +0.75% (0.31x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'IRCTC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615309.6400297
+}
