@@ -1,0 +1,18 @@
+{
+  "symbol": "REGAAL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 561,
+  "entry_price": 89.0,
+  "exit_price": 105.16,
+  "status": "CLOSED",
+  "realized_pnl": 13747.534617360001,
+  "realized_pnl_percent": 17.77465397536502,
+  "max_profit_percent": 21.34831460674157,
+  "max_drawdown_percent": 6.08988558308462,
+  "regime": "BULL",
+  "confidence": 70.65,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 191.05 deducted",
+  "id": "trade_1796701734799",
+  "timestamp": 1796701734.7990482
+}

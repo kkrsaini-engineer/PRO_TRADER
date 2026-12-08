@@ -1,0 +1,18 @@
+{
+  "symbol": "GPPL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 572,
+  "entry_price": 174.6300048828125,
+  "exit_price": 166.69,
+  "status": "CLOSED",
+  "realized_pnl": -4873.062778246073,
+  "realized_pnl_percent": -4.87850900944899,
+  "max_profit_percent": 3.682066366599584,
+  "max_drawdown_percent": 5.514519048015161,
+  "regime": "BULL",
+  "confidence": 56.18,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 331.38 deducted",
+  "id": "trade_1796701909305",
+  "timestamp": 1796701909.3059564
+}

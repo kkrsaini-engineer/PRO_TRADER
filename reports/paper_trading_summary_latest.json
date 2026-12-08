@@ -1,45 +1,21 @@
 {
-  "date": "2026-12-07",
-  "opening_balance": 1115873.4225095138,
-  "total_capital_in_positions": 7714909.300000001,
-  "remaining_balance": 2042283.2936095744,
-  "portfolio_value": 9757192.593609575,
-  "realized_pnl": -211852.74894022214,
-  "portfolio_return_percent": -2.428074063904248,
+  "date": "2026-12-08",
+  "opening_balance": 2042283.2936095744,
+  "total_capital_in_positions": 7257648.540000001,
+  "remaining_balance": 2540396.5695354715,
+  "portfolio_value": 9798045.109535472,
+  "realized_pnl": -174299.15301432493,
+  "portfolio_return_percent": -2.019548904645275,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "KOTAKBANK.NS",
-      "pnl": 5777.8129069399965
+      "symbol": "REGAAL.NS",
+      "pnl": 13747.534617360001
     },
     {
-      "symbol": "ABCAPITAL.NS",
-      "pnl": -338.6008800000005
-    },
-    {
-      "symbol": "PETRONET.NS",
-      "pnl": 1069.4228100000032
-    },
-    {
-      "symbol": "IGIL.NS",
-      "pnl": 12055.589092260001
-    },
-    {
-      "symbol": "OBEROIRLTY.NS",
-      "pnl": -2812.7278025999963
-    },
-    {
-      "symbol": "CHOLAFIN.NS",
-      "pnl": -5443.339925817231
-    },
-    {
-      "symbol": "INDIANB.NS",
-      "pnl": -4648.303472180003
-    },
-    {
-      "symbol": "BAJFINANCE.NS",
-      "pnl": -4864.406491550002
+      "symbol": "GPPL.NS",
+      "pnl": -4873.062778246073
     }
   ],
-  "open_positions_now": 90
+  "open_positions_now": 88
 }

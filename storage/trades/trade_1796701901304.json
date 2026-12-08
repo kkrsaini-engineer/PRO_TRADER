@@ -1,0 +1,18 @@
+{
+  "symbol": "MARICO.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 55,
+  "entry_price": 908.4000244140625,
+  "exit_price": 943.48,
+  "status": "OPEN",
+  "realized_pnl": 1749.2219723586197,
+  "realized_pnl_percent": 3.501104690258028,
+  "max_profit_percent": 4.3758228222832845,
+  "max_drawdown_percent": 1.447602824817684,
+  "regime": "BULL",
+  "confidence": 59.99,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 180.18 deducted",
+  "id": "trade_1796701901304",
+  "timestamp": 1796701901.3047361
+}

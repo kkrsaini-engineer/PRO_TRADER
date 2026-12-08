@@ -1,0 +1,18 @@
+{
+  "symbol": "INDGN.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 74,
+  "entry_price": 669.8499755859375,
+  "exit_price": 709.22,
+  "status": "OPEN",
+  "realized_pnl": 2732.959708672043,
+  "realized_pnl_percent": 5.5134566397083455,
+  "max_profit_percent": 6.591031726983817,
+  "max_drawdown_percent": 4.418896270026066,
+  "regime": "BULL",
+  "confidence": 65.39,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 180.42 deducted",
+  "id": "trade_1796701922357",
+  "timestamp": 1796701922.3573592
+}
