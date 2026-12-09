@@ -1,21 +1,29 @@
 {
-  "date": "2026-12-08",
-  "opening_balance": 2042283.2936095744,
-  "total_capital_in_positions": 7257648.540000001,
-  "remaining_balance": 2540396.5695354715,
-  "portfolio_value": 9798045.109535472,
-  "realized_pnl": -174299.15301432493,
-  "portfolio_return_percent": -2.019548904645275,
+  "date": "2026-12-09",
+  "opening_balance": 2540396.5695354715,
+  "total_capital_in_positions": 6715274.640000002,
+  "remaining_balance": 3103714.3942263853,
+  "portfolio_value": 9818989.034226388,
+  "realized_pnl": -148976.49094816536,
+  "portfolio_return_percent": -1.8101096577361226,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "REGAAL.NS",
-      "pnl": 13747.534617360001
+      "symbol": "GAIL.NS",
+      "pnl": 6699.086441555693
     },
     {
-      "symbol": "GPPL.NS",
-      "pnl": -4873.062778246073
+      "symbol": "BANKINDIA.NS",
+      "pnl": 9148.938897419994
+    },
+    {
+      "symbol": "MAHABANK.NS",
+      "pnl": 8558.643492095385
+    },
+    {
+      "symbol": "FILATFASH.NS",
+      "pnl": 5242.147631163579
     }
   ],
-  "open_positions_now": 88
+  "open_positions_now": 84
 }

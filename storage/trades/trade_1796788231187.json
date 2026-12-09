@@ -1,0 +1,18 @@
+{
+  "symbol": "AARTIDRUGS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 100,
+  "entry_price": 500.0,
+  "exit_price": 539.57,
+  "status": "OPEN",
+  "realized_pnl": 3773.580177000008,
+  "realized_pnl_percent": 7.547160354000015,
+  "max_profit_percent": 10.15,
+  "max_drawdown_percent": 4.289999999999998,
+  "regime": "BULL",
+  "confidence": 69.58,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 183.42 deducted",
+  "id": "trade_1796788231187",
+  "timestamp": 1796788231.1873314
+}

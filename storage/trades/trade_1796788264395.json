@@ -1,0 +1,18 @@
+{
+  "symbol": "FILATFASH.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 277777,
+  "entry_price": 0.18000000715255737,
+  "exit_price": 0.18,
+  "status": "CLOSED",
+  "realized_pnl": 5242.147631163579,
+  "realized_pnl_percent": -0.32279601964568483,
+  "max_profit_percent": 16.666666666666664,
+  "max_drawdown_percent": 0.0,
+  "regime": "SIDEWAYS",
+  "confidence": 47.93,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 161.40 deducted",
+  "id": "trade_1796788264395",
+  "timestamp": 1796788264.3959548
+}

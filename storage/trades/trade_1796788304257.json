@@ -1,0 +1,18 @@
+{
+  "symbol": "JMFINANCIL.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 442,
+  "entry_price": 113.0999984741211,
+  "exit_price": 107.25,
+  "status": "OPEN",
+  "realized_pnl": 2428.6982082994846,
+  "realized_pnl_percent": 4.858348718480938,
+  "max_profit_percent": 7.3474788560872835,
+  "max_drawdown_percent": 2.5729475697342523,
+  "regime": "BEAR",
+  "confidence": 56.4,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 157.00 deducted",
+  "id": "trade_1796788304257",
+  "timestamp": 1796788304.2570736
+}

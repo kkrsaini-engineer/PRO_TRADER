@@ -1,0 +1,18 @@
+{
+  "symbol": "ANURAS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 36,
+  "entry_price": 1364.0,
+  "exit_price": 1424.9,
+  "status": "OPEN",
+  "realized_pnl": 2014.588184400005,
+  "realized_pnl_percent": 4.102696693548397,
+  "max_profit_percent": 4.963343108504402,
+  "max_drawdown_percent": 0.6304967438370601,
+  "regime": "BULL",
+  "confidence": 61.58,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 177.81 deducted",
+  "id": "trade_1796788285513",
+  "timestamp": 1796788285.5136337
+}

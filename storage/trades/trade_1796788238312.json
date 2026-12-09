@@ -1,0 +1,18 @@
+{
+  "symbol": "BANKINDIA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 311,
+  "entry_price": 160.5,
+  "exit_price": 180.12,
+  "status": "CLOSED",
+  "realized_pnl": 9148.938897419994,
+  "realized_pnl_percent": 11.850771934609485,
+  "max_profit_percent": 14.311527240313474,
+  "max_drawdown_percent": 0.47975344078563087,
+  "regime": "BULL",
+  "confidence": 70.61,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 186.45 deducted",
+  "id": "trade_1796788238312",
+  "timestamp": 1796788238.3122156
+}

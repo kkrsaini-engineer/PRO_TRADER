@@ -1,0 +1,18 @@
+{
+  "symbol": "MAHABANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 544,
+  "entry_price": 91.91000366210938,
+  "exit_price": 103.21,
+  "status": "CLOSED",
+  "realized_pnl": 8558.643492095385,
+  "realized_pnl_percent": 11.921049534227128,
+  "max_profit_percent": 12.185829498022217,
+  "max_drawdown_percent": 0.6963409787207056,
+  "regime": "BULL",
+  "confidence": 68.67,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; Profit protection activated.; costs Rs 186.79 deducted",
+  "id": "trade_1796788240769",
+  "timestamp": 1796788240.7694612
+}
