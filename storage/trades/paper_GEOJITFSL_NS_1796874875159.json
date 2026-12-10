@@ -1,0 +1,13 @@
+{
+  "id": "paper_GEOJITFSL_NS_1796874875159",
+  "symbol": "GEOJITFSL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1234,
+  "entry_price": 81.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.01,
+  "reasons": "Morning Executor: gap +0.80% (0.21x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'GEOJITFSL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874875.161289
+}

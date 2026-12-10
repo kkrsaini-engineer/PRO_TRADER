@@ -1,0 +1,13 @@
+{
+  "id": "paper_BAJFINANCE_NS_1796874917484",
+  "symbol": "BAJFINANCE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 42,
+  "entry_price": 1088.9000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.68,
+  "reasons": "Morning Executor: gap +0.09% (0.03x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BAJFINANCE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874917.4856944
+}

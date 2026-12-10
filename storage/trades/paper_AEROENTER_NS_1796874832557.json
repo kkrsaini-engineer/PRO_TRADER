@@ -1,0 +1,13 @@
+{
+  "id": "paper_AEROENTER_NS_1796874832557",
+  "symbol": "AEROENTER.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 755,
+  "entry_price": 132.39999389648438,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.31,
+  "reasons": "Morning Executor: gap +0.22% (0.05x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AEROENTER.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874832.5588133
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_JYOTICNC_NS_1796874748116",
+  "symbol": "JYOTICNC.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 83,
+  "entry_price": 1194.300048828125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.54,
+  "reasons": "Morning Executor: gap +0.91% (0.24x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'JYOTICNC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874748.1180427
+}

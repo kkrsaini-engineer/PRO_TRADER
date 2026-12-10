@@ -1,0 +1,13 @@
+{
+  "id": "paper_KOTAKBANK_NS_1796874491108",
+  "symbol": "KOTAKBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 193,
+  "entry_price": 516.1500244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.72,
+  "reasons": "Morning Executor: gap -1.20% (0.52x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'KOTAKBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874491.1096747
+}

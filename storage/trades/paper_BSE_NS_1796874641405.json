@@ -1,0 +1,13 @@
+{
+  "id": "paper_BSE_NS_1796874641405",
+  "symbol": "BSE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 24,
+  "entry_price": 4105.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.16,
+  "reasons": "Morning Executor: gap +0.64% (0.22x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BSE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874641.406872
+}

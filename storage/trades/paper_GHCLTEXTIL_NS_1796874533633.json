@@ -1,0 +1,13 @@
+{
+  "id": "paper_GHCLTEXTIL_NS_1796874533633",
+  "symbol": "GHCLTEXTIL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 654,
+  "entry_price": 152.8699951171875,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.97,
+  "reasons": "Morning Executor: gap +0.07% (0.02x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'GHCLTEXTIL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874533.6350787
+}

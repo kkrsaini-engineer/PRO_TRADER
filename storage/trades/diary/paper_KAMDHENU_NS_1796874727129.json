@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_KAMDHENU_NS_1796874727129",
+  "symbol": "KAMDHENU.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-10",
+  "entry_price": 37.41999816894531,
+  "buy_probability": 83.37,
+  "buy_confidence": 72.38,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -1.96% (0.43x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'KAMDHENU.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796874727.1298904,
+  "updated_at": 1796874727.1298904
+}

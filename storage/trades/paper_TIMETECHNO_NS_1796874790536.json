@@ -1,0 +1,13 @@
+{
+  "id": "paper_TIMETECHNO_NS_1796874790536",
+  "symbol": "TIMETECHNO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 497,
+  "entry_price": 200.9499969482422,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.07,
+  "reasons": "Morning Executor: gap -0.48% (0.13x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TIMETECHNO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874790.5377004
+}

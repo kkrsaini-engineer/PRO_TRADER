@@ -1,0 +1,13 @@
+{
+  "id": "paper_ICICIBANK_NS_1796874896377",
+  "symbol": "ICICIBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 60,
+  "entry_price": 1663.9000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.76,
+  "reasons": "Morning Executor: gap +0.71% (0.32x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ICICIBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874896.3794267
+}

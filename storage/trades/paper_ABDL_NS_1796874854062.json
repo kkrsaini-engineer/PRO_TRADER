@@ -1,0 +1,13 @@
+{
+  "id": "paper_ABDL_NS_1796874854062",
+  "symbol": "ABDL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 118,
+  "entry_price": 840.9000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.0,
+  "reasons": "Morning Executor: gap -2.16% (0.58x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ABDL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874854.0640583
+}

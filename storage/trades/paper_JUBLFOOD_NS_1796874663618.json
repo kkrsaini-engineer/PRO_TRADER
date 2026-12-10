@@ -1,0 +1,13 @@
+{
+  "id": "paper_JUBLFOOD_NS_1796874663618",
+  "symbol": "JUBLFOOD.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 244,
+  "entry_price": 409.20001220703125,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 70.09,
+  "reasons": "Morning Executor: gap -0.39% (0.13x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'JUBLFOOD.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874663.6198187
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_BECTORFOOD_NS_1796874427717",
+  "symbol": "BECTORFOOD.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 432,
+  "entry_price": 231.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 78.36,
+  "reasons": "Morning Executor: gap -1.59% (0.41x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BECTORFOOD.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874427.7245245
+}

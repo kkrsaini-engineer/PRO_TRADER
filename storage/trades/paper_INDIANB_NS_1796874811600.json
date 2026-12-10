@@ -1,0 +1,13 @@
+{
+  "id": "paper_INDIANB_NS_1796874811600",
+  "symbol": "INDIANB.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 107,
+  "entry_price": 928.8499755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.87,
+  "reasons": "Morning Executor: gap +0.17% (0.06x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'INDIANB.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874811.6018283
+}

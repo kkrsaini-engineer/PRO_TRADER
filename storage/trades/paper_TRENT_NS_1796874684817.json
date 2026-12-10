@@ -1,0 +1,13 @@
+{
+  "id": "paper_TRENT_NS_1796874684817",
+  "symbol": "TRENT.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 30,
+  "entry_price": 3290.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.42,
+  "reasons": "Morning Executor: gap -0.94% (0.35x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TRENT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874684.8187194
+}
