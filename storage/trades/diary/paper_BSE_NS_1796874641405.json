@@ -6,20 +6,34 @@
   "entry_price": 4105.0,
   "buy_probability": 85.78,
   "buy_confidence": 75.16,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.4,
   "entry_reasons": [
     "Morning Executor: gap +0.64% (0.22x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'BSE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'BSE.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-10",
+      "current_price": 4105.8,
+      "current_pnl": 19.200000000004366,
+      "current_buy_confidence": 62.4,
+      "current_sell_confidence": 27.09,
+      "current_exit_score": 57.67,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796874641.405194,
-  "updated_at": 1796874641.4051943
+  "updated_at": 1796875168.45586
 }

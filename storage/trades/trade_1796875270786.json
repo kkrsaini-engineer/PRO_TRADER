@@ -1,0 +1,18 @@
+{
+  "symbol": "ETERNAL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 137,
+  "entry_price": 364.3500061035156,
+  "exit_price": 401.5,
+  "status": "CLOSED",
+  "realized_pnl": 7410.033502932101,
+  "realized_pnl_percent": 9.82583237661358,
+  "max_profit_percent": 11.33525102267598,
+  "max_drawdown_percent": 2.1545233901506666,
+  "regime": "BULL",
+  "confidence": 58.37,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 184.89 deducted",
+  "id": "trade_1796875270786",
+  "timestamp": 1796875270.7863271
+}

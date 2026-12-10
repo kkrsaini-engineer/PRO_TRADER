@@ -1,0 +1,18 @@
+{
+  "symbol": "BHARTIARTL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 47,
+  "entry_price": 2098.0,
+  "exit_price": 2012.06,
+  "status": "CLOSED",
+  "realized_pnl": -4367.1938699799975,
+  "realized_pnl_percent": -4.4289331987708636,
+  "max_profit_percent": 1.644423260247855,
+  "max_drawdown_percent": 4.013343716485939,
+  "regime": "BULL",
+  "confidence": 50.91,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 328.01 deducted",
+  "id": "trade_1796875074706",
+  "timestamp": 1796875074.7067673
+}

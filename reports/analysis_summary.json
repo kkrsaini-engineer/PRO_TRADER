@@ -22,13 +22,13 @@
   },
   "sell_signal_vs_opened": {
     "sell_signals": 53,
-    "sell_trades_opened": 0,
-    "gap": 53,
+    "sell_trades_opened": 1,
+    "gap": 52,
     "gap_reasons": {
       "Liquidity": 36,
       "Risk Engine": 14,
-      "Other / Not Recorded": 2,
-      "Portfolio": 1
+      "Portfolio": 1,
+      "Other / Not Recorded": 1
     }
   },
   "tier1_pass_rate": {
@@ -169,18 +169,18 @@
     "rejected_by_insufficient_history": 0,
     "rejected_by_other": 0,
     "other_reasons_breakdown": {},
-    "executed": 0
+    "executed": 23
   },
   "execution_summary": {
     "buy_generated": 268,
-    "buy_executed": 0,
-    "buy_rejected": 268,
+    "buy_executed": 23,
+    "buy_rejected": 245,
     "reasons": {
-      "Not Attempted (ranked below daily candidate limit)": 168,
+      "Not Attempted (ranked below daily candidate limit)": 159,
       "Liquidity": 48,
-      "Other": 21,
       "Risk Engine (execution stage)": 18,
-      "Capital / Portfolio Rules": 13
+      "Capital / Portfolio Rules": 13,
+      "Other": 7
     }
   },
   "regime_stats": {

@@ -145,16 +145,31 @@
         "Continue holding position.",
         "Profit protection activated."
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "current_price": 2004.3,
+      "current_pnl": 4978.799340820311,
+      "current_buy_confidence": 60.63,
+      "current_sell_confidence": 25.43,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Break-even stop activated.",
+        "Excellent risk/reward profile.",
+        "Continue holding position.",
+        "Profit protection activated."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 10,
+  "holding_days": 11,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1795665129.3713896,
-  "updated_at": 1796788250.1472676
+  "updated_at": 1796875285.4817743
 }

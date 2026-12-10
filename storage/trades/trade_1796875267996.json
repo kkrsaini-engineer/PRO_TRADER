@@ -1,0 +1,18 @@
+{
+  "symbol": "KRBL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 238,
+  "entry_price": 418.79998779296875,
+  "exit_price": 396.03,
+  "status": "CLOSED",
+  "realized_pnl": -5748.595811879559,
+  "realized_pnl_percent": -5.7673745509755365,
+  "max_profit_percent": 3.939831109829913,
+  "max_drawdown_percent": 5.503817685009908,
+  "regime": "SIDEWAYS",
+  "confidence": 49.46,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.34 deducted",
+  "id": "trade_1796875267996",
+  "timestamp": 1796875267.9960558
+}

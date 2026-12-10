@@ -1,0 +1,18 @@
+{
+  "symbol": "360ONE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 19,
+  "entry_price": 1172.1500244140625,
+  "exit_price": 1290.45,
+  "status": "CLOSED",
+  "realized_pnl": 3326.48993189398,
+  "realized_pnl_percent": 9.682701721463097,
+  "max_profit_percent": 9.62760510476031,
+  "max_drawdown_percent": 0.11944071875631687,
+  "regime": "BULL",
+  "confidence": 65.22,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; costs Rs 91.28 deducted",
+  "id": "trade_1796875188818",
+  "timestamp": 1796875188.8181605
+}

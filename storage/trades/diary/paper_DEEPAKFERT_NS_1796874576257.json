@@ -6,20 +6,34 @@
   "entry_price": 1470.0,
   "buy_probability": 86.59,
   "buy_confidence": 76.58,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 64.89,
   "entry_reasons": [
     "Morning Executor: gap -2.78% (0.81x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'DEEPAKFERT.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'DEEPAKFERT.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-10",
+      "current_price": 1468.7,
+      "current_pnl": -88.39999999999691,
+      "current_buy_confidence": 64.89,
+      "current_sell_confidence": 26.63,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796874576.2577035,
-  "updated_at": 1796874576.2577035
+  "updated_at": 1796875185.99858
 }

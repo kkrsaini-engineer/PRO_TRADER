@@ -1,0 +1,18 @@
+{
+  "symbol": "TECHM.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 54,
+  "entry_price": 912.0,
+  "exit_price": 969.8,
+  "status": "OPEN",
+  "realized_pnl": 2941.4939292,
+  "realized_pnl_percent": 5.972819057017544,
+  "max_profit_percent": 6.666665328176398,
+  "max_drawdown_percent": 2.7960526315789473,
+  "regime": "BULL",
+  "confidence": 70.71,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 179.71 deducted",
+  "id": "trade_1796875033727",
+  "timestamp": 1796875033.7271888
+}

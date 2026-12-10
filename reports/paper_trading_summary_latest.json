@@ -1,29 +1,49 @@
 {
-  "date": "2026-12-09",
-  "opening_balance": 2540396.5695354715,
-  "total_capital_in_positions": 6715274.640000002,
-  "remaining_balance": 3103714.3942263853,
-  "portfolio_value": 9818989.034226388,
-  "realized_pnl": -148976.49094816536,
-  "portfolio_return_percent": -1.8101096577361226,
+  "date": "2026-12-10",
+  "opening_balance": 765332.4677375089,
+  "total_capital_in_positions": 8286657.979999999,
+  "remaining_balance": 1531859.9227363076,
+  "portfolio_value": 9818517.902736306,
+  "realized_pnl": -162237.3387028923,
+  "portfolio_return_percent": -1.814820972636938,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "GAIL.NS",
-      "pnl": 6699.086441555693
+      "symbol": "ELECTCAST.NS",
+      "pnl": 8231.212529220531
     },
     {
-      "symbol": "BANKINDIA.NS",
-      "pnl": 9148.938897419994
+      "symbol": "BHARTIARTL.NS",
+      "pnl": -4367.1938699799975
     },
     {
-      "symbol": "MAHABANK.NS",
-      "pnl": 8558.643492095385
+      "symbol": "HCLTECH.NS",
+      "pnl": 8695.373463060005
     },
     {
-      "symbol": "FILATFASH.NS",
-      "pnl": 5242.147631163579
+      "symbol": "NYKAA.NS",
+      "pnl": 7508.095531800005
+    },
+    {
+      "symbol": "360ONE.NS",
+      "pnl": 3326.48993189398
+    },
+    {
+      "symbol": "BELRISE.NS",
+      "pnl": -5821.829184480002
+    },
+    {
+      "symbol": "KRBL.NS",
+      "pnl": -5748.595811879559
+    },
+    {
+      "symbol": "ETERNAL.NS",
+      "pnl": 7410.033502932101
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "pnl": 1339.0603818299958
     }
   ],
-  "open_positions_now": 84
+  "open_positions_now": 99
 }

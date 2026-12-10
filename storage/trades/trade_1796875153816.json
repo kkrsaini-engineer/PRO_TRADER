@@ -1,0 +1,18 @@
+{
+  "symbol": "NYKAA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 145,
+  "entry_price": 342.5,
+  "exit_price": 376.06,
+  "status": "CLOSED",
+  "realized_pnl": 7508.095531800005,
+  "realized_pnl_percent": 9.428583676214448,
+  "max_profit_percent": 11.795618655907846,
+  "max_drawdown_percent": 0.145985401459854,
+  "regime": "BULL",
+  "confidence": 71.01,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 183.73 deducted",
+  "id": "trade_1796875153816",
+  "timestamp": 1796875153.8166628
+}

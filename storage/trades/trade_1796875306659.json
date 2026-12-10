@@ -1,0 +1,18 @@
+{
+  "symbol": "GRAPHITE.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 62,
+  "entry_price": 799.9500122070312,
+  "exit_price": 845.82,
+  "status": "OPEN",
+  "realized_pnl": 2663.533625025773,
+  "realized_pnl_percent": 5.370363035554511,
+  "max_profit_percent": 6.2378882469539105,
+  "max_drawdown_percent": 4.994063578649209,
+  "regime": "BULL",
+  "confidence": 61.63,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 180.41 deducted",
+  "id": "trade_1796875306659",
+  "timestamp": 1796875306.6592407
+}

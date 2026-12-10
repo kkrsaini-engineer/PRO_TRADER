@@ -1,0 +1,18 @@
+{
+  "symbol": "ELECTCAST.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 728,
+  "entry_price": 68.6500015258789,
+  "exit_price": 61.91,
+  "status": "CLOSED",
+  "realized_pnl": 8231.212529220531,
+  "realized_pnl_percent": 9.51170143975752,
+  "max_profit_percent": 9.963583394837105,
+  "max_drawdown_percent": 6.627819916953519,
+  "regime": "BEAR",
+  "confidence": 57.0,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; costs Rs 153.04 deducted",
+  "id": "trade_1796875060378",
+  "timestamp": 1796875060.3780065
+}

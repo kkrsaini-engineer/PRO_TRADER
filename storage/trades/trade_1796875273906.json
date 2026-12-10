@@ -1,0 +1,18 @@
+{
+  "symbol": "WELSPUNLIV.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 49,
+  "entry_price": 253.0,
+  "exit_price": 291.15,
+  "status": "CLOSED",
+  "realized_pnl": 1339.0603818299958,
+  "realized_pnl_percent": 14.604545892957962,
+  "max_profit_percent": 16.16600790513833,
+  "max_drawdown_percent": 5.1857688210227275,
+  "regime": "BULL",
+  "confidence": 58.04,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 58.82 deducted",
+  "id": "trade_1796875273906",
+  "timestamp": 1796875273.9065306
+}

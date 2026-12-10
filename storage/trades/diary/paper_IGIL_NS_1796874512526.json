@@ -6,20 +6,34 @@
   "entry_price": 485.0,
   "buy_probability": 87.46,
   "buy_confidence": 77.22,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 64.45,
   "entry_reasons": [
     "Morning Executor: gap -0.24% (0.06x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'IGIL.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'IGIL.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-10",
+      "current_price": 481.7,
+      "current_pnl": -679.8000000000023,
+      "current_buy_confidence": 64.45,
+      "current_sell_confidence": 25.8,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796874512.526273,
-  "updated_at": 1796874512.526273
+  "updated_at": 1796875197.410447
 }

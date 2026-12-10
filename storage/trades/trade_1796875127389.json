@@ -1,0 +1,18 @@
+{
+  "symbol": "HCLTECH.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 35,
+  "entry_price": 1429.0,
+  "exit_price": 1598.82,
+  "status": "CLOSED",
+  "realized_pnl": 8695.373463060005,
+  "realized_pnl_percent": 11.510895182845147,
+  "max_profit_percent": 12.302312724151504,
+  "max_drawdown_percent": 4.184747993570679,
+  "regime": "BULL",
+  "confidence": 72.54,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 186.53 deducted",
+  "id": "trade_1796875127389",
+  "timestamp": 1796875127.3897285
+}
