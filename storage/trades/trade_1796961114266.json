@@ -1,0 +1,18 @@
+{
+  "symbol": "SIGACHI.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 3205,
+  "entry_price": 31.200000762939453,
+  "exit_price": 28.91,
+  "status": "CLOSED",
+  "realized_pnl": -7666.874123800929,
+  "realized_pnl_percent": -7.667180623546364,
+  "max_profit_percent": 0.22435799074520232,
+  "max_drawdown_percent": 8.653848387550736,
+  "regime": "SIDEWAYS",
+  "confidence": 46.02,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 327.42 deducted",
+  "id": "trade_1796961114266",
+  "timestamp": 1796961114.2666752
+}

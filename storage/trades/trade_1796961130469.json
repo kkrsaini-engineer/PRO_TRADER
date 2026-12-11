@@ -1,0 +1,18 @@
+{
+  "symbol": "SAREGAMA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 161,
+  "entry_price": 619.0,
+  "exit_price": 574.41,
+  "status": "CLOSED",
+  "realized_pnl": -7505.570786390008,
+  "realized_pnl_percent": -7.53125235692713,
+  "max_profit_percent": 1.9870739568608644,
+  "max_drawdown_percent": 8.40064620355412,
+  "regime": "SIDEWAYS",
+  "confidence": 43.17,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 326.58 deducted",
+  "id": "trade_1796961130469",
+  "timestamp": 1796961130.469613
+}

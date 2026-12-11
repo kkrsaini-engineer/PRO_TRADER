@@ -1,0 +1,18 @@
+{
+  "symbol": "PNBHOUSING.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 84,
+  "entry_price": 1186.9000244140625,
+  "exit_price": 1118.85,
+  "status": "CLOSED",
+  "realized_pnl": -6045.165131245036,
+  "realized_pnl_percent": -6.063379398611818,
+  "max_profit_percent": 0.6824480090423976,
+  "max_drawdown_percent": 5.922996662067646,
+  "regime": "SIDEWAYS",
+  "confidence": 45.01,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 328.96 deducted",
+  "id": "trade_1796961208733",
+  "timestamp": 1796961208.733758
+}

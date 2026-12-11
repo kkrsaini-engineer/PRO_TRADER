@@ -1,0 +1,18 @@
+{
+  "symbol": "ACMESOLAR.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 239,
+  "entry_price": 417.04998779296875,
+  "exit_price": 398.56,
+  "status": "CLOSED",
+  "realized_pnl": -4749.986805901902,
+  "realized_pnl_percent": -4.765477128339434,
+  "max_profit_percent": 4.663712450864905,
+  "max_drawdown_percent": 6.126360997677869,
+  "regime": "SIDEWAYS",
+  "confidence": 50.16,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.88 deducted",
+  "id": "trade_1796961331113",
+  "timestamp": 1796961331.1130574
+}

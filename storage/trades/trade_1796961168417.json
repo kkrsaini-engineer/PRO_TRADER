@@ -1,0 +1,18 @@
+{
+  "symbol": "LICHSGFIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 163,
+  "entry_price": 610.6500244140625,
+  "exit_price": 574.89,
+  "status": "CLOSED",
+  "realized_pnl": -6157.145386493556,
+  "realized_pnl_percent": -6.185850579944347,
+  "max_profit_percent": 1.3100793711874894,
+  "max_drawdown_percent": 6.034557101577336,
+  "regime": "BULL",
+  "confidence": 53.76,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 328.26 deducted",
+  "id": "trade_1796961168417",
+  "timestamp": 1796961168.4177299
+}

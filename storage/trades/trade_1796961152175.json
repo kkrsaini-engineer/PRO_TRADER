@@ -1,0 +1,18 @@
+{
+  "symbol": "ANTHEM.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 6,
+  "entry_price": 1020.0,
+  "exit_price": 1025.9,
+  "status": "OPEN",
+  "realized_pnl": 3774.3593008799967,
+  "realized_pnl_percent": -0.00555295098037919,
+  "max_profit_percent": 8.72549019607843,
+  "max_drawdown_percent": 1.8235270182291665,
+  "regime": "BULL",
+  "confidence": 61.77,
+  "reasons": "Excellent risk/reward profile.; High market volatility.; High market volatility.; costs Rs 35.74 deducted",
+  "id": "trade_1796961152175",
+  "timestamp": 1796961152.175951
+}

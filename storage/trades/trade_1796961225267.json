@@ -1,0 +1,18 @@
+{
+  "symbol": "JSWINFRA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 283,
+  "entry_price": 353.1000061035156,
+  "exit_price": 333.21,
+  "status": "CLOSED",
+  "realized_pnl": -5958.704223682331,
+  "realized_pnl_percent": -5.963039250217966,
+  "max_profit_percent": 0.396486511550484,
+  "max_drawdown_percent": 8.397056242141035,
+  "regime": "SIDEWAYS",
+  "confidence": 45.09,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.83 deducted",
+  "id": "trade_1796961225267",
+  "timestamp": 1796961225.2676096
+}

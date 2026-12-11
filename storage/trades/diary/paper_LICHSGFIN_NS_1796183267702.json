@@ -115,16 +115,36 @@
         "Below preferred risk/reward profile.",
         "Continue holding position."
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "current_price": 573.8,
+      "current_pnl": -6006.553979492195,
+      "current_buy_confidence": 53.76,
+      "current_sell_confidence": 31.14,
+      "current_exit_score": 92.47,
+      "recommendation": "FULL_EXIT",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Active stop-loss triggered.",
+        "Stop-loss was touched in the previous session.",
+        "Stop-loss triggered (previous session)."
+      ]
     }
   ],
-  "status": "OPEN",
-  "exit_date": null,
-  "exit_price": null,
-  "exit_reason": null,
-  "holding_days": 8,
-  "max_profit_percent": 0.0,
-  "max_drawdown_percent": 0.0,
-  "final_pnl": null,
+  "status": "CLOSED",
+  "exit_date": "2026-12-11",
+  "exit_price": 574.89,
+  "exit_reason": "Stop-loss triggered (previous session).",
+  "holding_days": 9,
+  "max_profit_percent": 1.3100793711874894,
+  "max_drawdown_percent": 6.034557101577336,
+  "final_pnl": -6157.145386493556,
   "created_at": 1796183267.7020829,
-  "updated_at": 1796875068.8333588
+  "updated_at": 1796961168.418037,
+  "final_pnl_percent": -6.185850579944347,
+  "exit_score": 92.47,
+  "target1_status": "NOT REACHED",
+  "target2_status": "NOT REACHED",
+  "stop_loss_status": "HIT"
 }

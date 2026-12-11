@@ -1,48 +1,44 @@
 {
-  "date": "2026-12-10",
-  "opening_balance": 765332.4677375089,
-  "total_capital_in_positions": 8286657.979999999,
-  "remaining_balance": 1531859.9227363076,
-  "portfolio_value": 9818517.902736306,
-  "realized_pnl": -162237.3387028923,
-  "portfolio_return_percent": -1.814820972636938,
+  "date": "2026-12-11",
+  "opening_balance": 784831.2775489297,
+  "total_capital_in_positions": 8199667.34,
+  "remaining_balance": 1494597.2728632428,
+  "portfolio_value": 9694264.612863243,
+  "realized_pnl": -270522.227291777,
+  "portfolio_return_percent": -3.0573538713675736,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "ELECTCAST.NS",
-      "pnl": 8231.212529220531
+      "symbol": "SIGACHI.NS",
+      "pnl": -7666.874123800929
     },
     {
-      "symbol": "BHARTIARTL.NS",
-      "pnl": -4367.1938699799975
+      "symbol": "SAREGAMA.NS",
+      "pnl": -7505.570786390008
     },
     {
-      "symbol": "HCLTECH.NS",
-      "pnl": 8695.373463060005
+      "symbol": "LICHSGFIN.NS",
+      "pnl": -6157.145386493556
     },
     {
-      "symbol": "NYKAA.NS",
-      "pnl": 7508.095531800005
+      "symbol": "PNBHOUSING.NS",
+      "pnl": -6045.165131245036
     },
     {
-      "symbol": "360ONE.NS",
-      "pnl": 3326.48993189398
+      "symbol": "JSWINFRA.NS",
+      "pnl": -5958.704223682331
     },
     {
-      "symbol": "BELRISE.NS",
-      "pnl": -5821.829184480002
+      "symbol": "RALLIS.NS",
+      "pnl": 4835.952577176669
     },
     {
-      "symbol": "KRBL.NS",
-      "pnl": -5748.595811879559
+      "symbol": "RAYMOND.NS",
+      "pnl": -9268.566300320012
     },
     {
-      "symbol": "ETERNAL.NS",
-      "pnl": 7410.033502932101
-    },
-    {
-      "symbol": "WELSPUNLIV.NS",
-      "pnl": 1339.0603818299958
+      "symbol": "ACMESOLAR.NS",
+      "pnl": -4749.986805901902
     }
   ],
   "open_positions_now": 99
