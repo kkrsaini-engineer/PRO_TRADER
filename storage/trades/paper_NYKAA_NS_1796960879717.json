@@ -1,0 +1,13 @@
+{
+  "id": "paper_NYKAA_NS_1796960879717",
+  "symbol": "NYKAA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 271,
+  "entry_price": 368.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.01,
+  "reasons": "Morning Executor: gap -3.09% (1.21x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'NYKAA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796960879.7190218
+}

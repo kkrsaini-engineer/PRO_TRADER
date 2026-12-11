@@ -1,0 +1,13 @@
+{
+  "id": "paper_360ONE_NS_1796961001097",
+  "symbol": "360ONE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 43,
+  "entry_price": 1260.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.51,
+  "reasons": "Morning Executor: gap -0.87% (0.33x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for '360ONE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796961001.0990024
+}

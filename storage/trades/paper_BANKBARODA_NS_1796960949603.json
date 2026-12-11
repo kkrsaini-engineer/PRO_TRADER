@@ -1,0 +1,13 @@
+{
+  "id": "paper_BANKBARODA_NS_1796960949603",
+  "symbol": "BANKBARODA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 342,
+  "entry_price": 292.1000061035156,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.28,
+  "reasons": "Morning Executor: gap -1.32% (0.54x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BANKBARODA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796960949.6054165
+}

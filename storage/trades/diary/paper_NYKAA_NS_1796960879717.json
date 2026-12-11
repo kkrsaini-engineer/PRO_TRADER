@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_NYKAA_NS_1796960879717",
+  "symbol": "NYKAA.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-11",
+  "entry_price": 368.0,
+  "buy_probability": 82.42,
+  "buy_confidence": 71.01,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -3.09% (1.21x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'NYKAA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796960879.7175772,
+  "updated_at": 1796960879.7175772
+}

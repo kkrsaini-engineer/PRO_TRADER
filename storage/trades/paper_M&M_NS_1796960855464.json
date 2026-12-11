@@ -1,0 +1,13 @@
+{
+  "id": "paper_M&M_NS_1796960855464",
+  "symbol": "M&M.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 29,
+  "entry_price": 3388.89990234375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.82,
+  "reasons": "Morning Executor: gap -0.66% (0.27x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'M&M.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796960855.4663098
+}

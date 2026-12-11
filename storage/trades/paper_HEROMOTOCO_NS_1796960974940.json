@@ -1,0 +1,13 @@
+{
+  "id": "paper_HEROMOTOCO_NS_1796960974940",
+  "symbol": "HEROMOTOCO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 18,
+  "entry_price": 5398.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.62,
+  "reasons": "Morning Executor: gap -1.68% (0.59x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HEROMOTOCO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796960974.941545
+}
