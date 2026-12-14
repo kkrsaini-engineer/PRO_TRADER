@@ -1,0 +1,18 @@
+{
+  "symbol": "HIKAL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 226,
+  "entry_price": 221.1999969482422,
+  "exit_price": 258.78,
+  "status": "CLOSED",
+  "realized_pnl": 11706.507536224319,
+  "realized_pnl_percent": 16.608339791182082,
+  "max_profit_percent": 20.47016937738966,
+  "max_drawdown_percent": 3.68444575448677,
+  "regime": "BULL",
+  "confidence": 57.01,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 190.37 deducted",
+  "id": "trade_1797220344770",
+  "timestamp": 1797220344.7703671
+}

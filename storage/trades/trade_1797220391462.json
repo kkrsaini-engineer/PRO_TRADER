@@ -1,0 +1,18 @@
+{
+  "symbol": "CIPLA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 34,
+  "entry_price": 1468.300048828125,
+  "exit_price": 1527.42,
+  "status": "OPEN",
+  "realized_pnl": 1829.9059623197463,
+  "realized_pnl_percent": 3.665515344809452,
+  "max_profit_percent": 4.106786703439894,
+  "max_drawdown_percent": 0.0204351166755374,
+  "regime": "BULL",
+  "confidence": 53.83,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 180.17 deducted",
+  "id": "trade_1797220391462",
+  "timestamp": 1797220391.4629772
+}

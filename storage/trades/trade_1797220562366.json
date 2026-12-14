@@ -1,0 +1,18 @@
+{
+  "symbol": "SAILIFE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 27,
+  "entry_price": 1819.9000244140625,
+  "exit_price": 2038.17,
+  "status": "CLOSED",
+  "realized_pnl": 9082.860122503918,
+  "realized_pnl_percent": 11.619837242586293,
+  "max_profit_percent": 12.64355033238822,
+  "max_drawdown_percent": 1.9176891008229402,
+  "regime": "BULL",
+  "confidence": 66.48,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 183.61 deducted",
+  "id": "trade_1797220562366",
+  "timestamp": 1797220562.3667877
+}

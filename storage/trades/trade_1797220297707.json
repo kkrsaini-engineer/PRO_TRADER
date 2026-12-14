@@ -1,0 +1,18 @@
+{
+  "symbol": "MBAPL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 258,
+  "entry_price": 193.5,
+  "exit_price": 192.53,
+  "status": "CLOSED",
+  "realized_pnl": 3388.8078011399994,
+  "realized_pnl_percent": -0.8552296413677022,
+  "max_profit_percent": 8.010335917312661,
+  "max_drawdown_percent": 1.9896672369589794,
+  "regime": "BULL",
+  "confidence": 50.23,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 176.70 deducted",
+  "id": "trade_1797220297707",
+  "timestamp": 1797220297.7074091
+}

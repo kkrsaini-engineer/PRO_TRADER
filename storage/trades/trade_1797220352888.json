@@ -1,0 +1,18 @@
+{
+  "symbol": "RKFORGE.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 63,
+  "entry_price": 790.4000244140625,
+  "exit_price": 844.29,
+  "status": "OPEN",
+  "realized_pnl": 3213.174540986236,
+  "realized_pnl_percent": 6.452779468175532,
+  "max_profit_percent": 9.020745620395632,
+  "max_drawdown_percent": 6.38284547681166,
+  "regime": "BULL",
+  "confidence": 57.36,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 181.89 deducted",
+  "id": "trade_1797220352888",
+  "timestamp": 1797220352.888278
+}

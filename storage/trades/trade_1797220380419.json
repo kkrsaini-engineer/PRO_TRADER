@@ -1,0 +1,18 @@
+{
+  "symbol": "PRESTIGE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 15,
+  "entry_price": 1689.0,
+  "exit_price": 1709.83,
+  "status": "CLOSED",
+  "realized_pnl": 5609.570655250003,
+  "realized_pnl_percent": 0.8456986755476591,
+  "max_profit_percent": 12.013026904325784,
+  "max_drawdown_percent": 0.8288928359976317,
+  "regime": "BULL",
+  "confidence": 65.51,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 98.19 deducted",
+  "id": "trade_1797220380419",
+  "timestamp": 1797220380.4194238
+}

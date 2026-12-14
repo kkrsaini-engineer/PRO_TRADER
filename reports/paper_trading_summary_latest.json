@@ -1,45 +1,49 @@
 {
-  "date": "2026-12-11",
-  "opening_balance": 784831.2775489297,
-  "total_capital_in_positions": 8199667.34,
-  "remaining_balance": 1494597.2728632428,
-  "portfolio_value": 9694264.612863243,
-  "realized_pnl": -270522.227291777,
-  "portfolio_return_percent": -3.0573538713675736,
+  "date": "2026-12-14",
+  "opening_balance": 743016.9767969586,
+  "total_capital_in_positions": 8342011.4399999995,
+  "remaining_balance": 1411217.6902263518,
+  "portfolio_value": 9753229.130226351,
+  "realized_pnl": -224912.38992866737,
+  "portfolio_return_percent": -2.467708697736487,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "SIGACHI.NS",
-      "pnl": -7666.874123800929
+      "symbol": "MBAPL.NS",
+      "pnl": 3388.8078011399994
     },
     {
-      "symbol": "SAREGAMA.NS",
-      "pnl": -7505.570786390008
+      "symbol": "HIKAL.NS",
+      "pnl": 11706.507536224319
     },
     {
-      "symbol": "LICHSGFIN.NS",
-      "pnl": -6157.145386493556
+      "symbol": "CDSL.NS",
+      "pnl": -5446.071838359745
     },
     {
-      "symbol": "PNBHOUSING.NS",
-      "pnl": -6045.165131245036
+      "symbol": "PRESTIGE.NS",
+      "pnl": 5609.570655250003
     },
     {
-      "symbol": "JSWINFRA.NS",
-      "pnl": -5958.704223682331
+      "symbol": "TFCILTD.NS",
+      "pnl": 2237.0983545199992
     },
     {
-      "symbol": "RALLIS.NS",
-      "pnl": 4835.952577176669
+      "symbol": "THELEELA.NS",
+      "pnl": 10601.928985500002
     },
     {
-      "symbol": "RAYMOND.NS",
-      "pnl": -9268.566300320012
+      "symbol": "BECTORFOOD.NS",
+      "pnl": -8084.837905920005
     },
     {
-      "symbol": "ACMESOLAR.NS",
-      "pnl": -4749.986805901902
+      "symbol": "APOLLOHOSP.NS",
+      "pnl": 5469.576950379995
+    },
+    {
+      "symbol": "SAILIFE.NS",
+      "pnl": 9082.860122503918
     }
   ],
-  "open_positions_now": 99
+  "open_positions_now": 98
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "CDSL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 68,
+  "entry_price": 1450.0999755859375,
+  "exit_price": 1374.81,
+  "status": "CLOSED",
+  "realized_pnl": -5446.071838359745,
+  "realized_pnl_percent": -5.523018625541528,
+  "max_profit_percent": 1.261985320752147,
+  "max_drawdown_percent": 6.420245304005255,
+  "regime": "BULL",
+  "confidence": 47.33,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 326.35 deducted",
+  "id": "trade_1797220358301",
+  "timestamp": 1797220358.30186
+}

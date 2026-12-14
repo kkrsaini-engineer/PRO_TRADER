@@ -1,0 +1,18 @@
+{
+  "symbol": "APOLLOHOSP.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 5,
+  "entry_price": 8820.0,
+  "exit_price": 9458.06,
+  "status": "CLOSED",
+  "realized_pnl": 5469.576950379995,
+  "realized_pnl_percent": 6.86418441791382,
+  "max_profit_percent": 7.709750566893423,
+  "max_drawdown_percent": 0.22675736961451248,
+  "regime": "BULL",
+  "confidence": 56.84,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; costs Rs 163.19 deducted",
+  "id": "trade_1797220532327",
+  "timestamp": 1797220532.3278873
+}
