@@ -1,0 +1,13 @@
+{
+  "id": "paper_HDFCBANK_NS_1797220112220",
+  "symbol": "HDFCBANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 114,
+  "entry_price": 874.5499877929688,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.96,
+  "reasons": "Morning Executor: gap +0.92% (0.44x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HDFCBANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797220112.2218528
+}

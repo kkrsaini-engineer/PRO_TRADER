@@ -1,0 +1,13 @@
+{
+  "id": "paper_ETERNAL_NS_1797220180281",
+  "symbol": "ETERNAL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 243,
+  "entry_price": 410.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 65.96,
+  "reasons": "Morning Executor: gap +0.99% (0.38x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ETERNAL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797220180.2828054
+}

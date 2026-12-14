@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_LAURUSLABS_NS_1797220062632",
+  "symbol": "LAURUSLABS.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-14",
+  "entry_price": 2738.0,
+  "buy_probability": 82.1,
+  "buy_confidence": 71.5,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.56% (0.19x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'LAURUSLABS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797220062.6326368,
+  "updated_at": 1797220062.6326368
+}

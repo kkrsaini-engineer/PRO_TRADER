@@ -1,0 +1,13 @@
+{
+  "id": "paper_LAURUSLABS_NS_1797220062632",
+  "symbol": "LAURUSLABS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 36,
+  "entry_price": 2738.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.5,
+  "reasons": "Morning Executor: gap +0.56% (0.19x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'LAURUSLABS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797220062.634623
+}
