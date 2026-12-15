@@ -1,0 +1,18 @@
+{
+  "symbol": "SHYAMMETL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 38,
+  "entry_price": 1314.699951171875,
+  "exit_price": 1314.7,
+  "status": "CLOSED",
+  "realized_pnl": 3202.6283081052766,
+  "realized_pnl_percent": -0.3546826948280875,
+  "max_profit_percent": 8.541876701830322,
+  "max_drawdown_percent": 4.137822559693939,
+  "regime": "BULL",
+  "confidence": 52.7,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 177.20 deducted",
+  "id": "trade_1797306981262",
+  "timestamp": 1797306981.262794
+}

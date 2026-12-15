@@ -1,0 +1,18 @@
+{
+  "symbol": "GAIL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 497,
+  "entry_price": 201.02000427246094,
+  "exit_price": 192.59,
+  "status": "CLOSED",
+  "realized_pnl": -4521.69376562953,
+  "realized_pnl_percent": -4.525905477162909,
+  "max_profit_percent": 0.9352251437997755,
+  "max_drawdown_percent": 5.725800431712447,
+  "regime": "BULL",
+  "confidence": 55.0,
+  "reasons": "Healthy risk/reward profile.; High market volatility.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 331.98 deducted",
+  "id": "trade_1797306817170",
+  "timestamp": 1797306817.17019
+}

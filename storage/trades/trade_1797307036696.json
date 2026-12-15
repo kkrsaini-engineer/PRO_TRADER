@@ -1,0 +1,18 @@
+{
+  "symbol": "TANLA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 149,
+  "entry_price": 670.0,
+  "exit_price": 610.38,
+  "status": "CLOSED",
+  "realized_pnl": -9207.889718180006,
+  "realized_pnl_percent": -9.223569786817595,
+  "max_profit_percent": 0.4253731343283616,
+  "max_drawdown_percent": 9.947761194029848,
+  "regime": "SIDEWAYS",
+  "confidence": 48.74,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 324.51 deducted",
+  "id": "trade_1797307036696",
+  "timestamp": 1797307036.6964748
+}

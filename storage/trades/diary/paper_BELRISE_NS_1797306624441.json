@@ -6,20 +6,34 @@
   "entry_price": 237.5,
   "buy_probability": 75.79,
   "buy_confidence": 65.84,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 50.87,
   "entry_reasons": [
     "Morning Executor: gap -0.40% (0.14x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'BELRISE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'BELRISE.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-15",
+      "current_price": 235.51,
+      "current_pnl": -837.7900000000038,
+      "current_buy_confidence": 50.87,
+      "current_sell_confidence": 30.04,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797306624.4414206,
-  "updated_at": 1797306624.4414206
+  "updated_at": 1797306852.3676217
 }

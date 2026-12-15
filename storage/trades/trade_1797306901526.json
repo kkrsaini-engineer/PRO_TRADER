@@ -1,0 +1,18 @@
+{
+  "symbol": "GRAPHITE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 63,
+  "entry_price": 799.9500122070312,
+  "exit_price": 799.95,
+  "status": "CLOSED",
+  "realized_pnl": 2484.9218228838954,
+  "realized_pnl_percent": -0.35441064157046936,
+  "max_profit_percent": 6.487900817166844,
+  "max_drawdown_percent": 4.994063578649209,
+  "regime": "BULL",
+  "confidence": 51.41,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 178.61 deducted",
+  "id": "trade_1797306901526",
+  "timestamp": 1797306901.5261073
+}

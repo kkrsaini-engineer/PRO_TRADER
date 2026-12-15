@@ -1,0 +1,18 @@
+{
+  "symbol": "UNIONBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 469,
+  "entry_price": 213.14999389648438,
+  "exit_price": 201.74,
+  "status": "CLOSED",
+  "realized_pnl": -5681.676103106321,
+  "realized_pnl_percent": -5.683531938978274,
+  "max_profit_percent": 2.430217256813982,
+  "max_drawdown_percent": 6.141213564494747,
+  "regime": "BULL",
+  "confidence": 59.98,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.39 deducted",
+  "id": "trade_1797306893485",
+  "timestamp": 1797306893.4853349
+}

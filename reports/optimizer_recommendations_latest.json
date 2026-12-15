@@ -1,14 +1,14 @@
 [
   {
     "category": "FUNDAMENTAL",
-    "finding": "Strong-fundamental trades win 44.59% vs 38.85% for weak-fundamental trades (+5.7pp).",
+    "finding": "Strong-fundamental trades win 43.79% vs 38.75% for weak-fundamental trades (+5.0pp).",
     "suggestion": "This matches the audit finding: SELL's heavy fundamental_weakness weighting may be over/under-tuned \u2014 cross-check against the Tier-3 rebalance decision from the audit.",
     "confidence": "MEDIUM"
   },
   {
     "category": "TECHNICAL",
-    "finding": "High-Tier2-score trades win 50.0% vs 41.24% for low-Tier2-score trades (+8.8pp).",
-    "suggestion": "Technical score shows weak correlation with outcome \u2014 consider re-examining which of the 39 checks actually contribute vs just adding noise.",
+    "finding": "High-Tier2-score trades win 58.33% vs 40.53% for low-Tier2-score trades (+17.8pp).",
+    "suggestion": "Technical (Tier 2) weight looks well-calibrated.",
     "confidence": "MEDIUM"
   },
   {
@@ -19,67 +19,49 @@
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'ema_fresh_cross': passing this rule wins 0.0% vs 42.33% when it fails (-42.3pp) \u2014 backwards.",
+    "finding": "'confirmed_breakout': passing this rule wins 0.0% vs 41.73% when it fails (-41.7pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak)",
-    "finding": "'fundamental': only +0.4pp win-rate difference between passing and failing.",
-    "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
-    "confidence": "HIGH"
-  },
-  {
-    "category": "RULE (weak)",
-    "finding": "'gap_day': only +0.9pp win-rate difference between passing and failing.",
+    "finding": "'fundamental': only +0.3pp win-rate difference between passing and failing.",
     "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'macd_cross': passing this rule wins 39.69% vs 43.1% when it fails (-3.4pp) \u2014 backwards.",
-    "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
-    "confidence": "HIGH"
-  },
-  {
-    "category": "RULE (weak)",
-    "finding": "'not_stale_entry': only +4.2pp win-rate difference between passing and failing.",
-    "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
-    "confidence": "HIGH"
-  },
-  {
-    "category": "RULE (weak)",
-    "finding": "'pivot': only +0.8pp win-rate difference between passing and failing.",
-    "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
-    "confidence": "HIGH"
-  },
-  {
-    "category": "RULE (weak/backwards)",
-    "finding": "'rsi_fresh_cross': passing this rule wins 40.0% vs 41.69% when it fails (-1.7pp) \u2014 backwards.",
+    "finding": "'gap_day': passing this rule wins 40.71% vs 45.45% when it fails (-4.7pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'stochastic': passing this rule wins 37.17% vs 44.27% when it fails (-7.1pp) \u2014 backwards.",
+    "finding": "'macd_cross': passing this rule wins 36.13% vs 44.33% when it fails (-8.2pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'volatility': passing this rule wins 41.22% vs 55.56% when it fails (-14.3pp) \u2014 backwards.",
+    "finding": "'not_stale_entry': passing this rule wins 40.59% vs 60.0% when it fails (-19.4pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak)",
-    "finding": "'volume': only +3.5pp win-rate difference between passing and failing.",
+    "finding": "'rsi_fresh_cross': only +0.5pp win-rate difference between passing and failing.",
     "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
   {
+    "category": "RULE (weak/backwards)",
+    "finding": "'volatility': passing this rule wins 41.04% vs 50.0% when it fails (-9.0pp) \u2014 backwards.",
+    "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
+    "confidence": "HIGH"
+  },
+  {
     "category": "RULE (weak)",
-    "finding": "'volume_spike': only +2.2pp win-rate difference between passing and failing.",
+    "finding": "'volume_spike': only +1.7pp win-rate difference between passing and failing.",
     "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
@@ -127,7 +109,7 @@
   },
   {
     "category": "REGIME",
-    "finding": "SIDEWAYS regime: 6.25% win rate over 96 trades.",
+    "finding": "SIDEWAYS regime: 6.06% win rate over 99 trades.",
     "suggestion": "Feed this into Phase 3's Dynamic Regime Weights once sample size is HIGH confidence.",
     "confidence": "HIGH"
   },
@@ -139,13 +121,13 @@
   },
   {
     "category": "REGIME",
-    "finding": "BULL regime: 60.74% win rate over 163 trades.",
+    "finding": "BULL regime: 60.12% win rate over 168 trades.",
     "suggestion": "Feed this into Phase 3's Dynamic Regime Weights once sample size is HIGH confidence.",
     "confidence": "HIGH"
   },
   {
     "category": "BUY ACCURACY",
-    "finding": "247 trades, 42.11% win rate.",
+    "finding": "255 trades, 41.57% win rate.",
     "suggestion": "Below 45% with a decent sample would suggest the qualify threshold is too loose for this side; above 65% may mean it's too strict and missing volume.",
     "confidence": "HIGH"
   },

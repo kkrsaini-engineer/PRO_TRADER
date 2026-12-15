@@ -1,0 +1,18 @@
+{
+  "symbol": "MOTILALOFS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 40,
+  "entry_price": 1223.300048828125,
+  "exit_price": 1311.0,
+  "status": "OPEN",
+  "realized_pnl": 3328.716735576172,
+  "realized_pnl_percent": 6.802739725966979,
+  "max_profit_percent": 8.722304170108512,
+  "max_drawdown_percent": 2.9837324076759106,
+  "regime": "BULL",
+  "confidence": 57.87,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 179.28 deducted",
+  "id": "trade_1797307020129",
+  "timestamp": 1797307020.1292958
+}
