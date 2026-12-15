@@ -1,0 +1,13 @@
+{
+  "id": "paper_HAVELLS_NS_1797306583258",
+  "symbol": "HAVELLS.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 91,
+  "entry_price": 1092.4000244140625,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 66.71,
+  "reasons": "Morning Executor: gap -0.33% (0.12x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HAVELLS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306583.2599516
+}

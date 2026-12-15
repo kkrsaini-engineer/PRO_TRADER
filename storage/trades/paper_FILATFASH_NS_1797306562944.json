@@ -1,0 +1,13 @@
+{
+  "id": "paper_FILATFASH_NS_1797306562944",
+  "symbol": "FILATFASH.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 588235,
+  "entry_price": 0.17000000178813934,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 68.31,
+  "reasons": "Morning Executor: gap +6.25% (1.00x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'FILATFASH.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306562.9721317
+}

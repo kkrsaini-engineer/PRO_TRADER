@@ -1,0 +1,13 @@
+{
+  "id": "paper_JIOFIN_NS_1797306644763",
+  "symbol": "JIOFIN.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 466,
+  "entry_price": 214.5,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 65.22,
+  "reasons": "Morning Executor: gap +0.51% (0.24x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'JIOFIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306644.7647574
+}

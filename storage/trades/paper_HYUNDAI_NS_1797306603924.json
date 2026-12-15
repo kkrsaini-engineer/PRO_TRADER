@@ -1,0 +1,13 @@
+{
+  "id": "paper_HYUNDAI_NS_1797306603924",
+  "symbol": "HYUNDAI.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 50,
+  "entry_price": 1970.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 65.34,
+  "reasons": "Morning Executor: gap +0.24% (0.09x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HYUNDAI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306603.9254642
+}
