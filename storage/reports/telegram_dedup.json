@@ -22,6 +22,10 @@
     "analysis_summary::2026-12-16::09:24:16.583177",
     "learning_summary::2026-12-16::09:24:20.070290",
     "optimizer_recommendation::2026-12-16::09:24:20.857427",
-    "mi_summary::2026-12-16 10:40:42.866303"
+    "mi_summary::2026-12-16 10:40:42.866303",
+    "scan_started::2026-12-16::12:48:11.880414",
+    "watchlist_symbol_unavailable::2026-12-16",
+    "bhavcopy_status::2026-12-16",
+    "scan_completed::2026-12-16::14:35:22.980415"
   ]
 }
