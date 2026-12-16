@@ -1,0 +1,13 @@
+{
+  "id": "paper_NSLNISP_NS_1797392874885",
+  "symbol": "NSLNISP.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 2800,
+  "entry_price": 35.709999084472656,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 69.52,
+  "reasons": "Morning Executor: gap -0.42% (0.18x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'NSLNISP.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797392874.8864343
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_CHOICEIN_NS_1797392824342",
+  "symbol": "CHOICEIN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 128,
+  "entry_price": 778.9500122070312,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.18,
+  "reasons": "Morning Executor: gap +0.11% (0.05x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CHOICEIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797392824.3736522
+}

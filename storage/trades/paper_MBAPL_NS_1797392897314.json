@@ -1,0 +1,13 @@
+{
+  "id": "paper_MBAPL_NS_1797392897314",
+  "symbol": "MBAPL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 515,
+  "entry_price": 194.10000610351562,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.52,
+  "reasons": "Morning Executor: gap -0.04% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MBAPL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797392897.3157697
+}
