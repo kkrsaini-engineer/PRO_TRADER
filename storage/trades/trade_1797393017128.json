@@ -1,0 +1,18 @@
+{
+  "symbol": "JUBLFOOD.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 244,
+  "entry_price": 409.20001220703125,
+  "exit_price": 430.2,
+  "status": "CLOSED",
+  "realized_pnl": -5454.9504764683115,
+  "realized_pnl_percent": -5.463429556410758,
+  "max_profit_percent": 1.955037137922597,
+  "max_drawdown_percent": 6.427171800684721,
+  "regime": "BEAR",
+  "confidence": 50.23,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.95 deducted",
+  "id": "trade_1797393017128",
+  "timestamp": 1797393017.1286237
+}

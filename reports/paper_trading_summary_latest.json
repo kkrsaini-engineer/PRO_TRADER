@@ -1,45 +1,65 @@
 {
-  "date": "2026-12-15",
-  "opening_balance": 757024.836952826,
-  "total_capital_in_positions": 8201338.949999997,
-  "remaining_balance": 1518010.1290291995,
-  "portfolio_value": 9719349.079029197,
-  "realized_pnl": -262337.59234360914,
-  "portfolio_return_percent": -2.806509209708031,
+  "date": "2026-12-16",
+  "opening_balance": 1118435.8230294436,
+  "total_capital_in_positions": 7465649.200000003,
+  "remaining_balance": 2246803.9548409544,
+  "portfolio_value": 9712453.154840957,
+  "realized_pnl": -255431.91766583477,
+  "portfolio_return_percent": -2.875468451590426,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "GAIL.NS",
-      "pnl": -4521.69376562953
+      "symbol": "RKFORGE.NS",
+      "pnl": 9516.775584562469
     },
     {
-      "symbol": "ALEMBICLTD.NS",
-      "pnl": -7798.276846959998
+      "symbol": "VIKASECO.NS",
+      "pnl": 5937.716016640039
     },
     {
-      "symbol": "UNIONBANK.NS",
-      "pnl": -5681.676103106321
+      "symbol": "JAYBARMARU.NS",
+      "pnl": -8315.761558184908
     },
     {
-      "symbol": "GRAPHITE.NS",
-      "pnl": 2484.9218228838954
+      "symbol": "TCS.NS",
+      "pnl": -2246.7493473999994
     },
     {
-      "symbol": "RAYMONDREL.NS",
-      "pnl": -8468.26853115
+      "symbol": "JUBLFOOD.NS",
+      "pnl": -5454.9504764683115
     },
     {
-      "symbol": "SHYAMMETL.NS",
-      "pnl": 3202.6283081052766
+      "symbol": "ADANIPORTS.NS",
+      "pnl": -4483.451184329034
     },
     {
-      "symbol": "TANLA.NS",
-      "pnl": -9207.889718180006
+      "symbol": "INDIANB.NS",
+      "pnl": -3183.909922433126
     },
     {
-      "symbol": "TVSSCS.NS",
-      "pnl": -7014.969849638865
+      "symbol": "UNITDSPR.NS",
+      "pnl": -3572.5585126400074
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "pnl": 5491.440456299992
+    },
+    {
+      "symbol": "NUVOCO.NS",
+      "pnl": -6015.351539134052
+    },
+    {
+      "symbol": "TRENT.NS",
+      "pnl": -4932.446505000003
+    },
+    {
+      "symbol": "PARAS.NS",
+      "pnl": 6737.691469431104
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "pnl": -3129.6584917277064
     }
   ],
-  "open_positions_now": 97
+  "open_positions_now": 88
 }

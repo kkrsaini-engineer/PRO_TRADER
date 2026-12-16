@@ -1,0 +1,18 @@
+{
+  "symbol": "LT.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 12,
+  "entry_price": 4129.0,
+  "exit_price": 4275.77,
+  "status": "OPEN",
+  "realized_pnl": 1582.6585076400006,
+  "realized_pnl_percent": 3.194192515621217,
+  "max_profit_percent": 5.347541777670142,
+  "max_drawdown_percent": 1.1867280213126665,
+  "regime": "BULL",
+  "confidence": 61.02,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 178.58 deducted",
+  "id": "trade_1797393111723",
+  "timestamp": 1797393111.7238386
+}

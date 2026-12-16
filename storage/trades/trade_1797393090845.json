@@ -1,0 +1,18 @@
+{
+  "symbol": "EICHERMOT.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 6,
+  "entry_price": 7900.0,
+  "exit_price": 8512.17,
+  "status": "CLOSED",
+  "realized_pnl": 5491.440456299992,
+  "realized_pnl_percent": 7.380654055316456,
+  "max_profit_percent": 7.9113924050632916,
+  "max_drawdown_percent": 0.12025316455696203,
+  "regime": "BULL",
+  "confidence": 58.04,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 174.59 deducted",
+  "id": "trade_1797393090845",
+  "timestamp": 1797393090.8453834
+}

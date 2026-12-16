@@ -1,0 +1,18 @@
+{
+  "symbol": "GHCLTEXTIL.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 327,
+  "entry_price": 152.8699951171875,
+  "exit_price": 166.62,
+  "status": "OPEN",
+  "realized_pnl": 4312.03902490648,
+  "realized_pnl_percent": 8.626064045217394,
+  "max_profit_percent": 9.112323136984344,
+  "max_drawdown_percent": 3.0483386315380074,
+  "regime": "BULL",
+  "confidence": 59.73,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 184.21 deducted",
+  "id": "trade_1797393006437",
+  "timestamp": 1797393006.4374459
+}

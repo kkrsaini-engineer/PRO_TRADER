@@ -1,0 +1,18 @@
+{
+  "symbol": "DRREDDY.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 71,
+  "entry_price": 1405.199951171875,
+  "exit_price": 1365.82,
+  "status": "CLOSED",
+  "realized_pnl": -3129.6584917277064,
+  "realized_pnl_percent": -3.1368985623595336,
+  "max_profit_percent": 3.188161854885045,
+  "max_drawdown_percent": 2.8963814820754177,
+  "regime": "BULL",
+  "confidence": 42.62,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 333.68 deducted",
+  "id": "trade_1797393185961",
+  "timestamp": 1797393185.9610143
+}

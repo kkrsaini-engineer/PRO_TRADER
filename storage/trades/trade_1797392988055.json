@@ -1,0 +1,18 @@
+{
+  "symbol": "VIKASECO.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 52083,
+  "entry_price": 0.9599999785423279,
+  "exit_price": 0.88,
+  "status": "CLOSED",
+  "realized_pnl": 5937.716016640039,
+  "realized_pnl_percent": 8.024606280963017,
+  "max_profit_percent": 7.29166459447389,
+  "max_drawdown_percent": 2.235174225336442e-06,
+  "regime": "BEAR",
+  "confidence": 58.1,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; costs Rs 154.36 deducted",
+  "id": "trade_1797392988055",
+  "timestamp": 1797392988.055228
+}

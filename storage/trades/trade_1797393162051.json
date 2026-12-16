@@ -1,0 +1,18 @@
+{
+  "symbol": "TRENT.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 30,
+  "entry_price": 3290.0,
+  "exit_price": 3136.5,
+  "status": "CLOSED",
+  "realized_pnl": -4932.446505000003,
+  "realized_pnl_percent": -4.997412872340428,
+  "max_profit_percent": 0.11246200607902183,
+  "max_drawdown_percent": 5.127658090330548,
+  "regime": "BULL",
+  "confidence": 47.78,
+  "reasons": "Below preferred risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Stop-loss was touched in the previous session.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 327.45 deducted",
+  "id": "trade_1797393162051",
+  "timestamp": 1797393162.051833
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "NUVOCO.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 279,
+  "entry_price": 357.70001220703125,
+  "exit_price": 337.32,
+  "status": "CLOSED",
+  "realized_pnl": -6015.351539134052,
+  "realized_pnl_percent": -6.027508819139668,
+  "max_profit_percent": 2.7397225212552323,
+  "max_drawdown_percent": 7.715964540571826,
+  "regime": "SIDEWAYS",
+  "confidence": 42.86,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.33 deducted",
+  "id": "trade_1797393154009",
+  "timestamp": 1797393154.0093732
+}
