@@ -1,0 +1,13 @@
+{
+  "id": "paper_BANCOINDIA_NS_1797479625633",
+  "symbol": "BANCOINDIA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 75,
+  "entry_price": 735.2000122070312,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.22,
+  "reasons": "Morning Executor: gap -4.54% (1.13x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'BANCOINDIA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479625.6349876
+}

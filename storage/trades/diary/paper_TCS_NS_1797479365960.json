@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_TCS_NS_1797479365960",
+  "symbol": "TCS.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-17",
+  "entry_price": 2525.0,
+  "buy_probability": 84.06,
+  "buy_confidence": 72.46,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -3.99% (1.40x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'TCS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797479365.9600391,
+  "updated_at": 1797479365.9600394
+}

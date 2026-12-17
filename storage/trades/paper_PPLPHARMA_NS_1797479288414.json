@@ -1,0 +1,13 @@
+{
+  "id": "paper_PPLPHARMA_NS_1797479288414",
+  "symbol": "PPLPHARMA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 377,
+  "entry_price": 265.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.23,
+  "reasons": "Morning Executor: gap -2.84% (0.89x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PPLPHARMA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479288.4159563
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_RKFORGE_NS_1797479392211",
+  "symbol": "RKFORGE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 110,
+  "entry_price": 903.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.15,
+  "reasons": "Morning Executor: gap -1.17% (0.35x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'RKFORGE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479392.2129607
+}

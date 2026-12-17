@@ -1,0 +1,13 @@
+{
+  "id": "paper_CUPID_NS_1797479262689",
+  "symbol": "CUPID.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 225,
+  "entry_price": 444.25,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.65,
+  "reasons": "Morning Executor: gap +0.45% (0.10x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CUPID.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479262.6922402
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_LTFOODS_NS_1797479314625",
+  "symbol": "LTFOODS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 231,
+  "entry_price": 431.20001220703125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.48,
+  "reasons": "Morning Executor: gap -0.08% (0.03x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'LTFOODS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479314.626771
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_KFINTECH_NS_1797479340064",
+  "symbol": "KFINTECH.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 101,
+  "entry_price": 987.5,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.86,
+  "reasons": "Morning Executor: gap +0.35% (0.11x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'KFINTECH.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479340.0661006
+}

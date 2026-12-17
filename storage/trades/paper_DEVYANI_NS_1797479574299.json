@@ -1,0 +1,13 @@
+{
+  "id": "paper_DEVYANI_NS_1797479574299",
+  "symbol": "DEVYANI.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 814,
+  "entry_price": 122.70999908447266,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.92,
+  "reasons": "Morning Executor: gap -4.45% (1.26x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'DEVYANI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479574.3013127
+}

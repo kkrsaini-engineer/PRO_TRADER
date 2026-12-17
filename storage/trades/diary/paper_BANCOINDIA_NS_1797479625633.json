@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_BANCOINDIA_NS_1797479625633",
+  "symbol": "BANCOINDIA.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-17",
+  "entry_price": 735.2000122070312,
+  "buy_probability": 79.87,
+  "buy_confidence": 70.22,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -4.54% (1.13x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'BANCOINDIA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797479625.6336217,
+  "updated_at": 1797479625.633622
+}

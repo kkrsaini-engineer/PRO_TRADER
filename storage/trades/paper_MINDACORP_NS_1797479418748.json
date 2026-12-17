@@ -1,0 +1,13 @@
+{
+  "id": "paper_MINDACORP_NS_1797479418748",
+  "symbol": "MINDACORP.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 124,
+  "entry_price": 803.8499755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.33,
+  "reasons": "Morning Executor: gap +0.79% (0.22x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MINDACORP.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479418.7504094
+}

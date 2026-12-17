@@ -1,0 +1,13 @@
+{
+  "id": "paper_JAYNECOIND_NS_1797479445292",
+  "symbol": "JAYNECOIND.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1060,
+  "entry_price": 94.30000305175781,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.08,
+  "reasons": "Morning Executor: gap -0.59% (0.19x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'JAYNECOIND.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479445.2935905
+}

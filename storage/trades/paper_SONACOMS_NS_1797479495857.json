@@ -1,0 +1,13 @@
+{
+  "id": "paper_SONACOMS_NS_1797479495857",
+  "symbol": "SONACOMS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 102,
+  "entry_price": 978.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.77,
+  "reasons": "Morning Executor: gap -2.10% (0.79x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SONACOMS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479495.8597512
+}

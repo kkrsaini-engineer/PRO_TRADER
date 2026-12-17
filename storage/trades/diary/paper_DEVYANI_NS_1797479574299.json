@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_DEVYANI_NS_1797479574299",
+  "symbol": "DEVYANI.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-17",
+  "entry_price": 122.70999908447266,
+  "buy_probability": 80.69,
+  "buy_confidence": 67.92,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -4.45% (1.26x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'DEVYANI.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797479574.2998703,
+  "updated_at": 1797479574.2998703
+}

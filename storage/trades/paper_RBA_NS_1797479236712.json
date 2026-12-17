@@ -1,0 +1,13 @@
+{
+  "id": "paper_RBA_NS_1797479236712",
+  "symbol": "RBA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1075,
+  "entry_price": 92.97000122070312,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.76,
+  "reasons": "Morning Executor: gap -3.12% (0.83x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'RBA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479236.7151148
+}
