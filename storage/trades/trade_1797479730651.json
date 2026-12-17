@@ -1,0 +1,18 @@
+{
+  "symbol": "DEVYANI.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 814,
+  "entry_price": 122.70999908447266,
+  "exit_price": 121.9,
+  "status": "CLOSED",
+  "realized_pnl": -996.6863435620278,
+  "realized_pnl_percent": -0.9978244695882198,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.6600921607986103,
+  "regime": "SIDEWAYS",
+  "confidence": 46.58,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 337.35 deducted",
+  "id": "trade_1797479730651",
+  "timestamp": 1797479730.6511996
+}

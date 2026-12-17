@@ -1,14 +1,14 @@
 [
   {
     "category": "FUNDAMENTAL",
-    "finding": "Strong-fundamental trades win 42.68% vs 39.05% for weak-fundamental trades (+3.6pp).",
+    "finding": "Strong-fundamental trades win 41.98% vs 39.18% for weak-fundamental trades (+2.8pp).",
     "suggestion": "This matches the audit finding: SELL's heavy fundamental_weakness weighting may be over/under-tuned \u2014 cross-check against the Tier-3 rebalance decision from the audit.",
     "confidence": "MEDIUM"
   },
   {
     "category": "TECHNICAL",
-    "finding": "High-Tier2-score trades win 54.55% vs 40.32% for low-Tier2-score trades (+14.2pp).",
-    "suggestion": "Technical (Tier 2) weight looks well-calibrated.",
+    "finding": "High-Tier2-score trades win 45.45% vs 40.37% for low-Tier2-score trades (+5.1pp).",
+    "suggestion": "Technical score shows weak correlation with outcome \u2014 consider re-examining which of the 39 checks actually contribute vs just adding noise.",
     "confidence": "MEDIUM"
   },
   {
@@ -19,44 +19,50 @@
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'ema_fresh_cross': passing this rule wins 0.0% vs 41.18% when it fails (-41.2pp) \u2014 backwards.",
+    "finding": "'ema_fresh_cross': passing this rule wins 0.0% vs 40.91% when it fails (-40.9pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'fundamental': passing this rule wins 40.49% vs 41.32% when it fails (-0.8pp) \u2014 backwards.",
+    "finding": "'fundamental': passing this rule wins 40.0% vs 41.46% when it fails (-1.5pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak)",
-    "finding": "'gap_day': only +2.7pp win-rate difference between passing and failing.",
+    "finding": "'gap_day': only +1.9pp win-rate difference between passing and failing.",
     "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'macd_cross': passing this rule wins 39.5% vs 41.55% when it fails (-2.0pp) \u2014 backwards.",
+    "finding": "'macd_cross': passing this rule wins 39.67% vs 41.04% when it fails (-1.4pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak)",
-    "finding": "'stochastic': only +2.1pp win-rate difference between passing and failing.",
+    "finding": "'pullback': only +4.7pp win-rate difference between passing and failing.",
+    "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
+    "confidence": "HIGH"
+  },
+  {
+    "category": "RULE (weak)",
+    "finding": "'stochastic': only +3.2pp win-rate difference between passing and failing.",
     "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (weak/backwards)",
-    "finding": "'volatility': passing this rule wins 40.06% vs 66.67% when it fails (-26.6pp) \u2014 backwards.",
+    "finding": "'volatility': passing this rule wins 39.81% vs 66.67% when it fails (-26.9pp) \u2014 backwards.",
     "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
     "confidence": "HIGH"
   },
   {
-    "category": "RULE (weak/backwards)",
-    "finding": "'volume_spike': passing this rule wins 40.0% vs 40.93% when it fails (-0.9pp) \u2014 backwards.",
-    "suggestion": "Re-examine this rule's logic/direction \u2014 it currently correlates with losses, not wins.",
+    "category": "RULE (weak)",
+    "finding": "'volume_spike': only +0.9pp win-rate difference between passing and failing.",
+    "suggestion": "Weak predictive value \u2014 candidate for removal or re-weighting.",
     "confidence": "HIGH"
   },
   {
@@ -79,13 +85,13 @@
   },
   {
     "category": "RULE (redundant)",
-    "finding": "'squeeze_breakout' and 'breadth' agree 99.98% of the time (n=11950).",
+    "finding": "'squeeze_breakout' and 'breadth' agree 99.97% of the time (n=11950).",
     "suggestion": "These two rules likely measure the same thing \u2014 consider dropping one to simplify the checklist without losing signal.",
     "confidence": "HIGH"
   },
   {
     "category": "RULE (redundant)",
-    "finding": "'squeeze_breakout' and 'sector' agree 99.98% of the time (n=11950).",
+    "finding": "'squeeze_breakout' and 'sector' agree 99.97% of the time (n=11950).",
     "suggestion": "These two rules likely measure the same thing \u2014 consider dropping one to simplify the checklist without losing signal.",
     "confidence": "HIGH"
   },
@@ -109,7 +115,7 @@
   },
   {
     "category": "REGIME",
-    "finding": "SIDEWAYS regime: 5.83% win rate over 103 trades.",
+    "finding": "SIDEWAYS regime: 5.71% win rate over 105 trades.",
     "suggestion": "Feed this into Phase 3's Dynamic Regime Weights once sample size is HIGH confidence.",
     "confidence": "HIGH"
   },
@@ -121,13 +127,13 @@
   },
   {
     "category": "REGIME",
-    "finding": "BULL regime: 59.43% win rate over 175 trades.",
+    "finding": "BULL regime: 58.89% win rate over 180 trades.",
     "suggestion": "Feed this into Phase 3's Dynamic Regime Weights once sample size is HIGH confidence.",
     "confidence": "HIGH"
   },
   {
     "category": "BUY ACCURACY",
-    "finding": "266 trades, 40.98% win rate.",
+    "finding": "273 trades, 40.66% win rate.",
     "suggestion": "Below 45% with a decent sample would suggest the qualify threshold is too loose for this side; above 65% may mean it's too strict and missing volume.",
     "confidence": "HIGH"
   },

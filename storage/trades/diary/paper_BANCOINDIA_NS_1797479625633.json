@@ -6,20 +6,35 @@
   "entry_price": 735.2000122070312,
   "buy_probability": 79.87,
   "buy_confidence": 70.22,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 63.83,
   "entry_reasons": [
     "Morning Executor: gap -4.54% (1.13x ATR, WARNING band)",
-    "Company news check unavailable (Unable to fetch news for 'BANCOINDIA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'BANCOINDIA.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-17",
+      "current_price": 723.3,
+      "current_pnl": -892.5009155273472,
+      "current_buy_confidence": 63.83,
+      "current_sell_confidence": 23.63,
+      "current_exit_score": 78.22,
+      "recommendation": "PARTIAL_EXIT",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "High market volatility.",
+        "High market volatility."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797479625.6336217,
-  "updated_at": 1797479625.633622
+  "updated_at": 1797479725.638183
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "SAGILITY.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 2180,
+  "entry_price": 45.869998931884766,
+  "exit_price": 43.46,
+  "status": "CLOSED",
+  "realized_pnl": -5584.4310941759695,
+  "realized_pnl_percent": -5.584621101330827,
+  "max_profit_percent": 3.248312846764679,
+  "max_drawdown_percent": 5.406582951787365,
+  "regime": "SIDEWAYS",
+  "confidence": 50.41,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.63 deducted",
+  "id": "trade_1797479950431",
+  "timestamp": 1797479950.4314132
+}

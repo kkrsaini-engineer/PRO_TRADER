@@ -6,20 +6,34 @@
   "entry_price": 310.70001220703125,
   "buy_probability": 80.09,
   "buy_confidence": 69.55,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.53,
   "entry_reasons": [
     "Morning Executor: gap -0.86% (0.25x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'AEGISVOPAK.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'AEGISVOPAK.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-17",
+      "current_price": 308.75,
+      "current_pnl": -625.9539184570312,
+      "current_buy_confidence": 62.53,
+      "current_sell_confidence": 28.05,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797479599.999954,
-  "updated_at": 1797479599.999954
+  "updated_at": 1797479785.6055644
 }

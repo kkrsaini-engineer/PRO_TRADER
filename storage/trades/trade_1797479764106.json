@@ -1,0 +1,18 @@
+{
+  "symbol": "PNB.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 668,
+  "entry_price": 149.58999633789062,
+  "exit_price": 142.57,
+  "status": "CLOSED",
+  "realized_pnl": -5020.632139899163,
+  "realized_pnl_percent": -5.02434424833982,
+  "max_profit_percent": 3.583127710120742,
+  "max_drawdown_percent": 5.327897196214017,
+  "regime": "BULL",
+  "confidence": 59.76,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 331.27 deducted",
+  "id": "trade_1797479764106",
+  "timestamp": 1797479764.106901
+}

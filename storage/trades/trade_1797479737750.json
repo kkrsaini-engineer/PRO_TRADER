@@ -1,0 +1,18 @@
+{
+  "symbol": "GVKPIL.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 24272,
+  "entry_price": 2.059999942779541,
+  "exit_price": 1.95,
+  "status": "OPEN",
+  "realized_pnl": 2513.027075202466,
+  "realized_pnl_percent": 5.02602212347166,
+  "max_profit_percent": 7.281550822625141,
+  "max_drawdown_percent": 1.4563134977557335,
+  "regime": "BEAR",
+  "confidence": 69.65,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 156.89 deducted",
+  "id": "trade_1797479737750",
+  "timestamp": 1797479737.7503216
+}

@@ -6,20 +6,34 @@
   "entry_price": 978.0,
   "buy_probability": 81.89,
   "buy_confidence": 68.77,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 59.87,
   "entry_reasons": [
     "Morning Executor: gap -2.10% (0.79x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'SONACOMS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'SONACOMS.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-17",
+      "current_price": 990.25,
+      "current_pnl": 1249.5,
+      "current_buy_confidence": 59.87,
+      "current_sell_confidence": 27.83,
+      "current_exit_score": 57.67,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797479495.8579423,
-  "updated_at": 1797479495.8579423
+  "updated_at": 1797479926.6115916
 }

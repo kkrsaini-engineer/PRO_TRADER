@@ -1,0 +1,18 @@
+{
+  "symbol": "BANCOINDIA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 38,
+  "entry_price": 735.2000122070312,
+  "exit_price": 723.3,
+  "status": "OPEN",
+  "realized_pnl": -557.6171016506617,
+  "realized_pnl_percent": -1.9959377054298204,
+  "max_profit_percent": 0.550868841910231,
+  "max_drawdown_percent": 2.203483669484672,
+  "regime": "BULL",
+  "confidence": 70.28,
+  "reasons": "Below preferred risk/reward profile.; High market volatility.; High market volatility.; costs Rs 105.42 deducted",
+  "id": "trade_1797479725645",
+  "timestamp": 1797479725.6455808
+}

@@ -1,65 +1,41 @@
 {
-  "date": "2026-12-16",
-  "opening_balance": 1118435.8230294436,
-  "total_capital_in_positions": 7465649.200000003,
-  "remaining_balance": 2246803.9548409544,
-  "portfolio_value": 9712453.154840957,
-  "realized_pnl": -255431.91766583477,
-  "portfolio_return_percent": -2.875468451590426,
+  "date": "2026-12-17",
+  "opening_balance": 696905.2064126097,
+  "total_capital_in_positions": 8265419.52,
+  "remaining_balance": 1364604.9098223243,
+  "portfolio_value": 9630024.429822324,
+  "realized_pnl": -320970.1549922045,
+  "portfolio_return_percent": -3.6997557017767613,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "RKFORGE.NS",
-      "pnl": 9516.775584562469
+      "symbol": "DEVYANI.NS",
+      "pnl": -996.6863435620278
     },
     {
-      "symbol": "VIKASECO.NS",
-      "pnl": 5937.716016640039
+      "symbol": "SBIN.NS",
+      "pnl": -1984.775549740938
     },
     {
-      "symbol": "JAYBARMARU.NS",
-      "pnl": -8315.761558184908
+      "symbol": "PNB.NS",
+      "pnl": -5020.632139899163
     },
     {
-      "symbol": "TCS.NS",
-      "pnl": -2246.7493473999994
+      "symbol": "SUNPHARMA.NS",
+      "pnl": 4268.5549477700015
     },
     {
-      "symbol": "JUBLFOOD.NS",
-      "pnl": -5454.9504764683115
+      "symbol": "IGIL.NS",
+      "pnl": -8678.8837513
     },
     {
-      "symbol": "ADANIPORTS.NS",
-      "pnl": -4483.451184329034
+      "symbol": "GHCLTEXTIL.NS",
+      "pnl": 1947.2195736629515
     },
     {
-      "symbol": "INDIANB.NS",
-      "pnl": -3183.909922433126
-    },
-    {
-      "symbol": "UNITDSPR.NS",
-      "pnl": -3572.5585126400074
-    },
-    {
-      "symbol": "EICHERMOT.NS",
-      "pnl": 5491.440456299992
-    },
-    {
-      "symbol": "NUVOCO.NS",
-      "pnl": -6015.351539134052
-    },
-    {
-      "symbol": "TRENT.NS",
-      "pnl": -4932.446505000003
-    },
-    {
-      "symbol": "PARAS.NS",
-      "pnl": 6737.691469431104
-    },
-    {
-      "symbol": "DRREDDY.NS",
-      "pnl": -3129.6584917277064
+      "symbol": "SAGILITY.NS",
+      "pnl": -5584.4310941759695
     }
   ],
-  "open_positions_now": 88
+  "open_positions_now": 97
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "SUNPHARMA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 19,
+  "entry_price": 1909.0,
+  "exit_price": 2063.12,
+  "status": "CLOSED",
+  "realized_pnl": 4268.5549477700015,
+  "realized_pnl_percent": 7.69419257555623,
+  "max_profit_percent": 9.182820787224987,
+  "max_drawdown_percent": 1.9172328751145888,
+  "regime": "BULL",
+  "confidence": 55.32,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 137.52 deducted",
+  "id": "trade_1797479835726",
+  "timestamp": 1797479835.7269735
+}
