@@ -1,0 +1,18 @@
+{
+  "symbol": "CHOICEIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 128,
+  "entry_price": 778.9500122070312,
+  "exit_price": 397.08,
+  "status": "CLOSED",
+  "realized_pnl": -49141.91590689906,
+  "realized_pnl_percent": -49.287016112223824,
+  "max_profit_percent": 3.0746501595282396,
+  "max_drawdown_percent": 51.18428730457016,
+  "regime": "BULL",
+  "confidence": 53.01,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 262.55 deducted",
+  "id": "trade_1797565966934",
+  "timestamp": 1797565966.9348109
+}

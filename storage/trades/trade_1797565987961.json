@@ -1,0 +1,18 @@
+{
+  "symbol": "POONAWALLA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 103,
+  "entry_price": 486.20001220703125,
+  "exit_price": 540.0,
+  "status": "CLOSED",
+  "realized_pnl": 8750.906072271962,
+  "realized_pnl_percent": 10.6937627463565,
+  "max_profit_percent": 10.931707536912647,
+  "max_drawdown_percent": 0.7918564390895644,
+  "regime": "BULL",
+  "confidence": 70.13,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; Profit protection activated.; costs Rs 186.11 deducted",
+  "id": "trade_1797565987961",
+  "timestamp": 1797565987.961029
+}

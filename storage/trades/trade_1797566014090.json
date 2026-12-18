@@ -1,0 +1,18 @@
+{
+  "symbol": "ZYDUSLIFE.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 22,
+  "entry_price": 1260.0,
+  "exit_price": 1328.17,
+  "status": "OPEN",
+  "realized_pnl": 1392.0217401400027,
+  "realized_pnl_percent": 5.021723449278509,
+  "max_profit_percent": 7.706347268725199,
+  "max_drawdown_percent": 1.738097175719246,
+  "regime": "BULL",
+  "confidence": 54.86,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 107.72 deducted",
+  "id": "trade_1797566014090",
+  "timestamp": 1797566014.0901432
+}

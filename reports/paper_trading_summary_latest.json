@@ -1,40 +1,28 @@
 {
-  "date": "2026-12-17",
-  "opening_balance": 696905.2064126097,
-  "total_capital_in_positions": 8265419.52,
-  "remaining_balance": 1364604.9098223243,
-  "portfolio_value": 9630024.429822324,
-  "realized_pnl": -320970.1549922045,
-  "portfolio_return_percent": -3.6997557017767613,
+  "date": "2026-12-18",
+  "opening_balance": 972891.7740801368,
+  "total_capital_in_positions": 8343767.57,
+  "remaining_balance": 1301207.5277240537,
+  "portfolio_value": 9644975.097724054,
+  "realized_pnl": -320059.1205377403,
+  "portfolio_return_percent": -3.55024902275946,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "DEVYANI.NS",
-      "pnl": -996.6863435620278
+      "symbol": "GEOJITFSL.NS",
+      "pnl": -7484.766581199996
     },
     {
-      "symbol": "SBIN.NS",
-      "pnl": -1984.775549740938
+      "symbol": "SONACOMS.NS",
+      "pnl": 980.9247669000024
     },
     {
-      "symbol": "PNB.NS",
-      "pnl": -5020.632139899163
+      "symbol": "CHOICEIN.NS",
+      "pnl": -49141.91590689906
     },
     {
-      "symbol": "SUNPHARMA.NS",
-      "pnl": 4268.5549477700015
-    },
-    {
-      "symbol": "IGIL.NS",
-      "pnl": -8678.8837513
-    },
-    {
-      "symbol": "GHCLTEXTIL.NS",
-      "pnl": 1947.2195736629515
-    },
-    {
-      "symbol": "SAGILITY.NS",
-      "pnl": -5584.4310941759695
+      "symbol": "POONAWALLA.NS",
+      "pnl": 8750.906072271962
     }
   ],
   "open_positions_now": 97

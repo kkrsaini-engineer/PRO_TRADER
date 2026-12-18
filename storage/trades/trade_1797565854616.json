@@ -1,0 +1,18 @@
+{
+  "symbol": "GEOJITFSL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1234,
+  "entry_price": 81.0,
+  "exit_price": 75.2,
+  "status": "CLOSED",
+  "realized_pnl": -7484.766581199996,
+  "realized_pnl_percent": -7.488211158332829,
+  "max_profit_percent": 1.2222222222222159,
+  "max_drawdown_percent": 6.308641975308642,
+  "regime": "BULL",
+  "confidence": 46.94,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 327.57 deducted",
+  "id": "trade_1797565854616",
+  "timestamp": 1797565854.6162024
+}
