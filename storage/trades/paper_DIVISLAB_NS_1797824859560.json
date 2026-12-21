@@ -1,0 +1,13 @@
+{
+  "id": "paper_DIVISLAB_NS_1797824859560",
+  "symbol": "DIVISLAB.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 7,
+  "entry_price": 12750.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.15,
+  "reasons": "Morning Executor: gap +0.13% (0.05x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DIVISLAB.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797824859.5620468
+}

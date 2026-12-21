@@ -1,0 +1,13 @@
+{
+  "id": "paper_COCHINSHIP_NS_1797824923622",
+  "symbol": "COCHINSHIP.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 91,
+  "entry_price": 1089.9000244140625,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 65.55,
+  "reasons": "Morning Executor: gap -0.47% (0.17x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'COCHINSHIP.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797824923.6235788
+}

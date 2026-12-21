@@ -1,0 +1,13 @@
+{
+  "id": "paper_MAZDOCK_NS_1797824879825",
+  "symbol": "MAZDOCK.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 53,
+  "entry_price": 1852.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 67.89,
+  "reasons": "Morning Executor: gap -0.70% (0.23x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MAZDOCK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797824879.8268545
+}

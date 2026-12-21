@@ -1,0 +1,13 @@
+{
+  "id": "paper_HDFCAMC_NS_1797824900174",
+  "symbol": "HDFCAMC.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 37,
+  "entry_price": 2700.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.81,
+  "reasons": "Morning Executor: gap -0.04% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HDFCAMC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797824900.1760726
+}

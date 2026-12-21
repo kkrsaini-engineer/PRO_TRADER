@@ -1,0 +1,13 @@
+{
+  "id": "paper_PETRONET_NS_1797824964324",
+  "symbol": "PETRONET.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 256,
+  "entry_price": 334.8500061035156,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.44,
+  "reasons": "Morning Executor: gap -0.19% (0.08x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PETRONET.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797824964.3257732
+}
