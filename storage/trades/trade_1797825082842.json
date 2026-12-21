@@ -1,0 +1,18 @@
+{
+  "symbol": "VRLLOG.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 298,
+  "entry_price": 334.5,
+  "exit_price": 309.1,
+  "status": "CLOSED",
+  "realized_pnl": -7895.251269199999,
+  "realized_pnl_percent": -7.9205177207291255,
+  "max_profit_percent": 2.242152466367713,
+  "max_drawdown_percent": 8.23617339312407,
+  "regime": "SIDEWAYS",
+  "confidence": 49.55,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 326.05 deducted",
+  "id": "trade_1797825082842",
+  "timestamp": 1797825082.8420045
+}

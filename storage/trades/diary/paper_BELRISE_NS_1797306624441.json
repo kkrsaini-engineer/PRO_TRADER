@@ -63,16 +63,31 @@
         "Healthy risk/reward profile.",
         "Continue holding position."
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "current_price": 255.08,
+      "current_pnl": 7401.180000000005,
+      "current_buy_confidence": 64.58,
+      "current_sell_confidence": 25.9,
+      "current_exit_score": 81.97,
+      "recommendation": "PARTIAL_EXIT",
+      "notes": [
+        "Break-even stop activated.",
+        "Partial profit target reached.",
+        "Excellent risk/reward profile.",
+        "Partial target achieved."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 4,
+  "holding_days": 5,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797306624.4414206,
-  "updated_at": 1797566024.569315
+  "updated_at": 1797825161.275455
 }

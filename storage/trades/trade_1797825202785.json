@@ -1,0 +1,18 @@
+{
+  "symbol": "MANKIND.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 18,
+  "entry_price": 2748.89990234375,
+  "exit_price": 2860.22,
+  "status": "OPEN",
+  "realized_pnl": 1825.025888541445,
+  "realized_pnl_percent": 3.688396476523012,
+  "max_profit_percent": 4.2125960544941,
+  "max_drawdown_percent": 1.9753285538408742,
+  "regime": "BULL",
+  "confidence": 65.85,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 178.74 deducted",
+  "id": "trade_1797825202785",
+  "timestamp": 1797825202.785604
+}

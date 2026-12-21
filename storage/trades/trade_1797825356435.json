@@ -1,0 +1,18 @@
+{
+  "symbol": "GRANULES.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 60,
+  "entry_price": 825.5,
+  "exit_price": 876.87,
+  "status": "OPEN",
+  "realized_pnl": 2901.6436541999997,
+  "realized_pnl_percent": 5.858355853422167,
+  "max_profit_percent": 9.509388249545731,
+  "max_drawdown_percent": 0.6480920654149027,
+  "regime": "BULL",
+  "confidence": 68.76,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 180.56 deducted",
+  "id": "trade_1797825356435",
+  "timestamp": 1797825356.4356332
+}

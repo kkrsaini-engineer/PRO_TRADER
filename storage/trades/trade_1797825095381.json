@@ -1,0 +1,18 @@
+{
+  "symbol": "HONASA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 99,
+  "entry_price": 502.29998779296875,
+  "exit_price": 574.93,
+  "status": "CLOSED",
+  "realized_pnl": 10380.302619272134,
+  "realized_pnl_percent": 14.082401530118055,
+  "max_profit_percent": 15.727653179350892,
+  "max_drawdown_percent": 0.17917458060049213,
+  "regime": "BULL",
+  "confidence": 65.72,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 187.52 deducted",
+  "id": "trade_1797825095381",
+  "timestamp": 1797825095.3818667
+}

@@ -1,29 +1,37 @@
 {
-  "date": "2026-12-18",
-  "opening_balance": 972891.7740801368,
-  "total_capital_in_positions": 8343767.57,
-  "remaining_balance": 1301207.5277240537,
-  "portfolio_value": 9644975.097724054,
-  "realized_pnl": -320059.1205377403,
-  "portfolio_return_percent": -3.55024902275946,
+  "date": "2026-12-21",
+  "opening_balance": 629654.625502374,
+  "total_capital_in_positions": 8352645.249999998,
+  "remaining_balance": 1302491.9434128609,
+  "portfolio_value": 9655137.193412859,
+  "realized_pnl": -299937.21762797714,
+  "portfolio_return_percent": -3.44862806587141,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "GEOJITFSL.NS",
-      "pnl": -7484.766581199996
+      "symbol": "VRLLOG.NS",
+      "pnl": -7895.251269199999
     },
     {
-      "symbol": "SONACOMS.NS",
-      "pnl": 980.9247669000024
+      "symbol": "HONASA.NS",
+      "pnl": 10380.302619272134
     },
     {
-      "symbol": "CHOICEIN.NS",
-      "pnl": -49141.91590689906
+      "symbol": "UNOMINDA.NS",
+      "pnl": -337.12891200000377
     },
     {
-      "symbol": "POONAWALLA.NS",
-      "pnl": 8750.906072271962
+      "symbol": "GROWW.NS",
+      "pnl": 8929.510036609998
+    },
+    {
+      "symbol": "GVKPIL.NS",
+      "pnl": 6727.790174682066
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "pnl": 5545.944692079494
     }
   ],
-  "open_positions_now": 97
+  "open_positions_now": 98
 }

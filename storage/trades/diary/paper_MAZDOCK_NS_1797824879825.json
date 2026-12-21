@@ -6,20 +6,34 @@
   "entry_price": 1852.0,
   "buy_probability": 79.05,
   "buy_confidence": 67.89,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 55.99,
   "entry_reasons": [
     "Morning Executor: gap -0.70% (0.23x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'MAZDOCK.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'MAZDOCK.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-21",
+      "current_price": 1889.7,
+      "current_pnl": -1998.1000000000024,
+      "current_buy_confidence": 28.45,
+      "current_sell_confidence": 55.99,
+      "current_exit_score": 56.35,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797824879.8251162,
-  "updated_at": 1797824879.8251162
+  "updated_at": 1797825167.4413593
 }
