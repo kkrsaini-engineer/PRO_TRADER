@@ -1,0 +1,18 @@
+{
+  "symbol": "ASTRAL.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 39,
+  "entry_price": 1266.199951171875,
+  "exit_price": 1216.13,
+  "status": "OPEN",
+  "realized_pnl": 1796.6218092038357,
+  "realized_pnl_percent": 3.638226793042122,
+  "max_profit_percent": 6.16016450859997,
+  "max_drawdown_percent": 1.153064146206729,
+  "regime": "BEAR",
+  "confidence": 58.71,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 156.11 deducted",
+  "id": "trade_1797911614190",
+  "timestamp": 1797911614.190454
+}

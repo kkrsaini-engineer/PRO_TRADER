@@ -6,20 +6,34 @@
   "entry_price": 141.22000122070312,
   "buy_probability": 88.27,
   "buy_confidence": 76.41,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 50.92,
   "entry_reasons": [
     "Morning Executor: gap -5.03% (1.74x ATR, WARNING band)",
-    "Company news check unavailable (Unable to fetch news for 'PNB.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'PNB.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-22",
+      "current_price": 139.98,
+      "current_pnl": -877.9208642578197,
+      "current_buy_confidence": 50.92,
+      "current_sell_confidence": 39.92,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797911282.9979653,
-  "updated_at": 1797911282.9979653
+  "updated_at": 1797911699.1727664
 }

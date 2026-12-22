@@ -1,0 +1,18 @@
+{
+  "symbol": "BELRISE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 211,
+  "entry_price": 237.5,
+  "exit_price": 270.67,
+  "status": "CLOSED",
+  "realized_pnl": 10936.047230269996,
+  "realized_pnl_percent": 13.590233153544528,
+  "max_profit_percent": 19.32631321957237,
+  "max_drawdown_percent": 1.1368421052631532,
+  "regime": "BULL",
+  "confidence": 54.52,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Below preferred risk/reward profile.; High market volatility.; Final target achieved (previous session).; Profit protection activated.; costs Rs 188.46 deducted",
+  "id": "trade_1797911702159",
+  "timestamp": 1797911702.1597652
+}

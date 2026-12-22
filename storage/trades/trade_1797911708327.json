@@ -1,0 +1,18 @@
+{
+  "symbol": "MOTILALOFS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 41,
+  "entry_price": 1223.300048828125,
+  "exit_price": 1292.2,
+  "status": "CLOSED",
+  "realized_pnl": 5971.435900741753,
+  "realized_pnl_percent": 5.269072380548461,
+  "max_profit_percent": 8.722304170108512,
+  "max_drawdown_percent": 2.9837324076759106,
+  "regime": "BULL",
+  "confidence": 55.21,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 182.18 deducted",
+  "id": "trade_1797911708327",
+  "timestamp": 1797911708.3278635
+}

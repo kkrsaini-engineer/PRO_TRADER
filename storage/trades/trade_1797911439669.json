@@ -1,0 +1,18 @@
+{
+  "symbol": "IRCTC.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 112,
+  "entry_price": 446.0,
+  "exit_price": 430.27,
+  "status": "OPEN",
+  "realized_pnl": 1603.4905566400002,
+  "realized_pnl_percent": 3.2100627735426013,
+  "max_profit_percent": 3.542600896860989,
+  "max_drawdown_percent": 0.5717461419212444,
+  "regime": "BEAR",
+  "confidence": 58.31,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 158.27 deducted",
+  "id": "trade_1797911439669",
+  "timestamp": 1797911439.669353
+}

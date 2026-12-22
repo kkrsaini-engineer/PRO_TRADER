@@ -6,20 +6,34 @@
   "entry_price": 341.0,
   "buy_probability": 88.46,
   "buy_confidence": 74.35,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.7,
   "entry_reasons": [
     "Morning Executor: gap +0.65% (0.26x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'CHAMBLFERT.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'CHAMBLFERT.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-22",
+      "current_price": 336.65,
+      "current_pnl": 1274.5500000000065,
+      "current_buy_confidence": 26.77,
+      "current_sell_confidence": 62.7,
+      "current_exit_score": 56.8,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797911262.1527011,
-  "updated_at": 1797911262.1527014
+  "updated_at": 1797911681.3064125
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "HYUNDAI.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 25,
+  "entry_price": 1970.0,
+  "exit_price": 1875.68,
+  "status": "OPEN",
+  "realized_pnl": 2203.0036619999973,
+  "realized_pnl_percent": 4.473103882233498,
+  "max_profit_percent": 5.700510092798224,
+  "max_drawdown_percent": 0.5939086294416267,
+  "regime": "BEAR",
+  "confidence": 67.38,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 155.00 deducted",
+  "id": "trade_1797911531569",
+  "timestamp": 1797911531.5698142
+}

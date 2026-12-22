@@ -1,0 +1,18 @@
+{
+  "symbol": "ACE.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 73,
+  "entry_price": 1356.5999755859375,
+  "exit_price": 1283.56,
+  "status": "CLOSED",
+  "realized_pnl": -5659.317040283262,
+  "realized_pnl_percent": -5.714646348073252,
+  "max_profit_percent": 3.715172145148677,
+  "max_drawdown_percent": 7.297656035799374,
+  "regime": "BULL",
+  "confidence": 66.27,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 327.40 deducted",
+  "id": "trade_1797911608456",
+  "timestamp": 1797911608.4569442
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "TEXRAIL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 839,
+  "entry_price": 119.0999984741211,
+  "exit_price": 110.23,
+  "status": "CLOSED",
+  "realized_pnl": -7768.963164555315,
+  "realized_pnl_percent": -7.77480214049681,
+  "max_profit_percent": 3.6523917127222236,
+  "max_drawdown_percent": 7.506296044213337,
+  "regime": "SIDEWAYS",
+  "confidence": 46.92,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 327.03 deducted",
+  "id": "trade_1797911637647",
+  "timestamp": 1797911637.6477559
+}

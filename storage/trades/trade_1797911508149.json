@@ -1,0 +1,18 @@
+{
+  "symbol": "LGEINDIA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 56,
+  "entry_price": 1771.9000244140625,
+  "exit_price": 1691.0,
+  "status": "CLOSED",
+  "realized_pnl": -4859.661903096679,
+  "realized_pnl_percent": -4.897549277347559,
+  "max_profit_percent": 1.7664612182712092,
+  "max_drawdown_percent": 7.692310342012504,
+  "regime": "SIDEWAYS",
+  "confidence": 52.1,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.26 deducted",
+  "id": "trade_1797911508149",
+  "timestamp": 1797911508.14986
+}

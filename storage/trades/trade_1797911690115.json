@@ -1,0 +1,18 @@
+{
+  "symbol": "DEEPAKFERT.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 68,
+  "entry_price": 1470.0,
+  "exit_price": 1378.62,
+  "status": "CLOSED",
+  "realized_pnl": -6542.877780240012,
+  "realized_pnl_percent": -6.545495978631465,
+  "max_profit_percent": 0.7346971991921769,
+  "max_drawdown_percent": 6.183673469387761,
+  "regime": "SIDEWAYS",
+  "confidence": 44.56,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.04 deducted",
+  "id": "trade_1797911690115",
+  "timestamp": 1797911690.1159751
+}
