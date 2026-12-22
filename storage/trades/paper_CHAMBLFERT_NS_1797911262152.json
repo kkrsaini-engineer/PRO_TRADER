@@ -1,0 +1,13 @@
+{
+  "id": "paper_CHAMBLFERT_NS_1797911262152",
+  "symbol": "CHAMBLFERT.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 293,
+  "entry_price": 341.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 74.35,
+  "reasons": "Morning Executor: gap +0.65% (0.26x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CHAMBLFERT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797911262.1558888
+}

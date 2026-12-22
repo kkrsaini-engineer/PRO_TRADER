@@ -1,0 +1,13 @@
+{
+  "id": "paper_BERGEPAINT_NS_1797911303821",
+  "symbol": "BERGEPAINT.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 227,
+  "entry_price": 439.75,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 65.65,
+  "reasons": "Morning Executor: gap -0.78% (0.27x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BERGEPAINT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797911303.8228002
+}
