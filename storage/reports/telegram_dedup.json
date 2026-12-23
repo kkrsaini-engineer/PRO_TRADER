@@ -23,6 +23,9 @@
     "learning_summary::2026-12-23::09:23:59.003224",
     "optimizer_recommendation::2026-12-23::09:23:59.902838",
     "mi_summary::2026-12-23 15:10:55.943091",
-    "mi_summary::2026-12-23 23:35:55.367463"
+    "mi_summary::2026-12-23 23:35:55.367463",
+    "scan_started::2026-12-23::01:58:07.701888",
+    "watchlist_symbol_unavailable::2026-12-23",
+    "scan_completed::2026-12-23::03:44:46.236803"
   ]
 }
