@@ -1,10 +1,10 @@
 {
   "total_capital": 10000000.0,
-  "available_capital": 1844306.8733357154,
-  "used_capital": 7794118.72673811,
-  "total_pnl": -335233.12160954246,
+  "available_capital": 1545364.522383567,
+  "used_capital": 8093061.077690259,
+  "total_pnl": -335233.1216095425,
   "total_pnl_percent": -3.352331216095425,
-  "exposure": 0.7794118726738111,
+  "exposure": 0.8093061077690259,
   "risk_score": 0.0,
   "peak_equity": 10003471.560464654,
   "day_start_equity": 9700062.78237202,
@@ -1780,6 +1780,63 @@
       "updated_at": 1797911566.4890647,
       "partial_taken": false,
       "stop_level": 463.61
+    },
+    "TRENT.NS": {
+      "symbol": "TRENT.NS",
+      "quantity": 31,
+      "entry_price": 3225.199951171875,
+      "current_price": 3225.199951171875,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 3225.199951171875,
+      "lowest_price": 3225.199951171875,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797997633.1271265,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "MAXHEALTH.NS": {
+      "symbol": "MAXHEALTH.NS",
+      "quantity": 88,
+      "entry_price": 1126.5999755859375,
+      "current_price": 1126.5999755859375,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 1126.5999755859375,
+      "lowest_price": 1126.5999755859375,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797997657.073838,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "POONAWALLA.NS": {
+      "symbol": "POONAWALLA.NS",
+      "quantity": 189,
+      "entry_price": 528.1500244140625,
+      "current_price": 528.1500244140625,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 528.1500244140625,
+      "lowest_price": 528.1500244140625,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797997680.7522573,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -8771,5 +8828,5 @@
     "BERGEPAINT.NS": "Basic Materials",
     "CHAMBLFERT.NS": "Basic Materials"
   },
-  "saved_at": 1797911722.7611532
+  "saved_at": 1797997680.979543
 }

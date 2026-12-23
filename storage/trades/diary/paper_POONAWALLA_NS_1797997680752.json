@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_POONAWALLA_NS_1797997680752",
+  "symbol": "POONAWALLA.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-23",
+  "entry_price": 528.1500244140625,
+  "buy_probability": 77.1,
+  "buy_confidence": 66.73,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -1.78% (0.63x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'POONAWALLA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797997680.7522762,
+  "updated_at": 1797997680.7522762
+}

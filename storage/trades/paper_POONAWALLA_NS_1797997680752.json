@@ -1,0 +1,13 @@
+{
+  "id": "paper_POONAWALLA_NS_1797997680752",
+  "symbol": "POONAWALLA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 189,
+  "entry_price": 528.1500244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.73,
+  "reasons": "Morning Executor: gap -1.78% (0.63x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'POONAWALLA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797997680.7535105
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_MAXHEALTH_NS_1797997657073",
+  "symbol": "MAXHEALTH.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 88,
+  "entry_price": 1126.5999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 66.64,
+  "reasons": "Morning Executor: gap -0.87% (0.32x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MAXHEALTH.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797997657.0762258
+}
