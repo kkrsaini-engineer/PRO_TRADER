@@ -1,0 +1,18 @@
+{
+  "symbol": "NAUKRI.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 78,
+  "entry_price": 1274.300048828125,
+  "exit_price": 1205.06,
+  "status": "CLOSED",
+  "realized_pnl": -5729.190458146474,
+  "realized_pnl_percent": -5.764039622173281,
+  "max_profit_percent": 2.0324806836167144,
+  "max_drawdown_percent": 6.497688586316055,
+  "regime": "SIDEWAYS",
+  "confidence": 46.96,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 328.47 deducted",
+  "id": "trade_1797997922678",
+  "timestamp": 1797997922.6787705
+}

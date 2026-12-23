@@ -1,0 +1,18 @@
+{
+  "symbol": "LTTS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 11,
+  "entry_price": 4203.0,
+  "exit_price": 4639.57,
+  "status": "CLOSED",
+  "realized_pnl": 8056.214753269994,
+  "realized_pnl_percent": 10.01386278733805,
+  "max_profit_percent": 12.762310310343802,
+  "max_drawdown_percent": 4.294551510825601,
+  "regime": "BULL",
+  "confidence": 68.92,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved (previous session).; Profit protection activated.; costs Rs 172.56 deducted",
+  "id": "trade_1797997936630",
+  "timestamp": 1797997936.6306775
+}

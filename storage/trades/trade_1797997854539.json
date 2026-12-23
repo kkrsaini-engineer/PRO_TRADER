@@ -1,0 +1,18 @@
+{
+  "symbol": "ABDL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 118,
+  "entry_price": 840.9000244140625,
+  "exit_price": 778.81,
+  "status": "CLOSED",
+  "realized_pnl": -7651.579391145152,
+  "realized_pnl_percent": -7.711248812304531,
+  "max_profit_percent": 0.9632507255046814,
+  "max_drawdown_percent": 8.639555512521824,
+  "regime": "BULL",
+  "confidence": 49.85,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 324.96 deducted",
+  "id": "trade_1797997854539",
+  "timestamp": 1797997854.5396025
+}

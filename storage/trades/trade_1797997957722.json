@@ -1,0 +1,18 @@
+{
+  "symbol": "CHOICEIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 256,
+  "entry_price": 389.8999938964844,
+  "exit_price": 370.37,
+  "status": "CLOSED",
+  "realized_pnl": -5330.1148105409375,
+  "realized_pnl_percent": -5.3400259822018095,
+  "max_profit_percent": 2.0646366854481397,
+  "max_drawdown_percent": 5.770708963503596,
+  "regime": "SIDEWAYS",
+  "confidence": 53.08,
+  "reasons": "Healthy risk/reward profile.; High market volatility.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 330.44 deducted",
+  "id": "trade_1797997957722",
+  "timestamp": 1797997957.722741
+}

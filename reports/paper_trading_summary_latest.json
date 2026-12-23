@@ -1,49 +1,57 @@
 {
-  "date": "2026-12-22",
-  "opening_balance": 902801.9714051094,
-  "total_capital_in_positions": 7732688.689999998,
-  "remaining_balance": 1844306.8733357154,
-  "portfolio_value": 9576995.563335713,
-  "realized_pnl": -335233.12160954246,
-  "portfolio_return_percent": -4.230044366642869,
+  "date": "2026-12-23",
+  "opening_balance": 1545364.522383567,
+  "total_capital_in_positions": 6966268.24,
+  "remaining_balance": 2608786.3554088883,
+  "portfolio_value": 9575054.595408889,
+  "realized_pnl": -360072.41409203404,
+  "portfolio_return_percent": -4.249454045911115,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "AXISBANK.NS",
-      "pnl": 3416.7862136699996
+      "symbol": "ABDL.NS",
+      "pnl": -7651.579391145152
     },
     {
-      "symbol": "LGEINDIA.NS",
-      "pnl": -4859.661903096679
+      "symbol": "TATACAP.NS",
+      "pnl": -1742.5883426494233
     },
     {
-      "symbol": "ACE.NS",
-      "pnl": -5659.317040283262
+      "symbol": "ANURAS.NS",
+      "pnl": 2214.783245220003
     },
     {
-      "symbol": "TEXRAIL.NS",
-      "pnl": -7768.963164555315
+      "symbol": "CUPID.NS",
+      "pnl": -8621.571615750005
     },
     {
-      "symbol": "TI.NS",
-      "pnl": -7895.58959375
+      "symbol": "LENSKART.NS",
+      "pnl": -5343.53696599974
     },
     {
-      "symbol": "IDFCFIRSTB.NS",
-      "pnl": -5483.3299150921175
+      "symbol": "NAUKRI.NS",
+      "pnl": -5729.190458146474
     },
     {
-      "symbol": "DEEPAKFERT.NS",
-      "pnl": -6542.877780240012
+      "symbol": "LTTS.NS",
+      "pnl": 8056.214753269994
     },
     {
-      "symbol": "BELRISE.NS",
-      "pnl": 10936.047230269996
+      "symbol": "LTFOODS.NS",
+      "pnl": -5582.320591526903
     },
     {
-      "symbol": "MOTILALOFS.NS",
-      "pnl": 5971.435900741753
+      "symbol": "ASTRAL.NS",
+      "pnl": 5551.615731637674
+    },
+    {
+      "symbol": "CHOICEIN.NS",
+      "pnl": -5330.1148105409375
+    },
+    {
+      "symbol": "OBEROIRLTY.NS",
+      "pnl": -5699.94788756
     }
   ],
-  "open_positions_now": 93
+  "open_positions_now": 85
 }

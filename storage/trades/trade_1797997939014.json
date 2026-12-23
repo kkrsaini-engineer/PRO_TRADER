@@ -1,0 +1,18 @@
+{
+  "symbol": "LTFOODS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 231,
+  "entry_price": 431.20001220703125,
+  "exit_price": 408.46,
+  "status": "CLOSED",
+  "realized_pnl": -5582.320591526903,
+  "realized_pnl_percent": -5.604334258461766,
+  "max_profit_percent": 2.2727243774435473,
+  "max_drawdown_percent": 4.730985999424466,
+  "regime": "SIDEWAYS",
+  "confidence": 53.27,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.38 deducted",
+  "id": "trade_1797997939014",
+  "timestamp": 1797997939.0149338
+}

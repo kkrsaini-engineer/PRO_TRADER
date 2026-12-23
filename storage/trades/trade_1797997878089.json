@@ -1,0 +1,18 @@
+{
+  "symbol": "ANURAS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 37,
+  "entry_price": 1364.0,
+  "exit_price": 1374.26,
+  "status": "CLOSED",
+  "realized_pnl": 2214.783245220003,
+  "realized_pnl_percent": 0.3966772228342676,
+  "max_profit_percent": 6.414956011730205,
+  "max_drawdown_percent": 2.602639296187683,
+  "regime": "BULL",
+  "confidence": 48.65,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 179.42 deducted",
+  "id": "trade_1797997878089",
+  "timestamp": 1797997878.0899756
+}

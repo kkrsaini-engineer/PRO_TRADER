@@ -1,0 +1,18 @@
+{
+  "symbol": "IDBI.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 664,
+  "entry_price": 75.26000213623047,
+  "exit_price": 72.31,
+  "status": "OPEN",
+  "realized_pnl": 1800.7981475540232,
+  "realized_pnl_percent": 3.603568065323262,
+  "max_profit_percent": 4.38480329270304,
+  "max_drawdown_percent": 3.228807116929338,
+  "regime": "BEAR",
+  "confidence": 65.41,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 158.00 deducted",
+  "id": "trade_1797997953028",
+  "timestamp": 1797997953.028317
+}

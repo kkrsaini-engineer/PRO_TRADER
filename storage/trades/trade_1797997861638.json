@@ -1,0 +1,18 @@
+{
+  "symbol": "HAVELLS.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 46,
+  "entry_price": 1092.4000244140625,
+  "exit_price": 1037.43,
+  "status": "OPEN",
+  "realized_pnl": 2370.6836692985034,
+  "realized_pnl_percent": 4.717740786771972,
+  "max_profit_percent": 7.305018549122179,
+  "max_drawdown_percent": 0.9886465895797096,
+  "regime": "BEAR",
+  "confidence": 55.82,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 157.94 deducted",
+  "id": "trade_1797997861638",
+  "timestamp": 1797997861.638123
+}

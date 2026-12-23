@@ -1,0 +1,18 @@
+{
+  "symbol": "LENSKART.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 136,
+  "entry_price": 734.2999877929688,
+  "exit_price": 697.44,
+  "status": "CLOSED",
+  "realized_pnl": -5343.53696599974,
+  "realized_pnl_percent": -5.350771297625293,
+  "max_profit_percent": 2.512598735359521,
+  "max_drawdown_percent": 5.270327230066967,
+  "regime": "BULL",
+  "confidence": 50.7,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.58 deducted",
+  "id": "trade_1797997908514",
+  "timestamp": 1797997908.514455
+}

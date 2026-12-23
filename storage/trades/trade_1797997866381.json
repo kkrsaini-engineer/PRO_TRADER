@@ -1,0 +1,18 @@
+{
+  "symbol": "TATACAP.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 293,
+  "entry_price": 340.8999938964844,
+  "exit_price": 336.1,
+  "status": "CLOSED",
+  "realized_pnl": -1742.5883426494233,
+  "realized_pnl_percent": -1.7446173638430902,
+  "max_profit_percent": 2.2880664271632054,
+  "max_drawdown_percent": 3.3440874451719784,
+  "regime": "SIDEWAYS",
+  "confidence": 47.93,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 336.19 deducted",
+  "id": "trade_1797997866381",
+  "timestamp": 1797997866.3810186
+}
