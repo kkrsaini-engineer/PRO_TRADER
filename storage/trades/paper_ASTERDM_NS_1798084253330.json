@@ -1,0 +1,13 @@
+{
+  "id": "paper_ASTERDM_NS_1798084253330",
+  "symbol": "ASTERDM.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 116,
+  "entry_price": 859.7999877929688,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.07,
+  "reasons": "Morning Executor: gap -1.71% (0.50x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ASTERDM.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084253.331677
+}

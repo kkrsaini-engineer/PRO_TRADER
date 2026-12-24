@@ -1,0 +1,13 @@
+{
+  "id": "paper_COFORGE_NS_1798084362529",
+  "symbol": "COFORGE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 43,
+  "entry_price": 2282.60009765625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.35,
+  "reasons": "Morning Executor: gap -1.17% (0.39x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'COFORGE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084362.5311882
+}

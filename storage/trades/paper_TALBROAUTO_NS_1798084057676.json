@@ -1,0 +1,13 @@
+{
+  "id": "paper_TALBROAUTO_NS_1798084057676",
+  "symbol": "TALBROAUTO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 227,
+  "entry_price": 438.6499938964844,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.2,
+  "reasons": "Morning Executor: gap -2.13% (0.47x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TALBROAUTO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084057.6824117
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_RELIANCE_NS_1798084319003",
+  "symbol": "RELIANCE.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 80,
+  "entry_price": 1235.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 68.42,
+  "reasons": "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'RELIANCE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084319.0053346
+}

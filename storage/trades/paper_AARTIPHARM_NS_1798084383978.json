@@ -1,0 +1,13 @@
+{
+  "id": "paper_AARTIPHARM_NS_1798084383978",
+  "symbol": "AARTIPHARM.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 83,
+  "entry_price": 1195.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.71,
+  "reasons": "Morning Executor: gap +0.76% (0.17x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AARTIPHARM.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084383.979805
+}

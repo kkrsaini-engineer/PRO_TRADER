@@ -1,0 +1,13 @@
+{
+  "id": "paper_AGARWALEYE_NS_1798084427046",
+  "symbol": "AGARWALEYE.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 172,
+  "entry_price": 580.0999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.13,
+  "reasons": "Morning Executor: gap +0.68% (0.20x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AGARWALEYE.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084427.048303
+}

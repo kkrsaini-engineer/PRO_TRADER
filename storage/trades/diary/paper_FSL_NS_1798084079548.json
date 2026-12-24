@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_FSL_NS_1798084079548",
+  "symbol": "FSL.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-24",
+  "entry_price": 300.20001220703125,
+  "buy_probability": 89.23,
+  "buy_confidence": 75.74,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -1.54% (0.50x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'FSL.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798084079.5483556,
+  "updated_at": 1798084079.5483556
+}

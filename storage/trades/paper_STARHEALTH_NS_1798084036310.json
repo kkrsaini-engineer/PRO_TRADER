@@ -1,0 +1,13 @@
+{
+  "id": "paper_STARHEALTH_NS_1798084036310",
+  "symbol": "STARHEALTH.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 157,
+  "entry_price": 635.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 77.17,
+  "reasons": "Morning Executor: gap -0.26% (0.08x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'STARHEALTH.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084036.3169591
+}

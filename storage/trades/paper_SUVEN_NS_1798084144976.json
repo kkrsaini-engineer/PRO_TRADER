@@ -1,0 +1,13 @@
+{
+  "id": "paper_SUVEN_NS_1798084144976",
+  "symbol": "SUVEN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 335,
+  "entry_price": 297.70001220703125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.08,
+  "reasons": "Morning Executor: gap -2.22% (0.45x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SUVEN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084144.9785264
+}

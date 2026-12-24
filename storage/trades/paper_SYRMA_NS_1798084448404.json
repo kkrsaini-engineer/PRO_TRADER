@@ -1,0 +1,13 @@
+{
+  "id": "paper_SYRMA_NS_1798084448404",
+  "symbol": "SYRMA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 58,
+  "entry_price": 1699.5999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 65.1,
+  "reasons": "Morning Executor: gap +0.56% (0.15x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'SYRMA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084448.4061155
+}

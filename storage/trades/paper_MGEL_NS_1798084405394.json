@@ -1,0 +1,13 @@
+{
+  "id": "paper_MGEL_NS_1798084405394",
+  "symbol": "MGEL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 4842,
+  "entry_price": 20.649999618530273,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 68.01,
+  "reasons": "Morning Executor: gap -1.81% (0.36x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MGEL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084405.395867
+}

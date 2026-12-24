@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_RELIANCE_NS_1798084319003",
+  "symbol": "RELIANCE.NS",
+  "direction": "SELL",
+  "entry_date": "2026-12-24",
+  "entry_price": 1235.0,
+  "buy_probability": 81.12,
+  "buy_confidence": 68.42,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'RELIANCE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798084319.0038218,
+  "updated_at": 1798084319.003822
+}

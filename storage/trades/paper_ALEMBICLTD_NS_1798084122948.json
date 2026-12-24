@@ -1,0 +1,13 @@
+{
+  "id": "paper_ALEMBICLTD_NS_1798084122948",
+  "symbol": "ALEMBICLTD.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 887,
+  "entry_price": 112.69000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.02,
+  "reasons": "Morning Executor: gap -0.74% (0.19x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ALEMBICLTD.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084122.9503832
+}

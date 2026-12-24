@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_ARFIN_NS_1798084166791",
+  "symbol": "ARFIN.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-24",
+  "entry_price": 117.5199966430664,
+  "buy_probability": 86.55,
+  "buy_confidence": 72.61,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.70% (0.16x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'ARFIN.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798084166.7912896,
+  "updated_at": 1798084166.7912898
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_THELEELA_NS_1798084231527",
+  "symbol": "THELEELA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 130,
+  "entry_price": 765.3499755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.22,
+  "reasons": "Morning Executor: gap -1.74% (0.51x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'THELEELA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084231.528819
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_HATHWAY_NS_1798084340944",
+  "symbol": "HATHWAY.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 11428,
+  "entry_price": 8.75,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 67.19,
+  "reasons": "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HATHWAY.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084340.9463782
+}

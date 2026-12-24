@@ -1,0 +1,13 @@
+{
+  "id": "paper_IGIL_NS_1798084209759",
+  "symbol": "IGIL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 210,
+  "entry_price": 474.45001220703125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.07,
+  "reasons": "Morning Executor: gap -0.06% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'IGIL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084209.7615123
+}

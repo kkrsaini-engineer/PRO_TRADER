@@ -1,0 +1,13 @@
+{
+  "id": "paper_ARFIN_NS_1798084166791",
+  "symbol": "ARFIN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 850,
+  "entry_price": 117.5199966430664,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.61,
+  "reasons": "Morning Executor: gap +0.70% (0.16x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ARFIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084166.7929149
+}

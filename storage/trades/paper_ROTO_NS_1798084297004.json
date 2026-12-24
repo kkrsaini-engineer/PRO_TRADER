@@ -1,0 +1,13 @@
+{
+  "id": "paper_ROTO_NS_1798084297004",
+  "symbol": "ROTO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 1256,
+  "entry_price": 79.5999984741211,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.51,
+  "reasons": "Morning Executor: gap -0.54% (0.11x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ROTO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084297.0057046
+}
