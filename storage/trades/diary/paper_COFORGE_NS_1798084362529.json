@@ -6,20 +6,34 @@
   "entry_price": 2282.60009765625,
   "buy_probability": 79.85,
   "buy_confidence": 69.35,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 59.35,
   "entry_reasons": [
     "Morning Executor: gap -1.17% (0.39x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'COFORGE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'COFORGE.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-24",
+      "current_price": 2269.8,
+      "current_pnl": -550.4041992187422,
+      "current_buy_confidence": 59.35,
+      "current_sell_confidence": 30.8,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798084362.5295382,
-  "updated_at": 1798084362.5295384
+  "updated_at": 1798084733.6295307
 }

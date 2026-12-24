@@ -193,16 +193,29 @@
         "Healthy risk/reward profile.",
         "Continue holding position."
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "current_price": 402.85,
+      "current_pnl": 1659.198510742182,
+      "current_buy_confidence": 35.5,
+      "current_sell_confidence": 55.46,
+      "current_exit_score": 56.35,
+      "recommendation": "HOLD",
+      "notes": [
+        "Healthy risk/reward profile.",
+        "Continue holding position."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 14,
+  "holding_days": 15,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796356035.2525926,
-  "updated_at": 1797997981.0988314
+  "updated_at": 1798084685.9894328
 }

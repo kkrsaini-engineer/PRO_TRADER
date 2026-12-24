@@ -1,0 +1,18 @@
+{
+  "symbol": "TECHM.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 55,
+  "entry_price": 912.0,
+  "exit_price": 912.0,
+  "status": "CLOSED",
+  "realized_pnl": 2763.6474492000025,
+  "realized_pnl_percent": -0.3545583732057361,
+  "max_profit_percent": 7.335528992770011,
+  "max_drawdown_percent": 2.7960526315789473,
+  "regime": "BULL",
+  "confidence": 48.85,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 177.85 deducted",
+  "id": "trade_1798084752882",
+  "timestamp": 1798084752.8828456
+}

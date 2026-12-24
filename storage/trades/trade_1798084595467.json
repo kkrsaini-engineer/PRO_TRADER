@@ -1,0 +1,18 @@
+{
+  "symbol": "HEROMOTOCO.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 18,
+  "entry_price": 5398.0,
+  "exit_price": 5253.0,
+  "status": "CLOSED",
+  "realized_pnl": -2935.558601999992,
+  "realized_pnl_percent": -3.0212409966654232,
+  "max_profit_percent": 2.2045201926639493,
+  "max_drawdown_percent": 5.048165987402742,
+  "regime": "BEAR",
+  "confidence": 51.36,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 325.56 deducted",
+  "id": "trade_1798084595467",
+  "timestamp": 1798084595.467576
+}

@@ -6,20 +6,35 @@
   "entry_price": 491.0,
   "buy_probability": 88.84,
   "buy_confidence": 76.18,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.17,
   "entry_reasons": [
     "Morning Executor: gap -0.06% (0.02x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'HARSHA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'HARSHA.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-24",
+      "current_price": 491.95,
+      "current_pnl": 192.8499999999977,
+      "current_buy_confidence": 62.17,
+      "current_sell_confidence": 19.5,
+      "current_exit_score": 76.28,
+      "recommendation": "PARTIAL_EXIT",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "High market volatility.",
+        "High market volatility."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798084101.0650675,
-  "updated_at": 1798084101.0650678
+  "updated_at": 1798084535.9346468
 }

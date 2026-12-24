@@ -1,0 +1,18 @@
+{
+  "symbol": "GRASIM.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 17,
+  "entry_price": 3178.0,
+  "exit_price": 3041.15,
+  "status": "CLOSED",
+  "realized_pnl": -2513.1955214499967,
+  "realized_pnl_percent": -4.651826012382921,
+  "max_profit_percent": 0.28319697923222154,
+  "max_drawdown_percent": 4.326620516047829,
+  "regime": "SIDEWAYS",
+  "confidence": 46.49,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 186.75 deducted",
+  "id": "trade_1798084624003",
+  "timestamp": 1798084624.0032623
+}

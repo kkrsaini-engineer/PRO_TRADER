@@ -1,0 +1,18 @@
+{
+  "symbol": "SUVEN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 335,
+  "entry_price": 297.70001220703125,
+  "exit_price": 293.0,
+  "status": "CLOSED",
+  "realized_pnl": -1909.937766762384,
+  "realized_pnl_percent": -1.9151180828605354,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 1.5787746101141216,
+  "regime": "BULL",
+  "confidence": 51.95,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 335.43 deducted",
+  "id": "trade_1798084578664",
+  "timestamp": 1798084578.664889
+}

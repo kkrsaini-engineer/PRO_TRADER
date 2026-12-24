@@ -1,57 +1,29 @@
 {
-  "date": "2026-12-23",
-  "opening_balance": 1545364.522383567,
-  "total_capital_in_positions": 6966268.24,
-  "remaining_balance": 2608786.3554088883,
-  "portfolio_value": 9575054.595408889,
-  "realized_pnl": -360072.41409203404,
-  "portfolio_return_percent": -4.249454045911115,
+  "date": "2026-12-24",
+  "opening_balance": 617172.7769367509,
+  "total_capital_in_positions": 8619429.569999997,
+  "remaining_balance": 960716.8988307938,
+  "portfolio_value": 9580146.46883079,
+  "realized_pnl": -359629.2326379019,
+  "portfolio_return_percent": -4.198535311692096,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "ABDL.NS",
-      "pnl": -7651.579391145152
+      "symbol": "SUVEN.NS",
+      "pnl": -1909.937766762384
     },
     {
-      "symbol": "TATACAP.NS",
-      "pnl": -1742.5883426494233
+      "symbol": "HEROMOTOCO.NS",
+      "pnl": -2935.558601999992
     },
     {
-      "symbol": "ANURAS.NS",
-      "pnl": 2214.783245220003
+      "symbol": "GRASIM.NS",
+      "pnl": -2513.1955214499967
     },
     {
-      "symbol": "CUPID.NS",
-      "pnl": -8621.571615750005
-    },
-    {
-      "symbol": "LENSKART.NS",
-      "pnl": -5343.53696599974
-    },
-    {
-      "symbol": "NAUKRI.NS",
-      "pnl": -5729.190458146474
-    },
-    {
-      "symbol": "LTTS.NS",
-      "pnl": 8056.214753269994
-    },
-    {
-      "symbol": "LTFOODS.NS",
-      "pnl": -5582.320591526903
-    },
-    {
-      "symbol": "ASTRAL.NS",
-      "pnl": 5551.615731637674
-    },
-    {
-      "symbol": "CHOICEIN.NS",
-      "pnl": -5330.1148105409375
-    },
-    {
-      "symbol": "OBEROIRLTY.NS",
-      "pnl": -5699.94788756
+      "symbol": "TECHM.NS",
+      "pnl": 2763.6474492000025
     }
   ],
-  "open_positions_now": 85
+  "open_positions_now": 101
 }
