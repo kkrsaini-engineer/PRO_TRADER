@@ -1,0 +1,18 @@
+{
+  "symbol": "PVRINOX.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 58,
+  "entry_price": 1710.0,
+  "exit_price": 1605.37,
+  "status": "CLOSED",
+  "realized_pnl": -6395.283556940009,
+  "realized_pnl_percent": -6.448158456281517,
+  "max_profit_percent": 2.631578947368421,
+  "max_drawdown_percent": 6.754385964912281,
+  "regime": "BULL",
+  "confidence": 49.91,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 326.74 deducted",
+  "id": "trade_1798429905540",
+  "timestamp": 1798429905.5404613
+}

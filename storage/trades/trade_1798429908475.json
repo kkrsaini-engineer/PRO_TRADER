@@ -1,0 +1,18 @@
+{
+  "symbol": "LAURUSLABS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 18,
+  "entry_price": 2738.0,
+  "exit_price": 2909.21,
+  "status": "OPEN",
+  "realized_pnl": 2902.0183885799997,
+  "realized_pnl_percent": 5.888358064645726,
+  "max_profit_percent": 7.059899518923485,
+  "max_drawdown_percent": 2.983928092471695,
+  "regime": "BULL",
+  "confidence": 68.99,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 179.76 deducted",
+  "id": "trade_1798429908475",
+  "timestamp": 1798429908.4751544
+}

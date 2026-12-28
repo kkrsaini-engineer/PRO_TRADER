@@ -1,0 +1,18 @@
+{
+  "symbol": "INDHOTEL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 110,
+  "entry_price": 903.8499755859375,
+  "exit_price": 868.03,
+  "status": "CLOSED",
+  "realized_pnl": -4271.002400117233,
+  "realized_pnl_percent": -4.295767615787099,
+  "max_profit_percent": 2.699565754620365,
+  "max_drawdown_percent": 9.387617179602392,
+  "regime": "BULL",
+  "confidence": 48.95,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.81 deducted",
+  "id": "trade_1798429917316",
+  "timestamp": 1798429917.3169801
+}

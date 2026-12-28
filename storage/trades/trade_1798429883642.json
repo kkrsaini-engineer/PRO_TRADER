@@ -1,0 +1,18 @@
+{
+  "symbol": "HARSHA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 50,
+  "entry_price": 491.0,
+  "exit_price": 529.8,
+  "status": "OPEN",
+  "realized_pnl": 1760.9931148999935,
+  "realized_pnl_percent": 7.5023907942973365,
+  "max_profit_percent": 8.55397148676171,
+  "max_drawdown_percent": 1.2016293279022356,
+  "regime": "BULL",
+  "confidence": 56.79,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; High market volatility.; Partial target achieved.; costs Rs 98.16 deducted",
+  "id": "trade_1798429883642",
+  "timestamp": 1798429883.6429
+}

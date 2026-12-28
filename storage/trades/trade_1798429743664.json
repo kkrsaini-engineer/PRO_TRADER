@@ -1,0 +1,18 @@
+{
+  "symbol": "HATHWAY.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 11428,
+  "entry_price": 8.75,
+  "exit_price": 9.1,
+  "status": "CLOSED",
+  "realized_pnl": -4329.339522199996,
+  "realized_pnl_percent": -4.329555999999997,
+  "max_profit_percent": 0.9142848423549108,
+  "max_drawdown_percent": 2.857142857142857,
+  "regime": "BEAR",
+  "confidence": 49.3,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.54 deducted",
+  "id": "trade_1798429743664",
+  "timestamp": 1798429743.6641731
+}

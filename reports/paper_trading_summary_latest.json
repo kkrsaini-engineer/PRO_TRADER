@@ -1,29 +1,33 @@
 {
-  "date": "2026-12-24",
-  "opening_balance": 617172.7769367509,
-  "total_capital_in_positions": 8619429.569999997,
-  "remaining_balance": 960716.8988307938,
-  "portfolio_value": 9580146.46883079,
-  "realized_pnl": -359629.2326379019,
-  "portfolio_return_percent": -4.198535311692096,
+  "date": "2026-12-28",
+  "opening_balance": 960716.8988307938,
+  "total_capital_in_positions": 8026050.859999999,
+  "remaining_balance": 1443751.3494613972,
+  "portfolio_value": 9469802.209461397,
+  "realized_pnl": -418825.43200729886,
+  "portfolio_return_percent": -5.3019779053860345,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "SUVEN.NS",
-      "pnl": -1909.937766762384
+      "symbol": "HATHWAY.NS",
+      "pnl": -4329.339522199996
     },
     {
-      "symbol": "HEROMOTOCO.NS",
-      "pnl": -2935.558601999992
+      "symbol": "PERSISTENT.NS",
+      "pnl": -3540.7515678400086
     },
     {
-      "symbol": "GRASIM.NS",
-      "pnl": -2513.1955214499967
+      "symbol": "PVRINOX.NS",
+      "pnl": -6395.283556940009
     },
     {
-      "symbol": "TECHM.NS",
-      "pnl": 2763.6474492000025
+      "symbol": "INDHOTEL.NS",
+      "pnl": -4271.002400117233
+    },
+    {
+      "symbol": "BANCOINDIA.NS",
+      "pnl": -2597.5425186436714
     }
   ],
-  "open_positions_now": 101
+  "open_positions_now": 96
 }
