@@ -1,0 +1,18 @@
+{
+  "symbol": "NSLNISP.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 1400,
+  "entry_price": 35.709999084472656,
+  "exit_price": 34.37,
+  "status": "OPEN",
+  "realized_pnl": 1717.786652234318,
+  "realized_pnl_percent": 3.435985710834624,
+  "max_profit_percent": 3.864461270940514,
+  "max_drawdown_percent": 0.840103397420101,
+  "regime": "BEAR",
+  "confidence": 55.25,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 158.21 deducted",
+  "id": "trade_1798516184975",
+  "timestamp": 1798516184.975135
+}

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-28",
-  "opening_balance": 960716.8988307938,
-  "total_capital_in_positions": 8026050.859999999,
-  "remaining_balance": 1443751.3494613972,
-  "portfolio_value": 9469802.209461397,
-  "realized_pnl": -418825.43200729886,
-  "portfolio_return_percent": -5.3019779053860345,
+  "date": "2026-12-29",
+  "opening_balance": 1443751.3494613972,
+  "total_capital_in_positions": 7643896.17,
+  "remaining_balance": 1894586.5089647789,
+  "portfolio_value": 9538482.678964779,
+  "realized_pnl": -381533.8399404398,
+  "portfolio_return_percent": -4.6151732103522125,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "HATHWAY.NS",
-      "pnl": -4329.339522199996
+      "symbol": "AEROENTER.NS",
+      "pnl": -7937.290314462534
     },
     {
-      "symbol": "PERSISTENT.NS",
-      "pnl": -3540.7515678400086
+      "symbol": "HAL.NS",
+      "pnl": 2985.55207884001
     },
     {
-      "symbol": "PVRINOX.NS",
-      "pnl": -6395.283556940009
+      "symbol": "SYRMA.NS",
+      "pnl": -7132.855133192719
     },
     {
-      "symbol": "INDHOTEL.NS",
-      "pnl": -4271.002400117233
+      "symbol": "HYUNDAI.NS",
+      "pnl": 5785.082654749999
     },
     {
-      "symbol": "BANCOINDIA.NS",
-      "pnl": -2597.5425186436714
+      "symbol": "AEGISVOPAK.NS",
+      "pnl": -337.8775366753178
     }
   ],
-  "open_positions_now": 96
+  "open_positions_now": 91
 }

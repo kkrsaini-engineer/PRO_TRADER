@@ -1,0 +1,18 @@
+{
+  "symbol": "AEROENTER.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 755,
+  "entry_price": 132.39999389648438,
+  "exit_price": 122.32,
+  "status": "CLOSED",
+  "realized_pnl": -7937.290314462534,
+  "realized_pnl_percent": -7.940307997403191,
+  "max_profit_percent": 5.438075935759112,
+  "max_drawdown_percent": 8.172201204891204,
+  "regime": "SIDEWAYS",
+  "confidence": 43.04,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 326.89 deducted",
+  "id": "trade_1798516157993",
+  "timestamp": 1798516157.9939778
+}

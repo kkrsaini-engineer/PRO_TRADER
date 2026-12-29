@@ -4,6 +4,26 @@
     "watchlist_symbol_unavailable::2026-12-29",
     "bhavcopy_status::2026-12-29",
     "scan_completed::2026-12-29::07:55:23.453472",
-    "morning_exec_stale::2026-12-29"
+    "morning_exec_stale::2026-12-29",
+    "paper_trading_started::2026-12-29::09:17:58.744279",
+    "monitoring_summary::2026-12-29::09:22:41.014734",
+    "holding_status::2026-12-29::part1::09:22:41.532253",
+    "holding_status::2026-12-29::part2::09:22:42.078342",
+    "holding_status::2026-12-29::part3::09:22:42.563821",
+    "holding_status::2026-12-29::part4::09:22:43.094789",
+    "holding_status::2026-12-29::part5::09:22:43.590944",
+    "holding_status::2026-12-29::part6::09:22:44.079739",
+    "holding_status::2026-12-29::part7::09:22:44.578721",
+    "holding_status::2026-12-29::part8::09:22:45.071672",
+    "holding_status::2026-12-29::part9::09:22:45.603817",
+    "holding_status::2026-12-29::part10::09:22:46.085417",
+    "holding_status::2026-12-29::part11::09:22:46.570025",
+    "holding_status::2026-12-29::part12::09:22:47.076180",
+    "holding_status::2026-12-29::part13::09:22:47.624363",
+    "holding_status::2026-12-29::part14::09:22:48.116904",
+    "portfolio_summary::2026-12-29::09:22:48.646611",
+    "analysis_summary::2026-12-29::09:22:49.964273",
+    "learning_summary::2026-12-29::09:22:52.996632",
+    "optimizer_recommendation::2026-12-29::09:22:53.710006"
   ]
 }

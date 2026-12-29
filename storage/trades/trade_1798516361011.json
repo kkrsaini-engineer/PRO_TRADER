@@ -1,0 +1,18 @@
+{
+  "symbol": "AEGISVOPAK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 321,
+  "entry_price": 310.70001220703125,
+  "exit_price": 310.7,
+  "status": "CLOSED",
+  "realized_pnl": -337.8775366753178,
+  "realized_pnl_percent": -0.3387762969162329,
+  "max_profit_percent": 7.129061160681574,
+  "max_drawdown_percent": 1.3517901647949153,
+  "regime": "BULL",
+  "confidence": 55.15,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 337.87 deducted",
+  "id": "trade_1798516361011",
+  "timestamp": 1798516361.0119677
+}
