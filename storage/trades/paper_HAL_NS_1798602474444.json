@@ -1,0 +1,13 @@
+{
+  "id": "paper_HAL_NS_1798602474444",
+  "symbol": "HAL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 18,
+  "entry_price": 5450.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.56,
+  "reasons": "Morning Executor: gap -3.45% (1.38x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'HAL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798602474.4466348
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_DABUR_NS_1798602453073",
+  "symbol": "DABUR.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 266,
+  "entry_price": 375.70001220703125,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 71.18,
+  "reasons": "Morning Executor: gap -0.87% (0.34x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DABUR.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798602453.075454
+}
