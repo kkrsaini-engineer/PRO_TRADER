@@ -6,20 +6,34 @@
   "entry_price": 742.2000122070312,
   "buy_probability": 76.12,
   "buy_confidence": 65.9,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 49.46,
   "entry_reasons": [
     "Morning Executor: gap +3.71% (1.31x ATR, WARNING band)",
-    "Company news check unavailable (Unable to fetch news for 'HBLENGINE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'HBLENGINE.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-30",
+      "current_price": 746.1,
+      "current_pnl": -522.5983642578155,
+      "current_buy_confidence": 37.85,
+      "current_sell_confidence": 49.46,
+      "current_exit_score": 56.8,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798602518.5985472,
-  "updated_at": 1798602518.5985472
+  "updated_at": 1798602744.524514
 }

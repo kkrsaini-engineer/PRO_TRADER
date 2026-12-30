@@ -1,0 +1,18 @@
+{
+  "symbol": "RBA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1075,
+  "entry_price": 92.97000122070312,
+  "exit_price": 86.4,
+  "status": "CLOSED",
+  "realized_pnl": -7390.426939222248,
+  "realized_pnl_percent": -7.39466028519866,
+  "max_profit_percent": 3.033236159833721,
+  "max_drawdown_percent": 8.443582199688095,
+  "regime": "SIDEWAYS",
+  "confidence": 48.26,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 327.68 deducted",
+  "id": "trade_1798602655459",
+  "timestamp": 1798602655.4590144
+}

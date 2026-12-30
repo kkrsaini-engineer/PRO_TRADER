@@ -6,20 +6,34 @@
   "entry_price": 375.70001220703125,
   "buy_probability": 84.41,
   "buy_confidence": 71.18,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.36,
   "entry_reasons": [
     "Morning Executor: gap -0.87% (0.34x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'DABUR.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'DABUR.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-30",
+      "current_price": 377.6,
+      "current_pnl": -505.39675292969355,
+      "current_buy_confidence": 30.62,
+      "current_sell_confidence": 62.36,
+      "current_exit_score": 56.8,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798602453.0739374,
-  "updated_at": 1798602453.0739377
+  "updated_at": 1798602782.4028344
 }

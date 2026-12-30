@@ -1,33 +1,29 @@
 {
-  "date": "2026-12-29",
-  "opening_balance": 1443751.3494613972,
-  "total_capital_in_positions": 7643896.17,
-  "remaining_balance": 1894586.5089647789,
-  "portfolio_value": 9538482.678964779,
-  "realized_pnl": -381533.8399404398,
-  "portfolio_return_percent": -4.6151732103522125,
+  "date": "2026-12-30",
+  "opening_balance": 1397511.5040819664,
+  "total_capital_in_positions": 7786364.779999999,
+  "remaining_balance": 1792277.4490394779,
+  "portfolio_value": 9578642.229039477,
+  "realized_pnl": -368899.98337160004,
+  "portfolio_return_percent": -4.213577709605229,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "AEROENTER.NS",
-      "pnl": -7937.290314462534
+      "symbol": "ASHOKLEY.NS",
+      "pnl": 6896.5733813148545
     },
     {
-      "symbol": "HAL.NS",
-      "pnl": 2985.55207884001
+      "symbol": "RBA.NS",
+      "pnl": -7390.426939222248
     },
     {
-      "symbol": "SYRMA.NS",
-      "pnl": -7132.855133192719
+      "symbol": "MCX.NS",
+      "pnl": -4305.962866499999
     },
     {
-      "symbol": "HYUNDAI.NS",
-      "pnl": 5785.082654749999
-    },
-    {
-      "symbol": "AEGISVOPAK.NS",
-      "pnl": -337.8775366753178
+      "symbol": "JAYNECOIND.NS",
+      "pnl": -5831.531009726968
     }
   ],
-  "open_positions_now": 91
+  "open_positions_now": 92
 }

@@ -1,6 +1,26 @@
 {
   "2026-12-30": [
     "mi_summary::2026-12-30 07:38:08.573916",
-    "morning_exec::2026-12-30::09:18:38.609836"
+    "morning_exec::2026-12-30::09:18:38.609836",
+    "paper_trading_started::2026-12-30::09:19:41.658710",
+    "monitoring_summary::2026-12-30::09:24:07.802836",
+    "holding_status::2026-12-30::part1::09:24:08.497134",
+    "holding_status::2026-12-30::part2::09:24:09.232349",
+    "holding_status::2026-12-30::part3::09:24:09.925163",
+    "holding_status::2026-12-30::part4::09:24:10.637891",
+    "holding_status::2026-12-30::part5::09:24:11.302143",
+    "holding_status::2026-12-30::part6::09:24:11.954238",
+    "holding_status::2026-12-30::part7::09:24:12.606553",
+    "holding_status::2026-12-30::part8::09:24:13.321056",
+    "holding_status::2026-12-30::part9::09:24:14.001823",
+    "holding_status::2026-12-30::part10::09:24:14.690711",
+    "holding_status::2026-12-30::part11::09:24:15.456991",
+    "holding_status::2026-12-30::part12::09:24:16.195383",
+    "holding_status::2026-12-30::part13::09:24:16.879538",
+    "holding_status::2026-12-30::part14::09:24:17.563579",
+    "portfolio_summary::2026-12-30::09:24:18.352660",
+    "analysis_summary::2026-12-30::09:24:20.055311",
+    "learning_summary::2026-12-30::09:24:23.964296",
+    "optimizer_recommendation::2026-12-30::09:24:24.938669"
   ]
 }

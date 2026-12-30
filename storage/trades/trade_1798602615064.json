@@ -1,0 +1,18 @@
+{
+  "symbol": "ASHOKLEY.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 335,
+  "entry_price": 148.8800048828125,
+  "exit_price": 135.11,
+  "status": "CLOSED",
+  "realized_pnl": 6896.5733813148545,
+  "realized_pnl_percent": 8.941884288475554,
+  "max_profit_percent": 8.315424823203854,
+  "max_drawdown_percent": 0.0,
+  "regime": "BEAR",
+  "confidence": 53.63,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Final target achieved.; costs Rs 153.20 deducted",
+  "id": "trade_1798602615064",
+  "timestamp": 1798602615.064973
+}

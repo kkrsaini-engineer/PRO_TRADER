@@ -1,0 +1,18 @@
+{
+  "symbol": "MCX.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 25,
+  "entry_price": 3961.0,
+  "exit_price": 3801.94,
+  "status": "CLOSED",
+  "realized_pnl": -4305.962866499999,
+  "realized_pnl_percent": -4.3483593703610195,
+  "max_profit_percent": 5.4026760918959855,
+  "max_drawdown_percent": 4.031808916230119,
+  "regime": "BULL",
+  "confidence": 54.55,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.46 deducted",
+  "id": "trade_1798602749585",
+  "timestamp": 1798602749.5858836
+}

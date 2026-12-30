@@ -1,0 +1,18 @@
+{
+  "symbol": "KRISHANA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 206,
+  "entry_price": 243.02999877929688,
+  "exit_price": 256.82,
+  "status": "OPEN",
+  "realized_pnl": 2658.8311799895646,
+  "realized_pnl_percent": 5.310845385552053,
+  "max_profit_percent": 8.208863646837425,
+  "max_drawdown_percent": 3.3041183473770115,
+  "regime": "BULL",
+  "confidence": 70.4,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 181.91 deducted",
+  "id": "trade_1798602625126",
+  "timestamp": 1798602625.1266208
+}

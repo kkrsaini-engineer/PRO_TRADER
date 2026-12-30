@@ -1,0 +1,18 @@
+{
+  "symbol": "JAYNECOIND.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1060,
+  "entry_price": 94.30000305175781,
+  "exit_price": 89.11,
+  "status": "CLOSED",
+  "realized_pnl": -5831.531009726968,
+  "realized_pnl_percent": -5.833981093064742,
+  "max_profit_percent": 3.817601651767908,
+  "max_drawdown_percent": 6.055150083858613,
+  "regime": "SIDEWAYS",
+  "confidence": 47.58,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 330.13 deducted",
+  "id": "trade_1798602830250",
+  "timestamp": 1798602830.2501884
+}
