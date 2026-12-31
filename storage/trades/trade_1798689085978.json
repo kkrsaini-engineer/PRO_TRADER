@@ -1,0 +1,18 @@
+{
+  "symbol": "COCHINSHIP.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 46,
+  "entry_price": 1089.9000244140625,
+  "exit_price": 1033.29,
+  "status": "OPEN",
+  "realized_pnl": 2446.6223074585027,
+  "realized_pnl_percent": 4.8800293857304125,
+  "max_profit_percent": 6.101477063068316,
+  "max_drawdown_percent": 1.3762707817170368,
+  "regime": "BEAR",
+  "confidence": 56.81,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 157.44 deducted",
+  "id": "trade_1798689085978",
+  "timestamp": 1798689085.9782553
+}

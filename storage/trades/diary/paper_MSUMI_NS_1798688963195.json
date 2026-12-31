@@ -6,20 +6,40 @@
   "entry_price": 40.65999984741211,
   "buy_probability": 75.51,
   "buy_confidence": 65.41,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 40.23,
   "entry_reasons": [
     "Morning Executor: gap -2.96% (1.14x ATR, WARNING band)",
-    "Company news check unavailable (Unable to fetch news for 'MSUMI.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'MSUMI.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
-  "status": "OPEN",
-  "exit_date": null,
-  "exit_price": null,
-  "exit_reason": null,
-  "holding_days": 0,
+  "daily_log": [
+    {
+      "date": "2026-12-31",
+      "current_price": 38.28,
+      "current_pnl": -5852.419624786374,
+      "current_buy_confidence": 40.23,
+      "current_sell_confidence": 49.75,
+      "current_exit_score": 92.88,
+      "recommendation": "FULL_EXIT",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Active stop-loss triggered.",
+        "Stop-loss triggered."
+      ]
+    }
+  ],
+  "status": "CLOSED",
+  "exit_date": "2026-12-31",
+  "exit_price": 38.14,
+  "exit_reason": "Stop-loss triggered.",
+  "holding_days": 1,
   "max_profit_percent": 0.0,
-  "max_drawdown_percent": 0.0,
-  "final_pnl": null,
+  "max_drawdown_percent": 5.853418239900924,
+  "final_pnl": -6525.817863952637,
   "created_at": 1798688963.1950574,
-  "updated_at": 1798688963.1950574
+  "updated_at": 1798689178.90775,
+  "final_pnl_percent": -6.526931382936501,
+  "exit_score": 92.88,
+  "target1_status": "NOT REACHED",
+  "target2_status": "NOT REACHED",
+  "stop_loss_status": "HIT"
 }

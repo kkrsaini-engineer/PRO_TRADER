@@ -1,0 +1,18 @@
+{
+  "symbol": "M&M.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 29,
+  "entry_price": 3388.89990234375,
+  "exit_price": 3388.9,
+  "status": "CLOSED",
+  "realized_pnl": -333.1688699854408,
+  "realized_pnl_percent": -0.33900622782308887,
+  "max_profit_percent": 4.517693117768588,
+  "max_drawdown_percent": 0.6344241677109047,
+  "regime": "BULL",
+  "confidence": 56.9,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 333.17 deducted",
+  "id": "trade_1798689132343",
+  "timestamp": 1798689132.3437786
+}

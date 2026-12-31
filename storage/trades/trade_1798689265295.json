@@ -1,0 +1,18 @@
+{
+  "symbol": "CHAMBLFERT.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 146,
+  "entry_price": 341.0,
+  "exit_price": 315.0,
+  "status": "OPEN",
+  "realized_pnl": 3641.702236000003,
+  "realized_pnl_percent": 7.3147114369501525,
+  "max_profit_percent": 7.624633431085044,
+  "max_drawdown_percent": 0.0,
+  "regime": "BEAR",
+  "confidence": 56.92,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 154.30 deducted",
+  "id": "trade_1798689265295",
+  "timestamp": 1798689265.2954347
+}

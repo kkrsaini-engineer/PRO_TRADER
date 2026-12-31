@@ -1,0 +1,18 @@
+{
+  "symbol": "KAMDHENU.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 2672,
+  "entry_price": 37.41999816894531,
+  "exit_price": 35.31,
+  "status": "CLOSED",
+  "realized_pnl": -5967.923922998312,
+  "realized_pnl_percent": -5.968745514406632,
+  "max_profit_percent": 8.89898982896862,
+  "max_drawdown_percent": 4.62319148476344,
+  "regime": "SIDEWAYS",
+  "confidence": 49.53,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 330.01 deducted",
+  "id": "trade_1798689153262",
+  "timestamp": 1798689153.2621968
+}

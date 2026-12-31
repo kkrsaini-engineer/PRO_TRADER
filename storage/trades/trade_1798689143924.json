@@ -1,0 +1,18 @@
+{
+  "symbol": "ALEMBICLTD.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 887,
+  "entry_price": 112.69000244140625,
+  "exit_price": 104.21,
+  "status": "CLOSED",
+  "realized_pnl": -7848.774245384919,
+  "realized_pnl_percent": -7.852226699422539,
+  "max_profit_percent": 0.7187838681740312,
+  "max_drawdown_percent": 12.03301282068642,
+  "regime": "SIDEWAYS",
+  "confidence": 44.63,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 327.01 deducted",
+  "id": "trade_1798689143924",
+  "timestamp": 1798689143.9246638
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "SAMBHV.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 283,
+  "entry_price": 176.60000610351562,
+  "exit_price": 176.6,
+  "status": "CLOSED",
+  "realized_pnl": 3369.679485115351,
+  "realized_pnl_percent": -0.35467760182720864,
+  "max_profit_percent": 7.972812053025932,
+  "max_drawdown_percent": 3.49943812060111,
+  "regime": "BULL",
+  "confidence": 59.58,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 177.26 deducted",
+  "id": "trade_1798689062798",
+  "timestamp": 1798689062.7984767
+}

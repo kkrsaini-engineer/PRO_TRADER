@@ -1,0 +1,18 @@
+{
+  "symbol": "MSUMI.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 2459,
+  "entry_price": 40.65999984741211,
+  "exit_price": 38.14,
+  "status": "CLOSED",
+  "realized_pnl": -6525.817863952637,
+  "realized_pnl_percent": -6.526931382936501,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 5.853418239900924,
+  "regime": "SIDEWAYS",
+  "confidence": 49.75,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.14 deducted",
+  "id": "trade_1798689178907",
+  "timestamp": 1798689178.9075403
+}

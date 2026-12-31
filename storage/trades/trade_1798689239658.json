@@ -1,0 +1,18 @@
+{
+  "symbol": "GRANULES.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 61,
+  "entry_price": 825.5,
+  "exit_price": 831.0,
+  "status": "CLOSED",
+  "realized_pnl": 3058.1497657000004,
+  "realized_pnl_percent": 0.3108024178093771,
+  "max_profit_percent": 9.509388249545731,
+  "max_drawdown_percent": 4.046035664937916,
+  "regime": "SIDEWAYS",
+  "confidence": 44.57,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 178.99 deducted",
+  "id": "trade_1798689239658",
+  "timestamp": 1798689239.6580057
+}

@@ -6,20 +6,34 @@
   "entry_price": 1401.9000244140625,
   "buy_probability": 83.74,
   "buy_confidence": 70.66,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 54.29,
   "entry_reasons": [
     "Morning Executor: gap -0.57% (0.20x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'UNOMINDA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'UNOMINDA.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-31",
+      "current_price": 1392.3,
+      "current_pnl": -681.6017333984407,
+      "current_buy_confidence": 54.29,
+      "current_sell_confidence": 33.25,
+      "current_exit_score": 37.5,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798688875.8298573,
-  "updated_at": 1798688875.8298576
+  "updated_at": 1798689169.532084
 }

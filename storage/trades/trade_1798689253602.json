@@ -1,0 +1,18 @@
+{
+  "symbol": "BERGEPAINT.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 114,
+  "entry_price": 439.75,
+  "exit_price": 414.5,
+  "status": "OPEN",
+  "realized_pnl": 2721.5373045000024,
+  "realized_pnl_percent": 5.428796873223427,
+  "max_profit_percent": 5.753268902785677,
+  "max_drawdown_percent": 0.05685048322910744,
+  "regime": "BEAR",
+  "confidence": 56.71,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 156.96 deducted",
+  "id": "trade_1798689253602",
+  "timestamp": 1798689253.60215
+}

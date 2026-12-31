@@ -1,0 +1,18 @@
+{
+  "symbol": "ARVIND.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 181,
+  "entry_price": 552.3499755859375,
+  "exit_price": 520.12,
+  "status": "CLOSED",
+  "realized_pnl": -6163.298046821098,
+  "realized_pnl_percent": -6.164817946864934,
+  "max_profit_percent": 1.0229066106265157,
+  "max_drawdown_percent": 5.485648035703283,
+  "regime": "SIDEWAYS",
+  "confidence": 47.59,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 329.67 deducted",
+  "id": "trade_1798689244310",
+  "timestamp": 1798689244.3107963
+}

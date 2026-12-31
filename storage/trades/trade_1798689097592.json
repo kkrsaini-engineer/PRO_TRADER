@@ -1,0 +1,18 @@
+{
+  "symbol": "BHEL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 224,
+  "entry_price": 445.3999938964844,
+  "exit_price": 426.04,
+  "status": "CLOSED",
+  "realized_pnl": -4667.950810343316,
+  "realized_pnl_percent": -4.678730669773495,
+  "max_profit_percent": 3.2555020885082353,
+  "max_drawdown_percent": 5.4108680812233505,
+  "regime": "BULL",
+  "confidence": 52.0,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 331.31 deducted",
+  "id": "trade_1798689097592",
+  "timestamp": 1798689097.5924823
+}

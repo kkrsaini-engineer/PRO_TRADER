@@ -1,0 +1,18 @@
+{
+  "symbol": "ROTO.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1256,
+  "entry_price": 79.5999984741211,
+  "exit_price": 71.73,
+  "status": "CLOSED",
+  "realized_pnl": -10208.163188979113,
+  "realized_pnl_percent": -10.210450525580528,
+  "max_profit_percent": 0.6532717115943125,
+  "max_drawdown_percent": 11.268842520188429,
+  "regime": "SIDEWAYS",
+  "confidence": 45.32,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 323.45 deducted",
+  "id": "trade_1798689155585",
+  "timestamp": 1798689155.5858078
+}

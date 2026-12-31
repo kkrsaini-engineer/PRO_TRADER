@@ -1,0 +1,18 @@
+{
+  "symbol": "HDFCBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 114,
+  "entry_price": 874.5499877929688,
+  "exit_price": 844.39,
+  "status": "CLOSED",
+  "realized_pnl": -3770.7045582880264,
+  "realized_pnl_percent": -3.782100078456179,
+  "max_profit_percent": 1.3435495250172906,
+  "max_drawdown_percent": 4.991134181942206,
+  "regime": "BULL",
+  "confidence": 51.19,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 332.47 deducted",
+  "id": "trade_1798689167216",
+  "timestamp": 1798689167.2163372
+}

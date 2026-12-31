@@ -1,0 +1,18 @@
+{
+  "symbol": "JIOFIN.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 233,
+  "entry_price": 214.5,
+  "exit_price": 199.0,
+  "status": "CLOSED",
+  "realized_pnl": 5250.776467560004,
+  "realized_pnl_percent": 6.9155121212121236,
+  "max_profit_percent": 9.417247994518501,
+  "max_drawdown_percent": 0.0,
+  "regime": "BEAR",
+  "confidence": 56.34,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Healthy risk/reward profile.; Final target achieved (previous session).; costs Rs 155.23 deducted",
+  "id": "trade_1798689262931",
+  "timestamp": 1798689262.9316123
+}
