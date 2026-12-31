@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_MSUMI_NS_1798688963195",
+  "symbol": "MSUMI.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-31",
+  "entry_price": 40.65999984741211,
+  "buy_probability": 75.51,
+  "buy_confidence": 65.41,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -2.96% (1.14x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'MSUMI.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798688963.1950574,
+  "updated_at": 1798688963.1950574
+}

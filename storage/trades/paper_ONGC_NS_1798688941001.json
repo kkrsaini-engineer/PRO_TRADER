@@ -1,0 +1,13 @@
+{
+  "id": "paper_ONGC_NS_1798688941001",
+  "symbol": "ONGC.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 464,
+  "entry_price": 215.5,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 66.0,
+  "reasons": "Morning Executor: gap -0.23% (0.15x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ONGC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798688941.0054438
+}

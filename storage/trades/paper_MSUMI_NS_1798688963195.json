@@ -1,0 +1,13 @@
+{
+  "id": "paper_MSUMI_NS_1798688963195",
+  "symbol": "MSUMI.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 2459,
+  "entry_price": 40.65999984741211,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 65.41,
+  "reasons": "Morning Executor: gap -2.96% (1.14x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'MSUMI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798688963.196393
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_INDHOTEL_NS_1798688919066",
+  "symbol": "INDHOTEL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 109,
+  "entry_price": 909.8499755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.74,
+  "reasons": "Morning Executor: gap -0.13% (0.05x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'INDHOTEL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798688919.0980213
+}

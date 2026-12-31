@@ -1,0 +1,13 @@
+{
+  "id": "paper_EXIDEIND_NS_1798688897562",
+  "symbol": "EXIDEIND.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 253,
+  "entry_price": 395.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.89,
+  "reasons": "Morning Executor: gap -3.47% (1.22x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'EXIDEIND.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798688897.5640934
+}

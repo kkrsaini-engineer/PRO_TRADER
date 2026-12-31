@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_EXIDEIND_NS_1798688897562",
+  "symbol": "EXIDEIND.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-31",
+  "entry_price": 395.0,
+  "buy_probability": 82.91,
+  "buy_confidence": 71.89,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -3.47% (1.22x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'EXIDEIND.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798688897.562825,
+  "updated_at": 1798688897.5628252
+}
