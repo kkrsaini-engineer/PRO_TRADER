@@ -6,20 +6,40 @@
   "entry_price": 235.8000030517578,
   "buy_probability": 84.18,
   "buy_confidence": 69.71,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 43.14,
   "entry_reasons": [
     "Morning Executor: gap -1.73% (0.43x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'AEQUS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'AEQUS.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
-  "status": "OPEN",
-  "exit_date": null,
-  "exit_price": null,
-  "exit_reason": null,
-  "holding_days": 0,
+  "daily_log": [
+    {
+      "date": "2027-01-01",
+      "current_price": 232.63,
+      "current_pnl": -1344.0812939453144,
+      "current_buy_confidence": 43.14,
+      "current_sell_confidence": 42.89,
+      "current_exit_score": 84.36,
+      "recommendation": "FULL_EXIT",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Trend reversal detected.",
+        "Trend reversal confirmed."
+      ]
+    }
+  ],
+  "status": "CLOSED",
+  "exit_date": "2027-01-01",
+  "exit_price": 232.63,
+  "exit_reason": "Trend reversal confirmed.",
+  "holding_days": 1,
   "max_profit_percent": 0.0,
-  "max_drawdown_percent": 0.0,
-  "final_pnl": null,
+  "max_drawdown_percent": 1.344360903617972,
+  "final_pnl": -1680.6756146107864,
   "created_at": 1798775406.1622033,
-  "updated_at": 1798775406.1622036
+  "updated_at": 1798775887.7014093,
+  "final_pnl_percent": -1.6810252461104298,
+  "exit_score": 84.36,
+  "target1_status": "NOT REACHED",
+  "target2_status": "NOT REACHED",
+  "stop_loss_status": "NOT HIT"
 }

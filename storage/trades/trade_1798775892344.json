@@ -1,0 +1,18 @@
+{
+  "symbol": "IDBI.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 664,
+  "entry_price": 75.26000213623047,
+  "exit_price": 70.51,
+  "status": "CLOSED",
+  "realized_pnl": 4798.814987908045,
+  "realized_pnl_percent": 5.99931633641188,
+  "max_profit_percent": 6.484194451627906,
+  "max_drawdown_percent": 3.228807116929338,
+  "regime": "BEAR",
+  "confidence": 56.31,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 155.98 deducted",
+  "id": "trade_1798775892344",
+  "timestamp": 1798775892.344468
+}

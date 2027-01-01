@@ -6,20 +6,34 @@
   "entry_price": 5075.0,
   "buy_probability": 75.32,
   "buy_confidence": 65.25,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 54.03,
   "entry_reasons": [
     "Morning Executor: gap +0.63% (0.16x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'DATAPATTNS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'DATAPATTNS.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2027-01-01",
+      "current_price": 5103.0,
+      "current_pnl": 532.0,
+      "current_buy_confidence": 54.03,
+      "current_sell_confidence": 34.24,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798775680.2180448,
-  "updated_at": 1798775680.2180448
+  "updated_at": 1798775773.4540017
 }

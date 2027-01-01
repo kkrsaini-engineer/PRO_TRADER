@@ -6,20 +6,34 @@
   "entry_price": 156.0,
   "buy_probability": 84.59,
   "buy_confidence": 69.48,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 48.73,
   "entry_reasons": [
     "Morning Executor: gap +0.60% (0.27x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'TATASTEEL.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'TATASTEEL.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2027-01-01",
+      "current_price": 156.14,
+      "current_pnl": -89.73999999999126,
+      "current_buy_confidence": 39.82,
+      "current_sell_confidence": 48.73,
+      "current_exit_score": 56.8,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798775355.945334,
-  "updated_at": 1798775355.9453342
+  "updated_at": 1798775799.0392716
 }

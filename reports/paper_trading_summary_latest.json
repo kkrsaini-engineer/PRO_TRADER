@@ -1,97 +1,33 @@
 {
-  "date": "2026-12-31",
-  "opening_balance": 1094203.4115448184,
-  "total_capital_in_positions": 6408364.049999999,
-  "remaining_balance": 3031701.179056978,
-  "portfolio_value": 9440065.229056977,
-  "realized_pnl": -490769.6463582502,
-  "portfolio_return_percent": -5.599347709430233,
+  "date": "2027-01-01",
+  "opening_balance": 1144172.0588329788,
+  "total_capital_in_positions": 7926129.030000003,
+  "remaining_balance": 1551368.5161855053,
+  "portfolio_value": 9477497.546185508,
+  "realized_pnl": -457627.71829588484,
+  "portfolio_return_percent": -5.2250245381449165,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "SAMBHV.NS",
-      "pnl": 3369.679485115351
+      "symbol": "MBAPL.NS",
+      "pnl": 10639.719439630402
     },
     {
-      "symbol": "BHEL.NS",
-      "pnl": -4667.950810343316
+      "symbol": "AEQUS.NS",
+      "pnl": -1680.6756146107864
     },
     {
-      "symbol": "PDSL.NS",
-      "pnl": -8458.014716000005
+      "symbol": "IDBI.NS",
+      "pnl": 4798.814987908045
     },
     {
-      "symbol": "JSWSTEEL.NS",
-      "pnl": -3739.4741756120525
+      "symbol": "LT.NS",
+      "pnl": 1741.5515677199983
     },
     {
-      "symbol": "FSL.NS",
-      "pnl": -6217.005486447092
-    },
-    {
-      "symbol": "LAURUSLABS.NS",
-      "pnl": 2726.999636579996
-    },
-    {
-      "symbol": "IGIL.NS",
-      "pnl": -7953.014473006281
-    },
-    {
-      "symbol": "M&M.NS",
-      "pnl": -333.1688699854408
-    },
-    {
-      "symbol": "ALEMBICLTD.NS",
-      "pnl": -7848.774245384919
-    },
-    {
-      "symbol": "KAMDHENU.NS",
-      "pnl": -5967.923922998312
-    },
-    {
-      "symbol": "ROTO.NS",
-      "pnl": -10208.163188979113
-    },
-    {
-      "symbol": "HDFCBANK.NS",
-      "pnl": -3770.7045582880264
-    },
-    {
-      "symbol": "MSUMI.NS",
-      "pnl": -6525.817863952637
-    },
-    {
-      "symbol": "AARTIDRUGS.NS",
-      "pnl": 4924.203307000005
-    },
-    {
-      "symbol": "BSE.NS",
-      "pnl": 2772.7443098399963
-    },
-    {
-      "symbol": "PGEL.NS",
-      "pnl": -6981.671672039989
-    },
-    {
-      "symbol": "VEDL.NS",
-      "pnl": -322.36099200000086
-    },
-    {
-      "symbol": "GRANULES.NS",
-      "pnl": 3058.1497657000004
-    },
-    {
-      "symbol": "ARVIND.NS",
-      "pnl": -6163.298046821098
-    },
-    {
-      "symbol": "JIOFIN.NS",
-      "pnl": 5250.776467560004
-    },
-    {
-      "symbol": "PTC.NS",
-      "pnl": 4102.14722082626
+      "symbol": "KALYANKJIL.NS",
+      "pnl": -6395.301572639998
     }
   ],
-  "open_positions_now": 78
+  "open_positions_now": 92
 }

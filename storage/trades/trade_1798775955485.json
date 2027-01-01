@@ -1,0 +1,18 @@
+{
+  "symbol": "KALYANKJIL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 142,
+  "entry_price": 703.5,
+  "exit_price": 660.78,
+  "status": "CLOSED",
+  "realized_pnl": -6395.301572639998,
+  "realized_pnl_percent": -6.401895525030779,
+  "max_profit_percent": 4.33546552949538,
+  "max_drawdown_percent": 6.417913918132552,
+  "regime": "BULL",
+  "confidence": 47.57,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 329.06 deducted",
+  "id": "trade_1798775955485",
+  "timestamp": 1798775955.4854894
+}

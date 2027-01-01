@@ -1,6 +1,26 @@
 {
   "2027-01-01": [
     "mi_summary::2027-01-01 07:33:27.009130",
-    "morning_exec::2027-01-01::09:24:40.229631"
+    "morning_exec::2027-01-01::09:24:40.229631",
+    "paper_trading_started::2027-01-01::09:25:45.292690",
+    "monitoring_summary::2027-01-01::09:29:52.579017",
+    "holding_status::2027-01-01::part1::09:29:53.297957",
+    "holding_status::2027-01-01::part2::09:29:54.003844",
+    "holding_status::2027-01-01::part3::09:29:54.926798",
+    "holding_status::2027-01-01::part4::09:29:55.619258",
+    "holding_status::2027-01-01::part5::09:29:56.325813",
+    "holding_status::2027-01-01::part6::09:29:57.192156",
+    "holding_status::2027-01-01::part7::09:29:57.918566",
+    "holding_status::2027-01-01::part8::09:29:59.219424",
+    "holding_status::2027-01-01::part9::09:29:59.928412",
+    "holding_status::2027-01-01::part10::09:30:00.728500",
+    "holding_status::2027-01-01::part11::09:30:01.433729",
+    "holding_status::2027-01-01::part12::09:30:02.138549",
+    "holding_status::2027-01-01::part13::09:30:02.826716",
+    "holding_status::2027-01-01::part14::09:30:03.539742",
+    "portfolio_summary::2027-01-01::09:30:04.310170",
+    "analysis_summary::2027-01-01::09:30:05.651142",
+    "learning_summary::2027-01-01::09:30:08.401217",
+    "optimizer_recommendation::2027-01-01::09:30:09.270749"
   ]
 }

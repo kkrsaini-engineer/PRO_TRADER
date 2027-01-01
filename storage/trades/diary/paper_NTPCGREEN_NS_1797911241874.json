@@ -104,16 +104,30 @@
         "Excellent risk/reward profile.",
         "Partial target achieved (previous session)."
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "current_price": 77.15,
+      "current_pnl": 1806.2505722045862,
+      "current_buy_confidence": 32.92,
+      "current_sell_confidence": 57.55,
+      "current_exit_score": 57.7,
+      "recommendation": "HOLD",
+      "notes": [
+        "Break-even stop activated.",
+        "Excellent risk/reward profile.",
+        "Continue holding position."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 7,
+  "holding_days": 8,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797911241.8745823,
-  "updated_at": 1798689083.6773171
+  "updated_at": 1798775936.9762316
 }

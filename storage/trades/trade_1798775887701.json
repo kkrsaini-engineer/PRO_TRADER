@@ -1,0 +1,18 @@
+{
+  "symbol": "AEQUS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 424,
+  "entry_price": 235.8000030517578,
+  "exit_price": 232.63,
+  "status": "CLOSED",
+  "realized_pnl": -1680.6756146107864,
+  "realized_pnl_percent": -1.6810252461104298,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 1.344360903617972,
+  "regime": "SIDEWAYS",
+  "confidence": 43.14,
+  "reasons": "Below preferred risk/reward profile.; Trend reversal detected.; Trend reversal confirmed.; costs Rs 336.59 deducted",
+  "id": "trade_1798775887701",
+  "timestamp": 1798775887.7012334
+}
