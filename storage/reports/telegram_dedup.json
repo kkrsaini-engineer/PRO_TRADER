@@ -22,6 +22,9 @@
     "analysis_summary::2027-01-01::09:30:05.651142",
     "learning_summary::2027-01-01::09:30:08.401217",
     "optimizer_recommendation::2027-01-01::09:30:09.270749",
-    "mi_summary::2027-01-01 16:18:01.084484"
+    "mi_summary::2027-01-01 16:18:01.084484",
+    "scan_started::2027-01-01::03:06:11.489440",
+    "watchlist_symbol_unavailable::2027-01-01",
+    "scan_completed::2027-01-01::04:53:27.825767"
   ]
 }
