@@ -1,0 +1,13 @@
+{
+  "id": "paper_IRFC_NS_1798775305858",
+  "symbol": "IRFC.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 1344,
+  "entry_price": 74.36000061035156,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 70.71,
+  "reasons": "Morning Executor: gap -0.32% (0.11x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'IRFC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775305.8631928
+}

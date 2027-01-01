@@ -1,0 +1,13 @@
+{
+  "id": "paper_INDUSTOWER_NS_1798775555323",
+  "symbol": "INDUSTOWER.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 278,
+  "entry_price": 358.45001220703125,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 67.72,
+  "reasons": "Morning Executor: gap +0.34% (0.15x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'INDUSTOWER.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775555.325041
+}

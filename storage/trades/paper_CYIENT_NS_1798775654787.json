@@ -1,0 +1,13 @@
+{
+  "id": "paper_CYIENT_NS_1798775654787",
+  "symbol": "CYIENT.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 69,
+  "entry_price": 1429.5,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.62,
+  "reasons": "Morning Executor: gap +0.65% (0.16x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CYIENT.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775654.7893116
+}

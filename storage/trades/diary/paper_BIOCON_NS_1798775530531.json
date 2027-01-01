@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_BIOCON_NS_1798775530531",
+  "symbol": "BIOCON.NS",
+  "direction": "BUY",
+  "entry_date": "2027-01-01",
+  "entry_price": 429.3500061035156,
+  "buy_probability": 82.49,
+  "buy_confidence": 69.72,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -4.25% (1.71x ATR, WARNING band)",
+    "Company news check unavailable (Unable to fetch news for 'BIOCON.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798775530.5314796,
+  "updated_at": 1798775530.5314796
+}

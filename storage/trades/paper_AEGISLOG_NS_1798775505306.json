@@ -1,0 +1,13 @@
+{
+  "id": "paper_AEGISLOG_NS_1798775505306",
+  "symbol": "AEGISLOG.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 61,
+  "entry_price": 1634.4000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.82,
+  "reasons": "Morning Executor: gap +0.98% (0.25x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AEGISLOG.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775505.3078773
+}

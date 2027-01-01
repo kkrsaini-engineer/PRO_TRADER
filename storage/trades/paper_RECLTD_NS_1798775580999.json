@@ -1,0 +1,13 @@
+{
+  "id": "paper_RECLTD_NS_1798775580999",
+  "symbol": "RECLTD.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 363,
+  "entry_price": 275.1000061035156,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 67.31,
+  "reasons": "Morning Executor: gap +0.04% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'RECLTD.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775581.0006866
+}

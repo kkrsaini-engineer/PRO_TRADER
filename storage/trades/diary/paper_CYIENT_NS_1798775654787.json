@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_CYIENT_NS_1798775654787",
+  "symbol": "CYIENT.NS",
+  "direction": "BUY",
+  "entry_date": "2027-01-01",
+  "entry_price": 1429.5,
+  "buy_probability": 78.14,
+  "buy_confidence": 67.62,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.65% (0.16x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'CYIENT.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798775654.7879539,
+  "updated_at": 1798775654.7879539
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_DATAPATTNS_NS_1798775680218",
+  "symbol": "DATAPATTNS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 19,
+  "entry_price": 5075.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 65.25,
+  "reasons": "Morning Executor: gap +0.63% (0.16x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DATAPATTNS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775680.2195492
+}

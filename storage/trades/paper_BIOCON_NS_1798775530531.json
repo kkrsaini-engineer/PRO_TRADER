@@ -1,0 +1,13 @@
+{
+  "id": "paper_BIOCON_NS_1798775530531",
+  "symbol": "BIOCON.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 232,
+  "entry_price": 429.3500061035156,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.72,
+  "reasons": "Morning Executor: gap -4.25% (1.71x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'BIOCON.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775530.5330248
+}

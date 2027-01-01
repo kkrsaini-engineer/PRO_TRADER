@@ -1,0 +1,13 @@
+{
+  "id": "paper_TVSMOTOR_NS_1798775330875",
+  "symbol": "TVSMOTOR.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 23,
+  "entry_price": 4328.10009765625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.91,
+  "reasons": "Morning Executor: gap -0.48% (0.19x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TVSMOTOR.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775330.8774433
+}

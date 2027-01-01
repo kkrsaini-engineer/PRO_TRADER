@@ -1,0 +1,13 @@
+{
+  "id": "paper_TATASTEEL_NS_1798775355945",
+  "symbol": "TATASTEEL.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 641,
+  "entry_price": 156.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 69.48,
+  "reasons": "Morning Executor: gap +0.60% (0.27x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TATASTEEL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775355.9466321
+}

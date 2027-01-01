@@ -1,0 +1,13 @@
+{
+  "id": "paper_ASTRAMICRO_NS_1798775630203",
+  "symbol": "ASTRAMICRO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 53,
+  "entry_price": 1855.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 67.76,
+  "reasons": "Morning Executor: gap -0.45% (0.11x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ASTRAMICRO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775630.207008
+}
